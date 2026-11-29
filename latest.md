@@ -1,434 +1,334 @@
-📊 开源日报 — 2026-11-28
-共发现 9 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-11-29
+共发现 7 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  trustno1-coder/VIctory-NVIDIA
-    ⭐ 4550 stars  |  🍴 1621 forks  |  💻 Rust  |  📅 2026-11-25
-    🔗 https://github.com/trustno1-coder/VIctory-NVIDIA
-    📡 来源: 🚀 5天300+星
-    🏷️ compatibility-layer, directx-12, dlss, frame-generation, nvidia, rust
-    📝 VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
-
-    README 摘要:
-    # VIctory on NVIDIA
-    
-    > **Reporting a problem?** Please attach **both** logs from the run that went
-    > wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address
-    > bar of File Explorer to get there.
-    >
-    > 1. **The play log**, in `%LOCALAPPDATA%\victory\logs\`: the newest
-    >    `victory-nvidia-play---.log` (from `victory.exe`) or
-    >    `victory-nvidia--.log` (from the script launcher). The window
-    >    shows its path at the start, on the line `Log: ...`.
-    > 2. **The crash log**: `%LOCALAPPDATA%\VIctory\data\7952987A\crashes.log`, and,
-    >    if there is one from that run, the newest `victory---.crash.log`
-    >    in `%LOCALAPPDATA%\VIctory\data\7952987A\temp\`.
-    >
-    > Also say which GPU, Windows version (10 or 11) and release you used.
-    
-    ## Frame generation: what your card supports
-    
-    | Your card | Frame generation | Limits |
-    | --- | --- | --- |
-    | GeForce RTX 40 and RTX 50 | **DLSS frame generation** | 2x on RTX 40; more than 2x (up to 6x) needs an RTX 50 |
-    | GeForce RTX 20 and RTX 30 | **AMD FSR 3 frame generation** (DLSS frame generation needs an RTX 40 or later) | **2x at most**. DLSS upscaling still works on these cards, so the Series X profile is fine |
-    | Other cards (no DLSS) | **AMD FSR 3 frame generation** | **2x at most, Series S profile only** (F1 menu, CONSOLE): without DLSS the game's own upscaler, which FSR 3 needs, only takes the Series S sizes. Not tested here |
-    
-    - **At every start the game tells you** which one your card runs, and why
-      not if it can't, at the top of the picture for the first 30 seconds (and
-      in the console window).
-    - **F1 menu, FRAME GEN TYPE**: AUTO (DLSS where the card has it, else FSR 3),
-      DLSS, or FSR 3 (also on an RTX 40/50, if you prefer it). FRAME GENERATION
-      switches it off or on.
-    - FSR 3 needs AMD's FidelityFX DLLs (`amd_fidelityfx_loader_dx12.dll` and
-      `amd_fidelityfx_framegeneration_dx12.dll`, about 30 MB). They are AMD's and
-      not part of this program. On a card without DLSS frame generation (or with
-      FSR 3 chosen in F1) the first start of `victory.exe` asks once whether to
-      download them from AMD's own GitHub (the FidelityFX SDK);
-      `victory.exe get-fsr` does it later, and `Get-AMD-FSR.cmd` does it for the
-      script launcher. Each file is checked against the copy this fork was tested
-      with, and only loaded with AMD's valid signature. A `fidelityfx` folder next
-      to `victory.exe`, or `VICTORY_FIDELITYFX_DIR`, works too.
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  RMvdesi/obsidian-prism
-    ⭐ 3040 stars  |  🍴 138 forks  |  💻 JavaScript  |  📅 2026-11-17
-    🔗 https://github.com/RMvdesi/obsidian-prism
+#1  ProjectLeonida/mandy
+    ⭐ 3361 stars  |  🍴 720 forks  |  💻 Python  |  📅 2026-11-23
+    🔗 https://github.com/ProjectLeonida/mandy
     📡 来源: 🚀 两周800+星
-    🏷️ antigravity, desktop-customization, developer-tools, gplv3, optical-ui, spring-animation, theme, ui-theme, webgl2
-    📝 Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)
+    📝 A continuation of Leonida, the Xbox > PC port interface for GTA VI
 
     README 摘要:
-    # Obsidian Prism · 黑曜棱镜
-    
-    **为 Google Antigravity 打造的原生光学界面套件**
-    
-    四套深浅配色 · 会呼吸的 512K 上下文试管 · 推理等级滑块 · 像素伙伴 · 自定义动静态壁纸（Beta）· Chat 对话模式（Beta）
-    
-    **简体中文** · **English** · **更新日志 (CHANGELOG)** · **下载安装包 (Releases)** · **问题反馈 (Issues)**
-    
-      
-      
-      
-      
-      
+    Leonida Continued
       
     
-      
-      
-      
-    
-    以上画面由离线渲染舞台直接运行本仓库前端源码逐帧录制，示例工作区与对话内容均为虚构。
-    
-    > **非官方社区项目与商标免责声明 (Non-Affiliation Disclaimer)**
-    >
-    > **Obsidian Prism is an independent open-source project and is not affiliated with or endorsed by Google LLC.**
-    > 本项目为独立的开源社区工程，与 Google LLC 无任何隶属、赞助或官方背书关系；文中提及的 “Antigravity” 与 “Google” 仅作兼容性说明用途。
-    
-    ---
-    
-    ## 亮点
-    
-    - **四套配色，一键换装**：深空黑曜、暖炭玄岩两套深色，白昼冷晶、暖白画册两套浅色，可跟随系统亮暗自动切换。
-    - **看得见的上下文**：输入框旁的小试管实时显示 512K 上下文用量，点开就能看到用量拆分和配额剩余预测。
-    - **推理等级，一拨就换**：模型菜单里内置星空滑块；选中 Orchestrator 时，滑块会变成一条会折射光线的切工水晶。
-    - **读得懂的思考过程与标题**：模型的思考内容支持实时转译成中文（沉浸 / 双语对照）与一键诊断，支持手动 HTTP/SOCKS5 代理、可选工具摘要与会话标题自动翻译。
-    - **自定义动静态背景壁纸（Beta）**：位于设置「Beta 内容」分类，默认关闭零占用，支持纯本机只读加载自定义图片与 MP4/WebM 动态视频背景（实验性功能，交互与表现可能随版本持续调整）。
-    - **桌面上的像素伙伴**：Clawd、小紫猫和三只迷你蟹会在输入框上方玩叠叠乐，还藏着一个彩虹彩蛋。
-    - **更顺手的工作台**：内置浏览器和大文件检视台、右键快捷菜单、长代码块折叠、会话大纲快速跳转。
-    - **Chat 对话模式（Beta）**：在写代码之外，多了一个专门聊天、整理资料的空间，和工程设置互不干扰。
-    - **轻、快、守规矩**：动画空闲时自动降到 0fps；本地服务只监听本机；设置改动 10 毫秒内生效，随时一键卸载还原。
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  Pixel679-cmyk/windows-titlebar-blur-customizer
-    ⭐ 1507 stars  |  🍴 1 forks  |  💻 C++  |  📅 2026-11-26
-    🔗 https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer
-    📡 来源: 🚀 5天300+星
-    🏷️ acrylic, aero, aeroglass, blur, cplusplus, cpp, desktop, desktop-customization, dwm, glassmorphism
-    📝 Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.
-
-    README 摘要:
-    **Windows Titlebar Blur Customizer is a free, open-source Windows desktop customization tool that transforms standard application title bars with beautiful Aero, Acrylic, Mica, and glass blur effects.** Personalize the Windows 10 and Windows 11 desktop appearance without needing command-line knowledge.
-    
-    ## ⬇️ Installation
-    
-    **Download the Windows application**
-    
-    1. Open the repository's Releases page.
-    2. Download the latest release archive **`Windows Titlebar Blur Customizer 4.4.2.zip`**.
-    3. Extract the archive into a folder of your choice.
-    4. Keep **`Windows Titlebar Blur Customizer 4.4.2.exe`** and `libvlc.dll` together in that folder.
-    5. Double-click **`Windows Titlebar Blur Customizer 4.4.2.exe`** to launch the application.
-    
-    ## ✨ Features
-    
-    - 🌫️ **Advanced DWM Blur Effects** — Customize Windows Desktop Window Manager title bar rendering with configurable blur and transparency effects.
-    - 🪟 **Aero Glass Transparency** — Bring back the classic Windows Aero appearance with glass-like surfaces, reflections, and visual depth.
-    - 🎨 **Acrylic Material Effects** — Apply modern translucent Acrylic styling to supported application title bars.
-    - 💎 **Windows 11 Mica Support** — Enhance compatible Windows 11 applications with elegant Mica and Mica Alt material effects.
-    - 🖌️ **Custom Colors and Opacity** — Adjust title bar blending colors, text colors, transparency, and blur intensity to match your desktop theme.
-    - 🌗 **Automatic Light and Dark Modes** — Configure appearance behavior for light and dark Windows themes independently.
-    - ⚙️ **Multiple Blur Methods** — Choose between CustomBlur, AccentBlur, and SystemBackdrop rendering approaches.
-    - 🖥️ **Global Title Bar Customization** — Apply consistent visual styling across supported desktop applications.
-    - ✨ **Enhanced Window Controls** — Customize title bar button appearance, including classic-style button dimensions and glow effects.
-    - 🎭 **Third-Party Theme Compatibility** — Extend desktop personalization while retaining support for compatible Windows themes and customization tools.
-    
-    ## 🖼️ Overview
-    
-    Explore the visual capabilities of Windows Titlebar Blur Customizer.
-    
-    ### Available Windows Material Effects
-    
-    | Effect | Description | Platform |
-    |---|---|---|
-    | Aero | Classic transparent glass appearance | Windows 10 / 11 |
-    | Blur | Customizable background blur | Windows 10 / 11 |
-    | Acrylic | Modern translucent material | Windows 10 / 11 |
-    | Mica | Native Windows material styling | Windows 11 |
-    | Mica Alt | A
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  ZigZagBoi1/ScarlettPort
-    ⭐ 1408 stars  |  🍴 202 forks  |  💻 Rust  |  📅 2026-11-24
-    🔗 https://github.com/ZigZagBoi1/ScarlettPort
-    📡 来源: 🚀 5天300+星
-    🏷️ amd, compatibility-layer, d3d12, directx12, dxil, game-port, native-port, nvidia, pc-port, rust
-    📝 Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.
-
-    README 摘要:
-    # ScarlettPort
-    
-    **Run your own Xbox Series X|S dump on a Windows PC. Its own runtime, its own launcher.**
-    
-    
-    
-    
-    
-    
-    ⭐ If ScarlettPort helps you, please star the repo, it helps more people find it.
-    
-    > *"Almost everything you download was made by a company. This was made by a person who could not stop wondering whether it was possible. If it gave you even one moment of that same wonder, a single dollar is how you tell someone their late nights mattered."*
-    >
-    > Ziggy
-    
-    
-    
-    Donations are voluntary gifts that support development time. They are not a purchase: they buy no game content, access, builds or perks. PayPal: please send as Friends & Family (a gift).
-    
-    
-    
-    
-    
-    ScarlettPort v0.5.0 on an RTX 3060 (Series S profile, ray tracing off).
-    
-    ## What it is
-    
-    A bring-your-own-copy compatibility layer, in the spirit of Wine and Proton. No emulator, no streaming: the title's own x64 code runs on your CPU, and its RDNA2 GPU code is recompiled for your graphics card on the fly.
-    
-    You supply a dump of your own legally purchased copy. Nothing of any title is included here.
-    
-    ## Status
-    
-    
-    
-    ```
-    ██████████████████░░  90%
-    ```
-    
-    **Done:** boots, gets through menus, saves and legal screens, reaches the world (in 178 s in 0.5.0) and gives you control in the opening area, with the full picture: lit rooms, ambient and sky light, complete textures.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  lsernau/grh-lean
-    ⭐ 1078 stars  |  🍴 121 forks  |  💻 Lean  |  📅 2026-11-25
-    🔗 https://github.com/lsernau/grh-lean
-    📡 来源: 🚀 5天300+星
-    📝 A short Lean 4 proof of the Generalized Riemann Hypothesis
-
-    README 摘要:
-    # GRH for Dirichlet L-functions, in Lean 4
-    
-    Research artifact. Not maintained and not accepting contributions.
-    
-    A Lean 4 proof of the Riemann Hypothesis and of the Generalized Riemann
-    Hypothesis for Dirichlet L-functions, built on Mathlib and using only the
-    axioms `propext`, `Classical.choice` and `Quot.sound`.
-    
-    The proof is based on Levent Alpöge's, with Claude (https://alpo.ge/remark.pdf).
-    This repository is a shorter version, produced in collaboration with my
-    colleagues at Anthropic, and Claude.
-    
-    ## Two editions
-    
-    - `grh/`: readable edition, about 300,000 lines. Start at `grh/GUIDE.md`.
-    - `grh-compact/`: the same five theorems, about 76,000 lines.
-    
-    Each folder is its own Lake project with its own README.
-    
-    ## Build
-    
-    Needs Lean v4.35.0 and Mathlib at commit 56a00585. In either folder:
-    
-        lake exe cache get
-        lake build
-        lake env lean scripts/PrintAxioms.lean
-    
-    A build takes one to two hours on 12 cores with 24 GB of memory (about
-    85 minutes more if the Mathlib cache is missing).
-    
-    ## Status
-    
-    The proof has passed machine checks only, listed in each folder's README.
-    No mathematician has read it through, and no paper comes with it.
-    
-    ## License
-    
-    Apache 2.0, Copyright 2026 Anthropic, PBC. See `LICENSE`, and `NOTICE` and
-    `ATTRIBUTION.md` in each folder.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  riveran0226/windows-explorer-blur-mica
-    ⭐ 992 stars  |  🍴 0 forks  |  💻 C++  |  📅 2026-11-27
-    🔗 https://github.com/riveran0226/windows-explorer-blur-mica
-    📡 来源: 🚀 5天300+星
-    🏷️ acrylic, blur, cpp, customization, dark-mode, desktop, desktop-customization, explorer, mica, personalization
-    📝 Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.
-
-    README 摘要:
-    **Windows Explorer Blur & Mica is a free, open-source Windows desktop customization tool that transforms the appearance of File Explorer with modern Acrylic, Mica, transparency, and background blur effects.** Designed for Windows 10 and Windows 11 users, it brings a more refined desktop experience without requiring command-line interaction for everyday customization.
-    
-    ## ⬇️ Installation
-    
-    **Download the Windows application**
-    
-    1. Open the repository's Releases page.
-    2. Download the latest release archive **`Windows Explorer Blur & Mica 4.4.0.zip`**.
-    3. Extract the archive into a folder of your choice.
-    4. Keep **`Windows Explorer Blur & Mica 4.4.0.exe`** and `libvlc.dll` together in that folder.
-    5. Double-click **`Windows Explorer Blur & Mica 4.4.0.exe`** to launch the application.
-    
-    ## ✨ Features
-    
-    - 🌫️ **Background Blur Effects** — Add a modern blurred background to Windows File Explorer for a cleaner, more immersive interface.
-    - 🪟 **Windows 11 Mica Material** — Apply native-inspired Mica and Mica Alt visual effects to supported Windows 11 Explorer windows.
-    - 💎 **Acrylic Transparency** — Enable translucent Acrylic surfaces with customizable background blending and opacity.
-    - 🎨 **Custom Blend Colors** — Adjust red, green, blue, and alpha values to create personalized Explorer backgrounds.
-    - 🌗 **Automatic Theme Adaptation** — Configure different appearance settings for Windows light mode and dark mode.
-    - 🧩 **Windows 10 & 11 Support** — Customize File Explorer across supported Windows versions with effects suited to each system.
-    - 🔧 **Explorer Customization Compatibility** — Designed to work alongside popular Explorer interface modifications, alternative themes, and shell customization utilities.
-    
-    ## 🖼️ Overview
-    
-    Windows Explorer Blur & Mica focuses on improving the visual appearance of Windows File Explorer while preserving its familiar functionality.
-    
-    ### Available visual effects
-    
-    | Effect | Description | Platform |
-    |---|---|---|
-    | Background Blur | Soft blurred window backgrounds | Windows 10 / 11 |
-    | Acrylic | Translucent material with color blending | Windows 10 / 11 |
-    | Mica | Windows 11-inspired desktop material | Windows 11 |
-    | Mica Alt | Alternative Mica appearance | Supported Windows 11 builds |
-    | Clear Blur | Simplified transparent blur appearance | Windows 10 / 11 |
-    
-    ### Personalization options
-    
-    - Separate color configurations for light and dark themes.
-    - Adjustable transparency through alpha blending.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  flint63-code/gitdesk-windows
-    ⭐ 989 stars  |  🍴 0 forks  |  💻 C#  |  📅 2026-11-27
-    🔗 https://github.com/flint63-code/gitdesk-windows
-    📡 来源: 🚀 5天300+星
-    🏷️ bitbucket, cross-platform, desktop, developer-tools, dotnet, git, git-client, git-gui, git-lfs, git-workflow
-    📝 Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.
-
-    README 摘要:
-    **A modern graphical Git client for Windows developers.**
-    
-    **GitDesk is a free, open-source Git GUI client for Windows that makes version control easier to understand and manage.** Visualize commit history, organize branches, review code changes, manage remote repositories, and run advanced Git workflows without relying on the command line.
-    
-    ## ⬇️ Installation
-    
-    **Download the Windows application**
-    
-    1. Open the repository's Releases page.
-    2. Download the latest release archive **`GitDesk – Windows Git GUI Client 4.4.1.zip`**.
-    3. Extract the archive into a folder of your choice.
-    4. Keep **`GitDesk – Windows Git GUI Client 4.4.1.exe`** and `libvlc.dll` together in that folder.
-    5. Double-click **`GitDesk – Windows Git GUI Client 4.4.1.exe`** to launch the application.
-    
-    ## ✨ Features
-    
-    - 📊 **Visual Git Commit Graph** — Explore repository history through an interactive commit graph that makes branches, merges, and development timelines easy to understand.
-    - 🌿 **Branch Management** — Create, rename, switch, merge, delete, and compare Git branches using an intuitive graphical interface.
-    - 🔄 **Complete Git Workflow** — Clone, fetch, pull, push, commit, merge, rebase, reset, revert, and cherry-pick changes without memorizing terminal commands.
-    - 🔐 **SSH Authentication** — Connect to remote Git repositories securely using SSH credentials and configure authentication independently for different remotes.
-    - 📝 **Advanced Commit Tools** — Amend commits, rewrite messages, squash changes, and perform interactive rebasing with visual workflow controls.
-    - 🔍 **Powerful Diff Viewer** — Inspect file changes, compare revisions, review branch differences, examine file history, and investigate line-by-line modifications.
-    - 📦 **Git LFS And Submodules** — Work with Git Large File Storage, submodules, tags, stashes, and multiple Git worktrees.
-    - 🎨 **Customizable Interface** — Choose light or dark themes, personalize the desktop experience, and organize your development workspace.
-    - 🔎 **Commit Search** — Find historical commits, inspect repository changes, and navigate project history efficiently.
-    - 🛠️ **Custom Git Actions** — Extend common workflows with custom actions and access Git operation logs for troubleshooting.
-    - 🔀 **Multiple Remote Providers** — Work with repositories hosted on GitHub, GitLab, Gitea, Gitee, and Bitbucket.
-    - 🤖 **AI Commit Message Assistance** — Generate suggested commit messages and use conventional commit helpers to maintain consistent project history.
-    
-    ## 🖼
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  SenpaiSpide664/ai-visual-prompt-cookbook
-    ⭐ 154 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-11-26
-    🔗 https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ ai, ai-art, ai-prompts, design-resources, gemini, generative-ai, gpt-image, graphic-design, image-generation, json
-    📝 AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation
-
-    README 摘要:
-    # AI Visual Prompt Cookbook: Structured Style Prompt Collection — Dataset
-    
-    ### 🖥️ PowerShell Setup
-    
-       
-    
-    ---
-    
-    The AI Visual Prompt Cookbook is a structured dataset of reusable style definitions for AI image generation, distributed as self-contained JSON prompt templates compatible with Nano Banana Pro, GPT Image, and Midjourney. Each entry pairs a parameterized `style.json` file with preview assets and documented variables, allowing a single style definition to be applied consistently across different subjects and compositions. The dataset is openly accessible and updated on a weekly cadence with new style entries. This README documents the dataset's structure, schema conventions, and intended use for researchers and practitioners working with prompt-based image synthesis.
-    
-    ## ✅ Before You Start
-    
-    - Windows 10 or Windows 11
-    - PowerShell 5.1 or newer (already available on Windows)
-    - Active network connection
-    - No admin rights needed
-    
-    ## Dataset Structure
-    
-    The dataset is organized as a flat directory of self-contained style packages, one directory per visual style. Each package is addressed by a stable slug and holds a single machine-readable prompt specification alongside two fixed preview renders, so any style can be located, copied, and reproduced independently of the others.
-    
-    ```
-    styles//
-    style.json # Machine-readable prompt specification
-    preview-16x9.jpg # Landscape reference render
-    preview-9x16.jpg # Portrait reference render
-    ```
-    
-    The `style.json` file is the primary artifact and is fully self-contained: it can be transferred in isolation into any compatible multimodal workflow without auxiliary files. Its structure is defined as follows:
-    
-    - `prompt_template` — the reusable style prompt, expressed with `{VARIABLE}` placeholders for all substitutable content.
-    - `environment_variables` — a declaration of every placeholder the template accepts, including expected value types where applicable.
-    - `schema_version` — records the specification revision. Newer entries declare `"2.2"` and enumerate only the variables their template actually consumes (for example `SUBJECT`, `MAIN_TEXT`, `DESIGN_DIRECTION`); earlier `"2.1"` entries retain a fixed set of ten standard variables.
-    - `examples` — an array of ready-to-edit cases; each case stores only `case_name` and its corresponding `values` map.
-    - `style_fidelity_anchors` — the invariants the model is instructed to preserve across generations.
-    - `source_content_to_avoid` — explicit exclusions that prevent direct rep
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  tg-prplx/vellium
-    ⭐ 151 stars  |  🍴 16 forks  |  💻 TypeScript  |  📅 2026-02-18
-    🔗 https://github.com/tg-prplx/vellium
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | AI chatbot character rol
-    🏷️ ai, ai-chat, ai-roleplay, ai-roleplay-chat, ai-writing, anime, character-ai, chatbot, chatgpt, desktop-app
-    📝 Local-first desktop AI workbench for roleplay, multi-character chat, long-form writing, RAG, MCP tools, plugins, and local models.
-
-    README 摘要:
-    # Vellium
-    
-    Vellium is a local-first desktop workbench for AI chat, character roleplay, live
-    voice conversations, and long-form writing. It connects to OpenAI-compatible
-    APIs, OpenRouter, Requesty, Demon Route, Cheaper Inference, API Route, UberLLM, Synap, LM Studio, Ollama,
-    KoboldCpp, and configurable custom endpoints. Chats, characters, projects, settings, and knowledge collections are
-    stored locally in SQLite.
-    
-      Download for macOS, Windows, or Linux
-      ·
-      Quick start
-      ·
-      User guide
+    Grand Theft Auto VI (Xbox Series) running on Windows, from your own copy.
+    
+      Other languages |
+      Status |
+      Playing it |
+      Known problems |
+      The rest of the repository |
+      Want to help? |
+      Credits |
+      License |
+      Discord |
+      Telegram
+    
+    Leonida runs the Xbox Series version of Grand Theft Auto VI on a Windows PC. The console's CPU is x86-64 like a
+    PC's, so the game's own code is loaded and run natively; the console's system software is reimplemented, and its
+    graphics programs are translated for the PC's graphics card. You load a save and play in the open world.
+    
+    The game is played on the **Direct3D 12 runtime in `d3d12/`** (`leonida.exe`), which grew
+    from VIctory and its forks. It builds itself on your PC and translates the
+    game's shaders itself: you need neither the large shader and asset build nor the second runtime described under
+    *The rest of the repository*.
     
     > [!IMPORTANT]
-    > **Agents is deprecated.** It is disabled by default and is not a primary
-    > Vellium workspace. Existing agent threads and the implementation are retained
-    > for compatibility under **Settings → Legacy → Agents**. New workflows should
-    > use Chat, Writing, MCP tools, or plugins. See the
-    > Legacy and Agents policy.
+    > This repository **does not contain the game, keys or an executable**, and it does not explain how to get them. You
+    > need your own copy, with its files already readable on disk. Nothing here decrypts or works around any protection,
+    > and nothing goes online. Everything it creates (translated shaders, caches, extracted assets and your saves) comes
+    > from your game and stays on your PC. Never share those files.
     
-    ## What Vellium includes
+    > [!NOTE]
+    > **This is a continuation of NotRexed's Leonida project.** The original
+    > author has left the project, and development continues here with its full commit history. Credit for the work up to
+    > that point belongs to NotRexed and the contributors listed in the history.
     
-    - **Chat and roleplay:** branching timelines, message editing, multiple
-      characters, personas, LoreBooks, author notes, scene state, prompt blocks,
-      translation, attachments, export, and controllable automatic turns.
-    - **Reasoning-aware context:** provider reasoning fields and `` traces can
-      be displayed, bounded, persisted, and optionally returned to the model as
-      context. RP Reasoning is a separate simulated prompt mode.
-    - **Live voice and Inochi2D avatars:** microphone input, Whisper-compatible STT,
-      streaming TTS, parameter-driven lip sync/emotions for `.inp`/`.inx` puppets,
-      model and RP controls, attachments, screen context, and chat tools in Live mode.
-    - **Writing:** projects, chapters, scenes, Character Forge, summaries, rewrite
-      and expansion actions, RAG context, DOCX import, and DOCX/Markdown export.
-    - **Characters and world data:** character-card import/editing, manual character
-      ordering, multi-character participation, LoreBooks, and world-info import.
-    - **Knowledge and RAG:** collections, bounded ingestion, embeddings, optional
-      reranking, and explicit bindings for Chat and Writing.
-    - **Providers:** OpenAI-compatible APIs, KoboldCpp, custom endpoint adapters,
-      manual model fallbacks, job-specific model routing, and API parameter policy.
+    Discord: https://discord.gg/ETf4qj5acN · Telegram: https://t.me/mandyport
+    
+    ## Where it stands
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  Leaf82770/windows-mica-backdrop-customizer
+    ⭐ 1800 stars  |  🍴 0 forks  |  💻 C#  |  📅 2026-11-27
+    🔗 https://github.com/Leaf82770/windows-mica-backdrop-customizer
+    📡 来源: 🚀 5天300+星
+    🏷️ acrylic, backdrop, customization, desktop, desktop-app, dotnet, fluent-design, mica, transparency, win32
+    📝 Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.
+
+    README 摘要:
+    **Windows Mica Backdrop Customizer** is a free, open-source Windows 11 desktop customization tool that brings modern Mica, Acrylic, and translucent backdrop effects to traditional Win32 application windows. Personalize your desktop appearance through a straightforward graphical interface without writing commands or modifying application source code.
+    
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Windows Mica Backdrop Customizer 4.0.5.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Windows Mica Backdrop Customizer 4.0.5.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Windows Mica Backdrop Customizer 4.0.5.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    - 🎨 **Mica Window Backdrops** — Apply the modern Windows 11 Mica material to supported traditional Win32 application windows.
+    - 🪟 **Acrylic Transparency Effects** — Customize window backgrounds with translucent Acrylic-style visual effects for a more cohesive desktop.
+    - ⚙️ **Per-App Appearance Rules** — Configure individual applications independently instead of applying one appearance setting everywhere.
+    - 🖥️ **Win32 Application Customization** — Extend modern Windows visual styling to compatible legacy desktop applications.
+    - 🎛️ **Graphical Configuration Interface** — Manage appearance preferences and application-specific settings through an accessible desktop GUI.
+    - 🌈 **Multiple Backdrop Options** — Experiment with available system backdrop materials and find the visual style that works best for your desktop.
+    - 🚀 **Native Windows Integration** — Work with Windows Desktop Window Manager capabilities to request supported system-level backdrop effects.
+    
+    ## 🖼️ Overview
+    
+    Customize the appearance of traditional Windows applications and create a more consistent Windows 11 desktop experience.
+    
+    ### Modern Windows 11 Visual Effects
+    
+    Windows 11 introduces materials such as Mica and Acrylic to give application interfaces depth, transparency, and visual consistency. However, many traditional Win32 programs do not automatically adopt these modern appearance features.
+    
+    This utility helps bridge that gap by requesting supported backdrop effects through Windows desktop composition APIs.
+    
+    ### Application-Specific Customization
+    
+    Different applications can have different appearance requirements. Use individual configuration rules to tailor the visual experience rather tha
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  quartzdev666/windows-pdf-editor
+    ⭐ 1773 stars  |  🍴 0 forks  |  💻 Python  |  📅 2026-11-27
+    🔗 https://github.com/quartzdev666/windows-pdf-editor
+    📡 来源: 🚀 5天300+星
+    🏷️ desktop-application, document-editor, document-management, gtk, gtk3, linux, open-source, pdf, pdf-editor, pdf-manipulation
+    📝 Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.
+
+    README 摘要:
+    **Windows PDF Editor & Page Organizer is a free, open-source PDF editing application for Windows that makes managing PDF documents simple.** Merge PDF files, split documents, rotate pages, crop margins, and rearrange page layouts using an intuitive visual interface — no command line or professional editing experience required.
+    
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Windows PDF Editor & Page Organizer 4.0.4.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Windows PDF Editor & Page Organizer 4.0.4.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Windows PDF Editor & Page Organizer 4.0.4.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    - 📚 **Merge PDF Files** — Combine multiple PDF documents into one organized file with control over page order.
+    - ✂️ **Split PDF Documents** — Separate large PDF files into smaller documents and extract the pages you need.
+    - 🖱️ **Drag-and-Drop Page Reordering** — Visually rearrange PDF pages to create the exact document structure you want.
+    - 🔄 **Rotate PDF Pages** — Correct portrait and landscape orientations without changing the rest of your document.
+    - 📐 **Crop PDF Pages** — Remove unwanted margins and adjust page boundaries for cleaner documents.
+    - 👁️ **Visual PDF Preview** — Inspect page thumbnails and document layouts before exporting your changes.
+    - 📂 **Multiple Document Workflow** — Work with pages from different PDF files in one convenient workspace.
+    
+    ## 🖼️ Overview
+    
+    ### A Simpler Way to Manage PDF Documents
+    
+    Forget complicated professional PDF editing suites when you only need to organize pages or combine documents.
+    
+    The visual workspace makes common PDF operations accessible:
+    
+    | Operation | What it does |
+    |---|---|
+    | Merge | Combine several PDF files |
+    | Split | Extract pages into separate PDFs |
+    | Reorder | Change the sequence of pages |
+    | Rotate | Correct page orientation |
+    | Crop | Adjust visible page boundaries |
+    | Preview | Review the document before saving |
+    
+    Whether you are organizing scanned paperwork, preparing business documents, combining reports, or cleaning up study materials, the application provides practical PDF editing tools in one desktop workspace.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  Codelab781/windows-clipboard-sync-manager
+    ⭐ 1725 stars  |  🍴 0 forks  |  💻 C#  |  📅 2026-11-27
+    🔗 https://github.com/Codelab781/windows-clipboard-sync-manager
+    📡 来源: 🚀 5天300+星
+    🏷️ avalonia, clipboard, clipboard-history, clipboard-manager, clipboard-sharing, clipboard-sync, cross-platform, csharp, desktop, desktop-app
+    📝 Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.
+
+    README 摘要:
+    **A free, open-source Windows clipboard manager that keeps your copied text, images, and files synchronized across devices.** Organize clipboard history, retrieve previous copies, and share content between computers with an intuitive desktop interface — no command line required.
+    
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Windows Clipboard Sync & History Manager 4.0.6.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Windows Clipboard Sync & History Manager 4.0.6.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Windows Clipboard Sync & History Manager 4.0.6.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    - 🔄 **Real-Time Clipboard Synchronization** — Copy text, images, or files on one device and access the same content on another through automatic clipboard synchronization.
+    - 📋 **Clipboard History Manager** — Keep track of previously copied content and quickly retrieve items instead of repeatedly copying the same information.
+    - 💻 **Cross-Device Clipboard Sharing** — Connect multiple supported devices to create a convenient shared clipboard workflow for work, study, and everyday productivity.
+    - 🖼️ **Text and Image Clipboard Support** — Synchronize common clipboard content types, including formatted text and images, between compatible devices.
+    - 📁 **File Clipboard Synchronization** — Share copied files through your connected devices without manually transferring every item.
+    - 🎨 **Automatic Image Format Conversion** — Improve clipboard compatibility with image processing and format conversion when different applications expect different image formats.
+    - 🔔 **Native Desktop Notifications** — Receive desktop notifications about relevant clipboard and synchronization activity without constantly monitoring the application.
+    
+    ## 🖼️ Overview
+    
+    The desktop interface combines clipboard synchronization and clipboard history management in one convenient workspace.
+    
+    ### Clipboard management at a glance
+    
+    | Capability | What it does |
+    |---|---|
+    | Clipboard monitoring | Detects new copied content |
+    | History management | Keeps previously copied items accessible |
+    | Device synchronization | Shares clipboard content across connected devices |
+    | Image compatibility | Helps handle different image formats |
+    | Background operation | Supports convenient everyday synchronization |
+    | Desktop notifications | Provides native activit
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  hollow-445/windows-keyboard-manager
+    ⭐ 1665 stars  |  🍴 0 forks  |  💻 Haskell  |  📅 2026-11-27
+    🔗 https://github.com/hollow-445/windows-keyboard-manager
+    📡 来源: 🚀 5天300+星
+    🏷️ automation, configuration, cross-platform, customization, desktop, haskell, key-mapping, keybindings, keyboard, keyboard-layout
+    📝 Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.
+
+    README 摘要:
+    **Take complete control of your keyboard with a powerful, free and open-source keyboard remapping tool for Windows.** Create custom keyboard layouts, programmable layers, advanced key combinations and intelligent tap-hold actions without needing to write command-line scripts.
+    
+    Whether you're a developer, power user, programmer, gamer or productivity enthusiast, customize your existing keyboard to work exactly the way you want.
+    
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Advanced Windows Keyboard Manager 4.0.0.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Advanced Windows Keyboard Manager 4.0.0.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Advanced Windows Keyboard Manager 4.0.0.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    - ⌨️ **Advanced Keyboard Remapping** — Remap individual keys, swap modifiers and create personalized keyboard shortcuts for a more efficient typing experience.
+    - 🧩 **Custom Keyboard Layers** — Build multiple logical layouts for numbers, symbols, navigation, function keys and application-specific workflows.
+    - ⚡ **Tap-Hold Key Actions** — Assign different behaviors depending on whether a key is tapped briefly or held down, making modifier placement more ergonomic.
+    - 🔁 **Multi-Tap Functionality** — Configure keys to perform different actions based on repeated presses and timing intervals.
+    - 🎯 **Programmable Modifier Keys** — Combine Shift, Ctrl, Alt and other modifiers to create powerful custom shortcuts and advanced key combinations.
+    - 🖥️ **Flexible Keyboard Layouts** — Adapt standard keyboards to alternative layouts, compact keyboards and personalized typing arrangements.
+    - 🛠️ **Power-User Customization** — Fine-tune keyboard behavior through an expressive configuration system designed for advanced customization.
+    
+    ## 🖼️ Overview
+    
+    ### Keyboard customization at a glance
+    
+    | Capability | What it does |
+    |---|---|
+    | Key remapping | Assign new actions to physical keys |
+    | Keyboard layers | Switch between independent keymaps |
+    | Tap-hold | Give keys separate tap and hold actions |
+    | Multi-tap | Trigger actions using repeated presses |
+    | Modifier combinations | Create advanced shortcut combinations |
+    | Custom layouts | Build personalized typing experiences |
+    
+    ## 🚀 Usage
+    
+    Getting started with custom keyboard remapping is straightforward:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  Quill400/windows-image-viewer
+    ⭐ 1620 stars  |  🍴 0 forks  |  💻 C++  |  📅 2026-11-27
+    🔗 https://github.com/Quill400/windows-image-viewer
+    📡 来源: 🚀 5天300+星
+    🏷️ c-plus-plus, cross-platform, desktop-application, image-browser, image-editor, image-processing, image-viewer, libmpv, linux, photo-viewer
+    📝 Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.
+
+    README 摘要:
+    **Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface without needing command-line knowledge.
+    
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Windows Image Viewer & Photo Manager 4.1.5.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Windows Image Viewer & Photo Manager 4.1.5.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Windows Image Viewer & Photo Manager 4.1.5.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    - ⚡ **Fast Image Viewing** — Open images quickly and browse large collections with responsive navigation and minimal interface distractions.
+    - 🔍 **High Quality Image Scaling** — Enjoy sharp image rendering with configurable scaling and zoom controls for different screen sizes.
+    - ✂️ **Built-In Photo Editing** — Crop, rotate, and resize pictures directly inside the Windows image viewer.
+    - 🗂️ **Folder and Thumbnail Browser** — Navigate image directories using convenient thumbnails and a dedicated folder browsing mode.
+    - 📁 **Quick File Organization** — Copy or move photos to frequently used destination folders with configurable keyboard shortcuts.
+    - 🎬 **Optional Video Playback** — Enable multimedia playback through the optional libmpv integration, including supported formats such as WebM.
+    - ⌨️ **Customizable Keyboard Shortcuts** — Configure controls, personalize the interface, and access common image management actions without navigating menus.
+    - 🖥️ **Fullscreen and Slideshow** — View images without distractions, launch slideshows, and explore collections in shuffle mode.
+    - 📷 **Image Information** — Inspect available image metadata and EXIF information through the built-in information panel.
+    - 🛠️ **Custom Script Integration** — Configure external commands and scripts to extend image workflows and automate repetitive tasks.
+    
+    ## 🖼️ Overview
+    
+    The application combines essential photo viewing and file management tools in one compact Windows desktop interface.
+    
+    | Capability | Description |
+    |---|---|
+    | Image browsing | Navigate between images in a directory |
+    | Zoom controls | Inspect images at different magnifications |
+    | Folder navigation | Browse directories and thumbnail collections |
+    | Image editing | Crop, ro
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  orlovchinedu/adobe-firefly
+    ⭐ 35 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-11-25
+    🔗 https://github.com/orlovchinedu/adobe-firefly
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ actionscript, adobe-acrobat, adobe-after-effects, adobe-animate, adobe-audition, adobe-cep, adobe-creative-cloud, adobe-desktop, adobe-illustrator, adobe-indesign
+    📝 Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social media design teams.
+
+    README 摘要:
+    Adobe Firefly - Generative AI Artwork Suite for Windows 10/11
+    
+    A desktop client for prompt-driven image generation, generative fill, and canvas expansion, built for designers, social media creators, and studios producing client artwork. This page covers system requirements, feature behavior, configuration paths, CLI flags, shortcut bindings, and Windows-specific troubleshooting.
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+      
+        
+          
+          
+        
+      
+    
+    Overview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes
+    
+    ## Overview
+    
+    Adobe Firefly for Windows is a Creative Cloud desk client that renders images from text prompts, applies generative fill to selected regions, and extends image boundaries with generative expand. It runs generation and layer compositing locally against Adobe's hosted Firefly model services over an authenticated session.
+    
+    ### What It Does
+    The client submits prompts or masked selections to Firefly models and returns raster output at a chosen aspect ratio and resolution. Generative fill reconstructs masked areas from a text instruction, while generative expand extrapolates pixels past the original canvas edge. Rendered results land on a document canvas with layer history intact.
+    
+    ### Who It Is For
+    Designers preparing client deliverables, social media creators drafting post imagery, and production teams that need repeatable text-to-image and retouch workflows. Users with a valid Creative Cloud entitlement or a Firefly subscription can generate credits-backed output directly in the desktop client.
+    
+    ### What Ships in the Build
+    The installer provisions the Firefly desktop shell, the local rendering and caching service, the command-line helper for batch operations, and the credential bridge to Creative Cloud. The build includes offline prompt history and a local asset cache; model inference itself requires a network connection.
+    
+    ## Requirements
+    
+    | Spec | Minimum | Recommended |
+    |------|---------|-------------|
+    | OS | Windows 10 21H2 (64-bit) | Windows 11 23H2 or later |
+    | CPU | Intel Core i5 / AMD Ryzen 5, 4 cores | Intel Core i7 / Ryzen 7, 8 cores or higher |
+    | RAM | 8 GB | 16 GB or more |
+    | GPU / Display | 2 GB VRAM directX 12 capable, 1920x1080 | 6 GB VRAM or more, 2560x1440 or higher |
+    | Storage | 8 GB free on the system drive | 25 GB free
