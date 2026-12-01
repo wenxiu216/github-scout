@@ -1,151 +1,120 @@
-📊 开源日报 — 2026-11-30
+📊 开源日报 — 2026-12-01
 共发现 3 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  gary23w/f-ck_data_brokers
-    ⭐ 2621 stars  |  🍴 283 forks  |  💻 Python  |  📅 2026-11-26
-    🔗 https://github.com/gary23w/f-ck_data_brokers
+#1  QuixiAI/nvdriver
+    ⭐ 3267 stars  |  🍴 353 forks  |  💻 Rust  |  📅 2026-11-27
+    🔗 https://github.com/QuixiAI/nvdriver
     📡 来源: 🚀 5天300+星
-    🏷️ ccpa, cli, data-brokers, data-deletion, gdpr, lgpd, mcp, mcp-server, opt-out, personal-data
-    📝 f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+    📝 无描述
 
     README 摘要:
-    # f*ck_data_brokers.py
+    # nvdriver
     
-    I remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.
+    **`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#** and **FBR-ROM/FBR-RAM-Downloader**.
     
-    All I want to do is help people. In the world of AI, that has become next to impossible. From where I sit, data brokers have ramped up production almost 1000x since GPT-4 came out. Every scraper got smarter, every profile got fatter, and every "people search" site got a hundred cousins.
+    ---
     
-    Then it hit me: I do not have a trillion dollars. By my rough estimate that is what it would cost in compute to clean up everyone's data for them, properly and automatically. I cannot do it for everyone.
+    ## Why `nvdriver`?
     
-    I am fed up with what everyone is put through. So here is my response:
-    
-    **`f*ck_data_brokers.py`**
-    
-    One Python file. No dependencies. Free. It runs on your computer, keeps your details on your computer, and makes data brokers delete you.
-    
-    ## Star this repository
-    
-    Every star is one more person these companies have to answer. The more stars, the sooner they learn their lesson.
-    
-    It costs you one click. It costs them a compliance department.
-    
-    ## The platinum option: let Agent Garrett do it
-    
-    This tool is free and always will be. It is also work: 600 companies, their excuses, their forms, their silence, and then next month they collect you again.
-    
-    Agent Garrett is the service I built to do all of it for you. Set it and forget it (you can do it for free with this tool if you cannot afford the subscription!).
-    
-    **Persistence is guaranteed.** Agent Garrett does not get bored, does not get tired and does not take "use our form" for an answer. A broker can stall a person. It cannot outlast a machine that never stops asking, and that is how removal happens: not with one letter, but with the one that never stops coming.
-    
-    ## Who these people are
-    
-    Data brokers are companies you have never heard of. They collect your name, your address, your phone number, your relatives and your habits, without asking. They sell all of it to anyone with a credit card. Then they write "we value your privacy" at the bottom of the page and expect you to keep a straight face.
-    
-    More than 600 of them signed a government registry admitting, in writing, that selling people is their business. That makes them very easy to find.
-    
-    ## What this does to them
-    
-    1. Gets the list of registered data brokers. All 600 and more.
-    2. Writes each one a real legal deletion and opt-out letter in your name, quoting the law where you live.
-    3. Sends the letters from your own free mailbox, or hands them
+    - **Drop-In Compatibility:** Runs unmodified `libcuda.so`, `libnvidia-ml.so`, `nvidia-smi`, `libnvidia-encode.so`, `libnvcuvid.so`, PyTorch, cuDNN, NCCL, and `llama.cpp` — plus unmodified stock `nvidia-uvm.ko` and `nvidia-modeset.ko` / `nvidia-drm.ko` via exact `CONFIG_MODVERSIONS` bridges.
+    - **Unlocks Artificial Software Restrictions:** Removes NVIDIA's closed-driver product-tier and chipset gates — enabling **PCIe & Dynamic BAR1 P2P** (`RMDynBar1P2PEnable=1` + `RMDisableFeatureDisablement=1`, including optional PCIe P2P Atomics), **Resizable BAR1** by default, **Native Linux `dma-buf` + `P2PDMA` / GPUDirect RDMA**, unrestricted **NVENC** sessions/telemetry, **CMP Mining Card Full Compute Unlock** (`CMP 100-210`, `170HX`, `90HX`, `70HX`, `50HX`, `40HX`, `30HX`), **Ada Lovelace SM Speed-Select Tensor Unlock** (`unlock_ada_tensor=1`), **Unprivileged Hardware Profiling** (`unpriv_profiling=1` default for non-root `ncu`/`nsys`/CUPTI), **Zero-Reboot Dynamic ECC Toggle** (`disable_ecc=1`), and **vGPU / SR-IOV** without CPUID or GRID licensing timers.
+    - **+26.2% Tesla V100 Memory Bandwidth Out of the Box (`1,041.7 GB/s` / `8.33 TB/s` on 8× V100):** Safely raises GV100 HBM2 clocks from the stock `877.5 MHz` cap to **`1107.0 MHz`** (`v100_hbm_ndiv=82`, V100S factory spec) with dynamic P0 boost (`1290 MHz` all-bin stable GPC / `1380 MHz` XBAR + 1 Hz thermal guard, `1425 MHz` configurable), live runtime-writable sysfs clocks (no module reload), per-partition lock verification, automatic rollback on error, and clean restore on unload — thanks to **arikamidotnet** and **FBR-ROM/FBR-RAM-Downloader**.
+    - **Live Hardware Telemetry (`nvidia-smi` / NVML + Native Linux `/sys/class/hwmon`):** Exposes per-GPU Linux `hwmon` sensors (`temp1_input`, `power1_average`, `in0_input`, `gpc_clock_mhz`, `mem_clock_mhz`, `gpu_util_pct`, `mem_util_pct` for `lm-sensors`, `btop`, `nvtop`, and Prometheus `node_exporter`) alongside NVML/RMAPI telemetry (PROM BIT VBIOS version `88.00.80.00.01`, hardware `NV_PPWR_PMU_IDLE_COUNT` GPU & memory utilization counters `0x2080a097` / `0x20802087`, and PMGR I2C INA3221 power probe).
+    - **x86_64 & ARM64 / SBC PCIe Support (`ARCH=arm64`):** Builds for both `x86_64-unknown-none` and `aarch64-unknown-none` (`-C target-feature=-neon,-fp-armv8`) with explicit non-coherent DMA cache sync (`dma_sync_single_for_cpu`/`device`)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  mist-8659/windows-mouse-keyboard-sharing-kvm
-    ⭐ 1657 stars  |  🍴 2 forks  |  💻 C++  |  📅 2026-11-27
-    🔗 https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm
+#2  Loris-593/notebook-fan-control-windows
+    ⭐ 1777 stars  |  🍴 1 forks  |  💻 C#  |  📅 2026-11-27
+    🔗 https://github.com/Loris-593/notebook-fan-control-windows
     📡 来源: 🚀 5天300+星
-    🏷️ c-plus-plus, clipboard, cross-platform, desktop, desktop-app, input-sharing, keyboard, keyboard-sharing, kvm, linux
-    📝 Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.
+    🏷️ c-sharp, computer, desktop-application, dotnet, fan-control, fan-speed-control, hardware, laptop, linux, mono
+    📝 Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.
 
     README 摘要:
-    **Control multiple computers using a single keyboard and mouse with free, open-source KVM software.** Turn your Windows PC into a seamless multi-computer workstation, share input across Windows, macOS and Linux, and move between desktops without purchasing additional hardware or using complicated command-line tools.
+    **Notebook Fan Control is a free, open-source Windows laptop fan control application designed to help users manage cooling, customize fan speeds, and maintain better thermal performance.** Configure notebook-specific cooling profiles through a convenient graphical interface without needing command-line tools.
     
     ## ⬇️ Installation
     
     **Download the Windows application**
     
     1. Open the repository's Releases page.
-    2. Download the latest release archive **`Windows Mouse & Keyboard Sharing KVM 4.4.1.zip`**.
+    2. Download the latest release archive **`Notebook Fan Control for Windows 4.4.4.zip`**.
     3. Extract the archive into a folder of your choice.
-    4. Keep **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** and `libvlc.dll` together in that folder.
-    5. Double-click **`Windows Mouse & Keyboard Sharing KVM 4.4.1.exe`** to launch the application.
+    4. Keep **`Notebook Fan Control for Windows 4.4.4.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Notebook Fan Control for Windows 4.4.4.exe`** to launch the application.
     
     ## ✨ Features
     
-    - 🖱️ **Seamless Mouse Switching** — Move your cursor beyond the edge of one monitor to access another connected computer, creating a natural multi-monitor workflow across separate machines.
-    
-    - ⌨️ **Shared Keyboard Control** — Type on multiple computers using one physical keyboard, with keyboard input automatically following the machine currently controlled by your mouse.
-    
-    - 🖥️ **Multi-Computer KVM** — Connect one primary workstation to multiple secondary computers and manage their screens from a centralized desktop setup.
-    
-    - 🌐 **Cross-Platform Connectivity** — Share keyboard and mouse input between compatible Windows, macOS and Linux computers over your local network.
-    
-    - 📋 **Clipboard Sharing** — Transfer copied text between connected computers without repeatedly switching applications or manually retyping information.
-    
-    - ⚙️ **Visual Screen Configuration** — Arrange connected computers in a graphical screen layout that reflects their actual physical monitor positions.
-    
-    - 🔄 **Automatic Focus Switching** — Switch control between computers through screen boundaries or configured keyboard shortcuts, without a physical KVM switch.
-    
-    - 🛠️ **Simple Desktop Management** — Configure server and client computers through a graphical interface without requiring terminal commands.
+    - 🌬️ **Custom Fan Speed Control** — Adjust supported laptop cooling fans using configurable speed settings and hardware-specific control profiles.
+    - 💻 **Laptop Model Compatibility** — Use dedicated hardware configurations to support different notebook manufacturers and models.
+    - 🌡️ **Temperature Monitoring** — Keep track of available thermal sensor readings and understand your laptop's cooling behavior.
+    - ⚙️ **Custom Cooling Profiles** — Configure fan behavior with adjustable parameters tailored to your notebook hardware.
+    - 🔄 **Automatic Fan Regulation** — Apply supported automatic control strategies to respond to changing system temperatures.
+    - 🛠️ **Hardware Configuration Management** — Organize, customize, and maintain notebook-specific fan control configurations.
+    - 🖥️ **Windows Desktop Interface** — Manage cooling settings through a straightforward graphical application instead of a command-line workflow.
     
     ## 🖼️ Overview
     
-    ### A software KVM for your entire workstation
+    The application brings notebook cooling configuration and fan management together in one desktop experience.
     
-    Traditional KVM hardware requires physical connections and a button or switch to change the computer being controlled.
+    ### Designed for practical laptop cooling
     
-    This desktop KVM software takes a different approach: computers communicate over your network, allowing your existing keyboard and mouse to control multiple systems.
+    | Capability | Description |
+    |---|---|
+    | Fan management | Configure supported fan control parameters |
+    | Cooling profiles | Select and customize hardware profiles |
+    | Temperature data | Review available thermal information |
+    | Hardware support | Use configurations for compatible notebook models |
+    | Desktop operation | Manage settings through a graphical interface |
     
-    **Typical workstation setup:**
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  nocta1554/windows-video-downloader-gui
-    ⭐ 1433 stars  |  🍴 2 forks  |  💻 C++  |  📅 2026-11-27
-    🔗 https://github.com/nocta1554/windows-video-downloader-gui
-    📡 来源: 🚀 5天300+星
-    🏷️ audio, c-plus-plus, desktop-application, downloader, graphical-interface, gui, media-downloader, nana, open-source, video
-    📝 Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.
-
-    README 摘要:
-    **Windows Video Downloader GUI** is a free, open-source desktop application for downloading YouTube videos, extracting audio, and saving online media from websites supported by yt-dlp. Enjoy a straightforward Windows graphical interface with format selection, download management, and customizable settings — no command line required.
-    
-    ## ⬇️ Installation
-    
-    **Download the Windows application**
-    
-    1. Open the repository's Releases page.
-    2. Download the latest release archive **`Windows Video Downloader GUI 4.3.7.zip`**.
-    3. Extract the archive into a folder of your choice.
-    4. Keep **`Windows Video Downloader GUI 4.3.7.exe`** and `libvlc.dll` together in that folder.
-    5. Double-click **`Windows Video Downloader GUI 4.3.7.exe`** to launch the application.
-    
-    ## ✨ Features
-    
-    - 🎬 **YouTube Video Downloader** — Download online videos from YouTube through a simple Windows desktop interface.
-    - 🌐 **Multi-Website Support** — Process URLs from thousands of websites supported by the yt-dlp extraction engine.
-    - 🎵 **Audio Extraction** — Retrieve audio streams and save supported media in your preferred available audio format.
-    - 🎞️ **Video Format Selection** — Inspect available media formats and choose the quality and format that suit your needs.
-    - 📋 **Download Queue Management** — Organize multiple media downloads and monitor their progress in one convenient interface.
-    - ⚙️ **Custom Download Settings** — Configure output locations, download preferences, and application behavior.
-    - 🌙 **Dark Mode Interface** — Use a desktop GUI designed with customizable appearance and comfortable Windows scaling.
-    
-    ## 🖼️ Overview
-    
-    Explore the application's main interface and its download management features.
-    
-    ### A Simple Windows Media Download Workflow
-    
-    The application brings the essential yt-dlp functionality into a familiar desktop environment:
-    
-    - Paste a video or media URL.
-    - Retrieve the available media information.
-    - Select an appropriate download format.
-    - Manage your downloads without entering terminal commands.
+    **Compatibility note:** Fan control depends on the laptop's embedded controller, firmware, hardware implementation, and available configuration. Not every notebook supports direct fan speed adjustment.
     
     ## 🚀 Usage
     
-    Getting started is straightforward:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  leaf7684/windows-modern-media-player
+    ⭐ 1692 stars  |  🍴 0 forks  |  💻 C#  |  📅 2026-11-27
+    🔗 https://github.com/leaf7684/windows-modern-media-player
+    📡 来源: 🚀 5天300+星
+    🏷️ audio-player, chromecast, csharp, desktop-app, dotnet, libvlc, libvlcsharp, media-player, multimedia, open-source
+    📝 Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.
+
+    README 摘要:
+    **Modern Windows Media Player is a free, open-source video and audio player for Windows 10 and Windows 11.** Built around VLC playback technology and a clean Windows interface, it makes watching movies, listening to music, streaming network media, and managing playback simple — without requiring a command line.
     
-    1. **Launch the application** — Open the Windows Video Downloader GUI executable.
+    ## ⬇️ Installation
+    
+    **Download the Windows application**
+    
+    1. Open the repository's Releases page.
+    2. Download the latest release archive **`Modern Windows Media Player 4.4.5.zip`**.
+    3. Extract the archive into a folder of your choice.
+    4. Keep **`Modern Windows Media Player 4.4.5.exe`** and `libvlc.dll` together in that folder.
+    5. Double-click **`Modern Windows Media Player 4.4.5.exe`** to launch the application.
+    
+    ## ✨ Features
+    
+    Everything you need for a comfortable desktop media playback experience.
+    
+    - 🎬 **Universal Video Playback** — Play a wide variety of video formats using the powerful VLC-based media engine.
+    - 🎵 **Audio File Support** — Enjoy music and audio files with convenient playback controls and an intuitive interface.
+    - 🪟 **Modern Windows Interface** — Experience a clean, Fluent-inspired desktop design with layouts adapted to different screen sizes.
+    - 📺 **Picture-in-Picture Mode** — Keep videos visible in a compact floating player while working in other applications.
+    - 🌐 **Network Media Streaming** — Browse supported network locations and play media stored on other devices.
+    - 📡 **Chromecast Support** — Send compatible media to supported Chromecast devices for playback on a larger screen.
+    - ⌨️ **Keyboard Shortcuts** — Control playback, volume, seeking, and window size using convenient keyboard commands.
+    - 👆 **Touch and Gesture Controls** — Navigate playback and adjust volume using intuitive touch-friendly interactions.
+    - 📸 **Video Frame Capture** — Save individual video frames as image files directly from the player.
+    - 📐 **Flexible Window Sizing** — Adjust the playback window quickly with dedicated keyboard shortcuts.
+    - 🎞️ **Subtitle Support** — Enjoy supported subtitle tracks and a more accessible viewing experience.
+    - ⚡ **Hardware-Accelerated Playback** — Benefit from supported video acceleration capabilities offered by the underlying playback platform.
+    
+    ## 🖼️ Overview
+    
+    A desktop media experience designed to keep playback controls accessible without getting in the way of your content.
+    
+    ### A player for everyday media
+    
+    Whether you are watching downloaded movies, browsing personal video collections, listening to music,
