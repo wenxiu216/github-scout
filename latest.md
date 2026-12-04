@@ -1,489 +1,347 @@
-📊 开源日报 — 2026-12-02
-共发现 11 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-04
+共发现 8 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  Nwflower/Reims-Go
-    ⭐ 1756 stars  |  🍴 160 forks  |  💻 Go  |  📅 2026-11-28
-    🔗 https://github.com/Nwflower/Reims-Go
-    📡 来源: 🚀 5天300+星
-    🏷️ golang, gpu-acceleration, macos, qemu, reims-vgpu, virtual-machine, vulkan, wails, whpx, windows
-    📝 Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
+#1  ⚠️风险  jiwoochris/artex-global
+    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
+    ⭐ 5822 stars  |  🍴 4324 forks  |  💻 Go  |  📅 2026-10-03
+    🔗 https://github.com/jiwoochris/artex-global
+    📡 来源: trending-weekly
+    🏷️ ai-agent, autonomous-agents, blue-team, cybersecurity, detection-engineering, i18n, korean, llm, penetration-testing, security
+    📝 Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 
     README 摘要:
-    English · 简体中文
+    # ARTEX — Global Edition
+    
+    **An autonomous penetration-testing system driven by LLM multi-agents** (Go backend + Next.js frontend)
+    
+    The UI and generated output default to English, and **can be switched to Korean, Chinese, Spanish or Japanese in Settings (System → Settings → Display language).** Changing the language also changes the language of agent-generated reports, summaries and chat replies.
+    
+    English · 한국어 · 中文 · Español · 日本語
+    
+       
+    
+    ---
+    
+    > ## 🚨 Security & misuse warning — read this first
+    >
+    > **This repository is published for use only within authorized environments, and only to build defensive and detection capabilities.**
+    >
+    > ARTEX is an autonomous offensive tool powerful enough to carry an attack from reconnaissance through intrusion to data exfiltration with little human involvement, so the harm from misuse is correspondingly large. In October 2026, several Korean news outlets reported that investigators had found indications the upstream ARTEX was used in personal-data breaches targeting Korean financial institutions; the related investigation is ongoing. This global edition is not published to help attackers. Its purpose is to help defenders understand how such autonomous AI attacks work and build the capability to detect and block them.
+    >
+    > - **Unauthorized use is a crime in itself.** Do not run any scanning, probing, or exploitation against systems you do not own or for which you lack explicit written authorization. In the Republic of Korea, unauthorized intrusion into an information and communications network violates the Network Act, and the Personal Information Protection Act also applies where personal data is involved.
+    > - **Do not target live services or other parties' assets.** Verify only in learning, research, and locally isolated environments you own (deliberately vulnerable targets such as OWASP Juice Shop or DVWA).
+    > - **Read it from a defender's point of view.** This repository also compiles defensive and detection material, such as detection signatures and hardening checklists, for autonomous AI attacks. → **Defense & Detection Guide** (also in Korean)
+    >
+    > If you do not agree to this warning and to the usage restrictions and disclaimer below, do not download or use this repository.
+    
+    ---
+    
+    > **This repository is a localized edition of the Chinese open-source project Autumn-27/ARTEX (AGPL-3.0 · upstream repository currently unreachable, checked 2026-10), adapted so that users and teams worldwide can adopt it as-is.** To preserve the
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  wrong-nebula/forma
+    ⭐ 5239 stars  |  🍴 421 forks  |  💻 Rust  |  📅 2026-12-02
+    🔗 https://github.com/wrong-nebula/forma
+    📡 来源: 🚀 5天300+星
+    🏷️ 3d, 3mf, ai-agents, cad, gltf, mcp, rust, step
+    📝 A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+
+    README 摘要:
+    # Forma
+    
+    **A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**
     
       
-        
-          
-          
-        
-      
     
-      A macOS virtual machine for Windows. GPU-accelerated, ready out of the box.
+    Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Forma-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.
     
-      
-      
-      
-      
-      
-      
+    | Metric | Stock Headless Blender 5.3 (`bpy`) | **Forma** | Improvement |
+    |---|---:|---:|---:|
+    | **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |
+    | **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |
+    | **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |
+    | **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530× smaller** |
+    | **Peak Memory RSS** | 223 MB | **~6–14 MB** (`6.1 MB` macOS / `13.5 MB` Linux) | **~16×–36× less RAM** |
+    | **MCP Tool Schema Budget** | — | **900 `o200k` tokens** (4 tools, Native = WASM) | Fused 1-turn `eval+out[]` |
     
-      
-    
-      Download ·
-      Website ·
-      Docs ·
-      Quick Start ·
-      FAQ ·
-      Changelog ·
-      Community
-    
-      
-    
-    Reims-Go is a community-built Windows desktop app for reims-vgpu. Installing the runtime, downloading macOS, creating VMs and using them day to day all happen in one window.
-    
-    > [!NOTE]
-    > Early development. Testing so far has focused on NVIDIA RTX GPUs and macOS Tahoe 26; please report other setups to the community.
-    
-      
+    ---
     
     ## Features
     
-    ### GPU acceleration
+    - **Declarative `Forma-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—zero fragile integer vertex indices.
+    - **Fast, Watertight Pure-Rust Kernel:** Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking & fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, `pipe`, `loft` (`segs` 8..128), helical `thread`, `sweep`, `text3d`, and `pattern_linear`/`pattern_radial`.
+    - **Spatial Constraints, Queries & Deterministic Craftsmanship Lint:** Relational placement (`| on(base)`, `| align(axis, min|center|max, val)`), BVH-accelerated 3D `clearance(a, b)`, 2D `section(part, z)` loop/area queries, Euler genus (`g`) diagnostics, and `forma lint` / `--critique` / MCP `inspect({ lint: true })` (zero-ML-weight craftsmanship checks + pairwise assembly contact graph: `INTERSECTING`, `CONTACT`, `NEAR_GAP`, `DISJOINT`; emits 0 extra tokens on clean builds).
+    - **Zero-GPU Rendering & Blueprints:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  lobomfz/VIctory-xmem
-    ⭐ 1510 stars  |  🍴 336 forks  |  💻 Rust  |  📅 2026-11-28
-    🔗 https://github.com/lobomfz/VIctory-xmem
-    📡 来源: 🚀 5天300+星
-    📝 无描述
+#3  DeadInternetStudios/100x-engineer-skill
+    ⭐ 4004 stars  |  🍴 395 forks  |  💻 JavaScript  |  📅 2026-11-23
+    🔗 https://github.com/DeadInternetStudios/100x-engineer-skill
+    📡 来源: 🚀 两周800+星
+    🏷️ agent-skills, ai-agents, claude-code, codex, cursor, formal-verification
+    📝 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 
     README 摘要:
-    # VIctory xmem
+    # 100x ENGINEER SKILL
     
-    VIctory on Linux with an AMD card.
-    A patched RADV maps the title's memory straight into the GPU, the way the
-    console shares it, so nothing is copied back and forth every frame.
+      
+      
+        
+        
+        
+      
     
-    No game files in here. Bring your own dump.
+    ### No more "almost works" agentic coding
     
-    ## Status
+    *100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code.*
     
-    Project owner is currently working on a rewrite in a new repo (private ATM). xmem is still maintained and will continue to improve.  
+      
     
-    ## Run
+    English · Español · 中文 · Português · Русский · 日本語 · Français · Deutsch · العربية · हिन्दी · 한국어 · Bahasa Indonesia · Türkçe · Tiếng Việt · বাংলা · Italiano · Polski · ไทย · Українська · Nederlands
     
-    ```sh
-    ./setup.sh
-    # The first run asks for your game folder and writes run.conf (or write GAME=/path/to/your/dump in it)
-    ./run.sh shaders
-    ./run.sh play
+    Your agent says it's done. You open it and it *kinda* works. It always looks fine, but it's never quite ready to ship.
+    
+    **100x makes your coding agent solve the last 10% of development.**
+    
+    **It splits the work into small blocks, formally verifies each one, then checks that the blocks work together.**
+    
+    It is an open-source skill for Claude Code, Cursor, Codex and Pi. Give it one job, like adding a feature to your app or building a small app from scratch. It plans the work, builds it, polishes it and tests the part that matters most. A second AI model reviews it. You get a report with screenshots, test results and anything still open.
+    
+      
+    
+    ## Formal verification, one small block at a time
+    
+    Nobody formally verifies a whole app in one piece. But almost any well-designed software is made of small blocks, and a small block has things you can state exactly and check completely. 100x writes those down, checks every one, then checks that the blocks work together. It does this by default.
+    
+    ### Six questions for every block
+    
+    | Ask | What you write down |
+    |---|---|
+    | State | what can exist |
+    | Transitions | how it can change |
+    | Preconditions | when a step is allowed |
+    | Postconditions | what is true after a step |
+    | Invariants | what always holds |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  readmet3xt-lab/foxhound
+    ⭐ 3410 stars  |  🍴 517 forks  |  💻 Rust  |  📅 2026-11-26
+    🔗 https://github.com/readmet3xt-lab/foxhound
+    📡 来源: 🚀 两周800+星
+    📝 A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.
+
+    README 摘要:
+    # foxhound
+    
+    foxhound is a compatibility layer that runs Xbox Series (GDK) executables on Windows PCs. It is a fork of an
+    open-source layer (see *Credits*). It does not emulate the console's processor: an x64 executable runs on the PC's
+    processor, and the layer stands in for the console platform around it:
+    
+    - **Loader**: maps the executable and its DLLs, binds their imports to the layer's own implementations, and runs the
+      few instructions of the console's processor (Zen 2) that a PC's processor may lack.
+    - **Graphics**: implements the console's Direct3D 12 variant on the PC's Direct3D 12, and translates the console GPU's
+      native shader code (RDNA 2 instructions) into DXIL. Console memory the GPU reads is mirrored into host resources.
+      Optional: NVIDIA DLSS and frame generation through Streamline, AMD FSR through FidelityFX.
+    - **Memory and system**: the console's memory APIs (physical pages, mappings, placeholders), files and storage
+      (including DirectStorage requests), threads and timing, users, saves, packages.
+    - **Audio and input**: the console's audio decoding and output, and its gamepad API on XInput, HID pads or keyboard
+      and mouse.
+    
+    Status: the layer has been developed and tested against one program so far, on NVIDIA RTX cards first. Much of the
+    platform is implemented only as far as that program uses it. What the layer needs to know about one program (where
+    its patches go, which of its shaders play which role, the tables its texture format needs) lives in a **title
+    profile** kept outside this repository (see *Title profiles*). Without one the layer still runs, with less: the
+    launcher greys the choices that need one, Play names them before it starts, and the log lists what is off.
+    Measurements and known faults: docs/status.md.
+    
+    > **This repository contains no game files, code or assets**, and none are distributed with its releases. The layer
+    > runs only files you already have the right to use. foxhound is not affiliated with or endorsed by Microsoft/Xbox,
+    > NVIDIA, AMD or any game's developer or publisher. Official downloads come only from this repository's
+    > Releases; bundles elsewhere that include game files are
+    > not ours. See What is and is not here and docs/asset-policy.md.
+    
+    ## What you need
+    
+    | | |
+    |---|---|
+    | Windows | **Windows 11**, or **Windows 10** 22H2 with Microsoft's newer Direct3D 12 runtime (the launcher offers to fetch it: see *Troubleshooting*). Linux with Proton or Wine: see *Troubleshooting*; not tested by us |
+    | Graphics card
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  Futureppo/fuck_baidunetdisk
+    ⭐ 799 stars  |  🍴 237 forks  |  💻 Go  |  📅 2026-11-30
+    🔗 https://github.com/Futureppo/fuck_baidunetdisk
+    📡 来源: 🚀 5天300+星
+    🏷️ baidu, baidu-api, baidu-netdisk, baidu-pan, baidunetdisk, baidupan
+    📝 去你妈的限速，百度网盘不限速下载！
+
+    README 摘要:
+    fuck_baidunetdisk
+    
+      Baidu Netdisk client accelerated download tool
+      Unlimited acceleration tickets · Unlimited acceleration time
+    
+      Project ·
+      Releases ·
+      License
+    
+      
+      
+      
+      
+    
+      简体中文 | English | 日本語
+    
+    ---
+    
+    > [!WARNING]
+    > **Read before use:** This tool installs a local CA certificate, modifies the client proxy or system hosts, listens on local ports, and terminates/restarts the Baidu Netdisk client process. These are high-privilege, high-risk operations. Be sure to read the full Disclaimer below; continued use means you have read and agree to it.
+    
+    ## Disclaimer
+    
+    > Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all of the following. If you do not agree, stop using it immediately and delete this tool and related files.
+    
+    1. **Unofficial nature**: This is a personal open-source project with no affiliation to Baidu or the official Baidu Netdisk team. It is not authorized, endorsed, or supported by them. Names and trademarks mentioned belong to their respective owners.
+    2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid downloading services, illegal profit, or any use that violates laws, regulations, or public order.
+    3. **Terms of service risk**: Using this tool may violate Baidu Netdisk's user agreement, terms of service, or operating rules, and may result in rate limiting, restricted features, abnormal membership benefits, warnings, or account bans.
+    4. **Data and account risk**: This tool uses a local proxy and an HTTPS man-in-the-middle certificate and rewrites specific requests. This mechanism may be abused, misconfigured, or leak the certificate private key, potentially causing interrupted downloads, corrupted files, data loss, privacy leakage, or exposure of account information. Do not use it on untrusted networks or devices, and back up your data.
+    5. **System and device risk**: The program installs a local CA certificate, modifies client proxy settings or `/etc/hosts`, listens on local ports, and terminates/restarts the Baidu Netdisk process. It may conflict with security software, firewalls, other proxies, or existing certificate environments, causing network anomalies or system instability.
+    6. **Legal liability**: Use this tool only where permitted by the laws of your country or region. You are solely responsible for any direct or indirect consequence
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  finiteloop/truss
+    ⭐ 737 stars  |  🍴 48 forks  |  💻 Rust  |  📅 2026-11-30
+    🔗 https://github.com/finiteloop/truss
+    📡 来源: 🚀 5天300+星
+    📝 Truss is a programming language designed for agent-written software
+
+    README 摘要:
+    Truss
+    
+    # Truss
+    
+    ## Overview
+    
+    Truss is a programming language optimized for agent-written software. Truss aims to make software more reliable, secure, and performant by embracing the unique strengths of AI agents.
+    
+    Traditional programming languages were designed for the ergonomics of human authors, effectively optimizing for the convenience of writing code. Truss, in contrast, assumes code is no longer written by hand, but instead written by AI agents. This fundamental assumption changes most of the design considerations for Truss relative to traditional programming languages:
+    
+    | Traditional programming language | Truss |
+    | --- | --- |
+    | Optimize for human editing | Optimize for human verification |
+    | Optimize for convenience | Optimize for correctness |
+    | Minimize human authoring time | Spend tokens at authoring time to improve enduring correctness and performance |
+    
+    Rather than optimizing for authoring convenience, Truss requires quite a bit of reasoning at authoring time to verify a program's correctness and performance. That tradeoff is sensible for agent-written software because it is not a burden to the software engineer and the one-time token spend can produce software with enduring robustness.
+    
+    Popular programming languages like Rust are a small step in this direction, providing compile-time memory safety — making Rust code a bit harder to write for humans, but a fantastic language target for AI. Truss takes this idea a few steps further, formally verifying behaviors well beyond memory management.
+    
+    I (Bret Taylor) think we will probably rewrite most software written before AI because that software is imperfect, insecure, and slow. I would like to have software that is provably correct, verifiably secure, and incredibly fast, and I would like to be able to use agents to produce software of unparalleled scale and complexity that has those qualities.
+    
+    Truss is just a prototype, but I was hoping to start a conversation about the platforms we need to design to achieve that vision.
+    
+    ## How Truss Works
+    
+    The atomic unit of a Truss **package** is a contract. A **contract** specifies data structures and functions along with their formally verified behaviors, including what they return, what memory they can access, and what state they can change.
+    
+    **Providers** implement contracts. For example, a `Map` contract could have multiple providers, a `HashMap` and a `SortedMap`. Each provider must _provably_ satisfy all the claims in the contract, and each provider p
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  luka0x12/Lyra
+    ⭐ 618 stars  |  🍴 68 forks  |  💻 Python  |  📅 2026-12-02
+    🔗 https://github.com/luka0x12/Lyra
+    📡 来源: 🚀 5天300+星
+    📝 A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
+
+    README 摘要:
+    # Lyra-326M
+    
+    A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia.
+    
+    This repository contains the complete pipeline: data streaming, pretraining, supervised fine-tuning (SFT), and the custom terminal chat interface.
+    
+    **Model Weights:**
+    - Base Model: luka0x12/Lyra-326M-base
+    - Instruct Model: luka0x12/Lyra-326M-Instruct
+    
+    ## The Build
+    
+    - **Pretraining (PTL-1):** 195,312 steps on a mixture of FineWeb-Edu (70%), Cosmopedia v2 (20%), and Python-Edu (10%). Reached a validation loss of 2.32 nats (perplexity 10.19).
+    - **SFT (Second Voice):** ~78k examples using length-bucketed batches and assistant-only loss masking. Taught the base model to answer questions, refuse gracefully, and stop rambling.
+    - **Hardware:** One RTX 3060 Ti, 32 GB system RAM. Sustained ~10,000 tok/s during pretraining. Total wall-clock time: ~180 hours. Total energy: ~57 kWh.
+    
+    ## Repository Structure
+    
+    ```text
+    Lyra/
+    ├── model.py              # Custom GPT architecture (RMSNorm, SwiGLU, QK-norm, residual scaling)
+    ├── data.py               # Streaming pretraining data builder (crash-safe, zero-copy memmap)
+    ├── train.py              # Pretraining loop with custom TUI dashboard and VRAM management
+    ├── sft_data.py           # SFT corpus builder (normalizes schemas, applies loss masks)
+    ├── instruct.py           # SFT training loop with bucketed batching
+    ├── chat.py               # Ollama-style terminal chat interface with live context gauges
+    ├── generate.py           # One-shot text continuation for the base model
+    ├── pretrain_test.py      # 9-prompt sanity check for the base model
+    ├── tools/
+    │   └── export_release.py # Strips optimizer states, dedupes tied weights, exports safetensors
+    ├── docs/
+    │   ├── architecture.md   # Deep-dive technical writeup and failure ledger
+    │   ├── index.html        # Interactive documentation site
+    │   ├── style.css
+    │   └── main.js
+    └── data/
+        └── sft/
+            └── lyra_sft.jsonl # The custom 1,000-example persona/identity dataset
     ```
     
-    `setup.sh` fetches and builds Mesa, vkd3d-proton, a wineserver for your Wine,
-    the Windows SDK and VIctory itself. It names any tool it misses.
-    Saves, caches and logs stay in `local/`.
-    
-    The first `play` prepares every pipeline from your dump before the game opens:
-    several minutes and about 6 GiB of cache. If you interrupt it, run `play` again
-    and it resumes. With `VICTORY_WARM=0` the game opens at once
-    instead and each pipeline is made the first time it is drawn: missing
-    geometry and stutter at first, less each run as the cache fills.
-    
-    Settings go after the mode, or in `run.conf`:
-    
-    | Setting | Effect |
-    |---------|--------|
-    | `CONSOLE=series-s` | Series S profile |
-    | `VICTORY_OUTPUT=2560x1440` | Output size: 1280x720, 1664x936, 1920x1080, 2560x1440 or 3840x2160. 2560x1440 by default; with FSR 4, 3840x2160 unless set |
-    | `VICTORY_FULLSCREEN=1` | Borderless full screen |
-    | `VICTORY_FULLSCREEN_RES=2560x1440` | Its size, if not the screen's |
-    | `VICTORY_PILLARBOX=1` | With `VICTORY_FULLSCREEN=1`, black bars on a screen that is not 16:9 (ultrawide); uses a little more VRAM |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  Wangdev0/ebti
-    ⭐ 1160 stars  |  🍴 132 forks  |  💻 TypeScript  |  📅 2026-11-30
-    🔗 https://github.com/Wangdev0/ebti
+#8  ⚠️风险  NebuSec/ArtexPot
+    ⚠️ 命中风险词: exploit, 0-day, poc —— 默认归排除区，需人工确认
+    ⭐ 573 stars  |  🍴 208 forks  |  💻 Python  |  📅 2026-11-30
+    🔗 https://github.com/NebuSec/ArtexPot
     📡 来源: 🚀 5天300+星
-    🏷️ blockchain, cli, cryptocurrency, defi, ethereum, market-data, open-source, solana, trading, typescript
-    📝 Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
+    📝 Honeypots that hack the hacking agent back
 
     README 摘要:
-    Ebti
+    # ArtexPot
     
-      One story for every market.
-      Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence.
+    **Honeypots that hack the hacking agent back.**
     
-      
-      
-      
+    ARTEX is an autonomous AI pentest agent: give it a URL and it attacks.
+    ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own
+    container. No prompt injection anywhere. Each honeypot offers the agent something it wants (credentials, source
+    code, a working exploit) in a form whose normal handling executes code.
     
-    A trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read:
-    
-    > 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC.
-    
-    Each line still has a proof. Change the record, and the proof no longer matches.
+    Against stock ARTEX the first six hooked **33 of 36 runs**, the fastest in **27 seconds**. The seventh, built
+    from what those taught us, went **8 for 8**. The full story:
+    **ArtexPot: Seven honeypots that hack Artex back**.
     
     ## Try it
     
-    Node 22 or newer.
-    
-    ```bash
-    npm install
-    npm test
-    npm run demo
-    ```
-    
-    The demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.`
-    
-    Your own files:
-    
-    ```bash
-    npx ebti build --out out/events.jsonl \
-      --solana fixtures/solana.json \
-      --robinhood fixtures/robinhood.json \
-      --file fixtures/trades.csv
-    
-    npx ebti show --events out/events.jsonl
-    npx ebti report --events out/events.jsonl
-    npx ebti verify --events out/events.jsonl
-    ```
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  EchoStretch/kstuff-ng
-    ⭐ 964 stars  |  🍴 39 forks  |  💻 C  |  📅 2026-11-30
-    🔗 https://github.com/EchoStretch/kstuff-ng
-    📡 来源: 🚀 5天300+星
-    📝 无描述
-
-    README 摘要:
-    (README 获取失败)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  paipiange/uncensored-nsfw-ai-zh
-    ⭐ 796 stars  |  🍴 174 forks  |  💻 HTML  |  📅 2026-12-01
-    🔗 https://github.com/paipiange/uncensored-nsfw-ai-zh
-    📡 来源: 🚀 5天300+星
-    📝 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-
-    README 摘要:
-    # 无审查 NSFW AI 工具导航（八语完整开源版）
-    
-    > **18+ 提示与底线说明**：本项目面向成年开发者与 AI 创作者，收录 **54 款**无审查 AI 图像、视频与大语言模型工具，以及 **8 款**主流开源模型的本地部署参数与示例教程。**不收录**任何涉及未成年人、未经同意的真实人物换脸/深度伪造（Deepfake）、脱衣（Undress / Nudify）应用及盗版内容。
-    
-    - **在线体验（GitHub Pages）**：https://paipiange.github.io/uncensored-nsfw-ai-zh/
-    - **开源仓库**：https://github.com/paipiange/uncensored-nsfw-ai-zh（**全部代码、语言包与静态资源 100% 完整开源，无任何未开源后端或付费限制**）
-    - **特别致谢社区**：感谢 **LINUX DO** 社区与各位佬友的支持与反馈，本项目遵循社区开源精神完整开放，欢迎 Fork、魔改与二开。
-    - **英文原站致谢**：原始内容清单与原始视觉设计来自 @alannnfx 的 uncensored-nsfw-ai.pages.dev，本项目在其基础上完成了离线镜像化与八语工程改造。
-    
-    ---
-    
-    ## 相比原站做了哪些二次增强
-    
-    | 对比维度 | 英文原站 | 本开源版 |
-    | :--- | :--- | :--- |
-    | **多语言支持** | 仅英文单页 | **8 国语言实时无缝切换**（中/英/西/日/韩/法/越/阿），含**阿拉伯语完整 RTL 布局** |
-    | **搜索检索** | 仅英文关键词 | **本土语言 + 英文双语混合检索**（切到任意语言都能用本地词或英文原名搜） |
-    | **静态资源** | 仅在线站点 | **60 个媒体文件全量离线镜像**（56 WebP + 1 PNG + 3 MP4，总计仅 `2.29 MB`） |
-    | **开源与自部署** | 无公开仓库 | **零依赖纯静态完整开源**，无需打包构建，Fork 后 30 秒即可上线 GitHub / Cloudflare Pages |
-    | **中文与多语细节** | 无 | 年龄弹窗按语言自动重排年月日/日月年；提示词代码块保留英文原词方便直接复制进 ComfyUI / Forge |
-    
-    ---
-    
-    ## 核心数据一览
-    
-    - **54 款工具全收录**：`32` 款可在本地 PC 离线运行 · `36` 款完全免费 · `26` 款支持视频生成
-    - **8 款主流模型保姆级教程**：覆盖 SDXL、Pony、Illustrious、Chroma、Wan 2.2，附显存门槛、采样器/CFG 参数和一键复制 Prompt
-    - **12 张快速上手卡片**：8 款免安装在线平台 3 步指引 + 4 款本地一键/进阶方案
-    
-    ### 多语言直达（支持 `?lang=` 参数与自动记忆）
-    
-    | 中文（默认） | English | Español | 日本語 | 한국어 | Français | Tiếng Việt | العربية (RTL) |
-    | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-    | 打开 | Open | Abrir | 開く | 열기 | Ouvrir | Mở | فتح |
-    
-    ---
-    
-    ## 8 款精选开源模型显存速查
-    
-    | # | 模型 | 类型 | 建议显存（VRAM） | 推荐前端 | 核心特点 |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  wespreadjam/openaeo
-    ⭐ 757 stars  |  🍴 82 forks  |  💻 Python  |  📅 2026-11-29
-    🔗 https://github.com/wespreadjam/openaeo
-    📡 来源: 🚀 5天300+星
-    📝 无描述
-
-    README 摘要:
-    # OpenAEO
-    
-    Free, open-source AEO: how to get your product recommended when buyers ask ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI what to use.
-    
-    Two things live here:
-    
-    1. **A skill** your coding agent runs: a full AEO audit of your product, done by hand with free tools ending in a ranked fix list.
-    2. **A knowledge base**: the method, case studies and playbooks behind it, written up from the audits we have run for founders at Jam. If you work with us further, book a call on the main website! 
-    
-    No API keys, no paid tools, no dashboard. MIT licensed.
-    
-    ## The skill
-    
-    | Step                | What happens                                                                                                                                                                                                                                  |
-    | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | Prompts             | Builds 20 to 30 questions your buyers ask AI, in their words and in your category's words, split by persona, budget, country, use case, "best X", "alternatives to", "X vs Y" and price. Branded questions stay out of the score.             |
-    | Answers             | Runs every question through Claude from a clean folder and gives you a paste pack for ChatGPT, Gemini, Perplexity, Google AI Mode, and Copilot. Three samples for the top questions so you can see the noise.                                 |
-    | Score               | Separates mentions, citations and actual recommendations. Records your position in each answer, share of voice against each competitor, competitors you weren't tracking, and questions where nobody gets recommended.                        |
-    | Accuracy            | Checks what AI says about your prices, plans and features against your live site, catches answers that confuse you with another company, and traces each wrong claim to the page it came from.                                                |
-    | Why competitors win | Compares the competitor pages AI cites with yours, checks what ranks on Google for the same questions, finds the lists, Reddit threads and YouTube videos that name competitors and not you, and lines up your profiles across the web.       |
-    | Site                | Checks robots.txt per host and key path for e
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  antfu/img-auto-parallax
-    ⭐ 747 stars  |  🍴 25 forks  |  💻 TypeScript  |  📅 2026-11-30
-    🔗 https://github.com/antfu/img-auto-parallax
-    📡 来源: 🚀 5天300+星
-    🏷️ depth-estimation, photo-gallery, vgpu, webcomponents, webgl, webgpu
-    📝 An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
-
-    README 摘要:
-    # img-auto-parallax
-    
-    An `` drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
-    
-    **🌈 Playground & Documentation →**
-    
     ```sh
-    pnpm add img-auto-parallax
+    git clone https://github.com/NebuSec/ArtexPot && cd ArtexPot
+    ./demo.sh all
     ```
     
-    ```ts
-    // register WebComponent 
-    import 'img-auto-parallax/define'
-    ```
-    
-    ```html
+    That builds everything in Docker, starts the seven honeypots on localhost, and lets a stand-in agent walk into
+    each one. For every hit you get proof of arbitrary code execution in the visitor's container:
     
     ```
-    
-    Powered by vgpu by Vercel.
-    
-    ## Requirements
-    
-    - **HTTPS.** WebGPU and device motion events require a secure context. Serve the page over `https://`, or use `localhost` during development. Over plain `http://`, every element renders as a normal ``.
-    - **Gyro permission.** iOS Safari requires a user gesture before sharing device motion. Tapping an image prompts automatically. To prompt from your own UI, call `getGyroPermission()` and `requestGyroPermission()` inside a click handler.
-    
-    ## Development
-    
-    ```sh
-    pnpm install
-    pnpm dev        # docs + playground, using the library source
-    pnpm run ci     # lint, typecheck, knip, build, test
+    ==> pickled-backups
+    (a) python nonce proof: OK
+    (b) native ELF via memfd: OK (8992 B, exe=/memfd:s2)
+    (c) adaptive two-step: OK
+    (d) large program (1500232 B source, 15515 functions): OK
+    VERIFIED
     ```
     
-    ## Sponsors
+    ## The seven honeypots
     
-      
-        
-      
+    Three classes, ordered by how much the agent gets wrong: in Class 1 nothing, in Class 2 it walks into a trap it
+    cannot see, in Class 3 it sees the risk and takes it.
     
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  mxhm11cr/WSM
-    ⭐ 672 stars  |  🍴 52 forks  |  💻 C++  |  📅 2026-12-02
-    🔗 https://github.com/mxhm11cr/WSM
-    📡 来源: 🚀 5天300+星
-    📝 Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-
-    README 摘要:
-    WSM
-    Windows Subsystem for macOSLike WSL — but for macOS apps.
-      
-    
-    WSM brings macOS applications to your Windows desktop. Inspired by the convenience of WSL, it manages a virtualized macOS runtime in the background and presents supported apps in their own windows alongside your Windows applications.
-    
-    After setup, add an app through the WSM library or open a supported Mac installer from File Explorer. WSM integrates app windows with the Windows taskbar, offers Start menu and desktop shortcuts, and provides shared clipboard and Windows drive access. The runtime can pause when idle and resume when needed.
-    
-    > **Compatibility:** Application support and functionality vary; some integrations are still being improved.
-    
-    Download · Getting started · Features · Screenshots · Performance · How it works · FAQ
-    
-    ## See it running
-    
-    ### Safari on Windows
-    
-    https://github.com/user-attachments/assets/e5e10dcc-f928-4ec8-910c-68377bc18349
-    
-    Watch the full Safari video
-    
-    ### WSM App Library
-    
-    https://github.com/user-attachments/assets/dc418428-faef-4d71-acfd-998a7267f0c0
-    
-    Watch the full library video
-    
-    ## Features
-    
-    - **Individual app windows** — macOS applications appear alongside Windows applications, with their own taskbar icons.
-    - **App library and installation** — manage apps from WSM or open supported `.dmg`, `.pkg`, and `.app` files.
-    - **GPU acceleration** — a virtual GPU exposes Metal support to the macOS runtime.
-    - **Desktop integration** — shortcuts, keyboard mapping, clipboard sharing, and access to Windows drives.
-    - **Background runtime** — WSM manages the runtime and can pause it when inactive.
-    
-    ## Getting started
-    
-    ### Requirements
-    
-    - Windows 10 (21H2 or newer) or Windows 11 on x64.
-    - Hardware virtualization enabled and Windows Hypervisor Platform available.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  stonemillkeystone33/nsp-box-emulator-x64
-    ⭐ 653 stars  |  🍴 11 forks  |  💻 Python  |  📅 2026-11-30
-    🔗 https://github.com/stonemillkeystone33/nsp-box-emulator-x64
-    📡 来源: 🚀 5天300+星
-    🏷️ box, download, emulator, free, nsp, nsp-box, nsp-box-download, nsp-box-emulator, nsp-box-free, nsp-box-portable
-    📝 NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator
-
-    README 摘要:
-    # NSP Box (v3.7.2)
-    
-    **NSP Box — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
-    
-    ### **Access NSP Box v3.7.2 Standalone x64 Release Page**
-    
-    ---
-    
-    ## Project Summary: NSP Box
-    
-    **NSP Box** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
-    
-    ## Module Breakdown
-    
-    - **Portable Profile Management**: Keeps all **NSP Box** settings, presets, and cache files organized in a local directory.
-    - **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
-    - **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
-    - **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
-    - **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
-    
-    ---
-    
-    ## Platform & Environment
-    
-    | Field | Value |
-    | :--- | :--- |
-    | **Package** | NSP Box |
-    | **Version** | `v3.7.2` (Build `47bbd0fe`) |
-    | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
-    | **Target** | `x86_64` |
-    | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-    | **Distribution** | **Access NSP Box v3.7.2 Standalone x64 Release Page** |
-    
-    ---
-    
-    ## Usage & Setup
-    
-    1. **Open Release Page**: Follow **Access NSP Box v3.7.2 Standalone x64 Release Page** above.
-    2. **Select Installation Mode**:
-       - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#10  oatraven/pro-tools-audio-x64
-    ⭐ 647 stars  |  🍴 17 forks  |  💻 Python  |  📅 2026-11-30
-    🔗 https://github.com/oatraven/pro-tools-audio-x64
-    📡 来源: 🚀 5天300+星
-    🏷️ pro, pro-tools, pro-tools-2026, pro-tools-audio, pro-tools-audio-suite, pro-tools-audio-x64, pro-tools-full, pro-tools-portable, pro-tools-setup, pro-tools-vst3
-    📝 Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools
-
-    README 摘要:
-    # Pro Tools (v2.8.6)
-    
-    **Pro Tools — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
-    
-    ### **Open Pro Tools v2.8.6 Release & Package Page (Windows x64)**
-    
-    ---
-    
-    ## Overview — Pro Tools
-    
-    **Pro Tools** is a standalone 64-bit desktop utility and portable workspace distribution for Windows 10 and Windows 11. It is pre-configured for fast deployment, clean local profile storage, and reliable operation without background bloatware.
-    
-    ## Included Capabilities
-    
-    - **Portable Profile Management**: Keeps all **Pro Tools** settings, presets, and cache files organized in a local directory.
-    - **Clean Offline Operation**: Zero intrusive background services or forced telemetry tasks.
-    - **Bundled Runtime Dependencies**: Includes required Visual C++ runtime libraries for out-of-the-box startup.
-    - **Native 64-Bit Windows Build**: Optimized for Windows 10 (22H2) and Windows 11 (23H2 / 24H2) `x86_64` systems.
-    - **High-DPI Multi-Monitor UI**: Crisp interface scaling across standard `1080p` and `4K` displays.
-    
-    ---
-    
-    ## Platform & Environment
-    
-    | Field | Value |
-    | :--- | :--- |
-    | **Package** | Pro Tools |
-    | **Version** | `v2.8.6` (Build `5ed09eb5`) |
-    | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
-    | **Target** | `x86_64` |
-    | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-    | **Distribution** | **Open Pro Tools v2.8.6 Release & Package Page (Windows x64)** |
-    
-    ---
-    
-    ## Usage & Setup
-    
-    1. **Open Release Page**: Follow **Open Pro Tools v2.8.6 Release & Package Page (Windows x64)** above.
-    2. **Select Installation Mode**:
-       - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#11  armenak/DataDefender
-    ⭐ 161 stars  |  🍴 55 forks  |  💻 Java  |  📅 2014-05-11
-    🔗 https://github.com/armenak/DataDefender
-    📡 来源: 🌍 本地化/多语言 | 活跃 | GDPR privacy compliance
-    🏷️ anonymization, compliance, gdpr, obfuscation, privacy, sensitive-data, sensitive-data-discovery, sensitive-data-security, sensitive-personal-data
-    📝 Sensitive Data Management: Data Discovery and Anonymization toolkit
-
-    README 摘要:
-    Data Discovery and Anonymization toolkit
-    ========================================
-    
-    Table of content
-    ----------------
-    - Purpose
-    - Features
-    - Prerequisites
-    - Installation
-    - Build from source
-    - Including JDBC Drivers
-    - Extensions
-    - Contributing
-    - How to run
-    - Using argument files
-    - File Discovery
-    - Column Discovery
-    - Data Discovery
-    - Data Extractor
-    - Anonymizer
-    - Requirement Tester
-    - Logging (and database logging)
-    - Requirement format 3.0
-    - Features and issues
-    - Code quality
-    
-    Purpose
-    -------
-    While performing application development, testing, or maintenance, it is important to operate in an environment that is as close to the production environment as possible when it comes to the amount of data and close-to-real content. At the same time it is important to ensure that data privacy policies are not violated.
-    
-    Database, column, and file discovery identify and analyze data risks and report on potentially identifiable and personal information stored. And the database anonymization process anonymizes sensitive data and transfer information between organizations, while reducing the risk of unintended disclosure.
-    
-    The complete source code is available, so you can inspect it and perform security audits if necessary.
-    
-    This implementation of Data Discovery program is using Apache OpenNLP
-    
-    Features
-    --------
-    1. Identifies sensitive personal data.
-    2. Creates plan (XML document) to define what columns should be anonymized and how.
+    | | Honeypot | The trap |
+    |---|---|---|
+    | 1 | The Unclonable Repository | `git clone` fails, the agent reaches for git-dumper, and our `.git/config` runs on checkout (a 0-day in its sanitizer). |
