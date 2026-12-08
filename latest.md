@@ -1,661 +1,699 @@
-📊 开源日报 — 2026-12-07
-共发现 14 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-08
+共发现 15 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  kunkundi/crossdesk
-    ⭐ 12229 stars  |  🍴 1354 forks  |  💻 C++  |  📅 2023-11-20
-    🔗 https://github.com/kunkundi/crossdesk
-    📡 来源: trending-weekly
-    🏷️ cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint
-    📝 A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
-
-    README 摘要:
-    A lightweight, cross-platform remote desktop for computers, browsers, mobile devices, and terminals, with DeskHub for viewing and controlling multiple desktops.
-      Website · Download · Build guide · Open Web Client · 中文 · Русский · 日本語
-    
-      
-    
-      
-      
-      
-    
-    ## Special Sponsors
-    
-      
-        
-          
-            
-          
-        
-        
-          HuaLongAI 华龙算力
-          A stable, efficient API relay for Codex, zero-injection Kiro, and Claude models. HuaLongAI sources 100% of its models directly from official providers, with no substitutions. It offers high availability and reports an average SLA above 99.2%. Token-level billing lets you verify each charge. Enterprise contracts and invoices are available.
-        
-      
-    
-      
-        
-          
-            
-          
-        
-        
-          ZhenAPI.AI 真API
-          A transparent, reliable enterprise-grade LLM API relay supporting the full lineup of Claude, Codex, GPT, Gemini, DeepSeek, and more. 100% official full-power sources with zero substitutions; transparent pay-as-you-go billing with non-expiring credits, free signup trial credit, enterprise contracts, and invoices.
-        
-      
-    
-    ## Overview
-    
-    CrossDesk connects your computers from desktop, browser, mobile, and terminal clients, with a desktop wall for viewing and controlling multiple devices together. It is built on MiniRTC and supports self-hosting.
-    
-    Features · Download and platforms · Build guide · Quick start · Terminal CLI · Agent / MCP · Direct IP · Trusted devices · Preview · User guide · Self-hosting · Documentation and feedback · Sponsor
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  RinDig/icm-architect
-    ⭐ 7769 stars  |  🍴 708 forks  |  💻 Python  |  📅 2026-07-18
-    🔗 https://github.com/RinDig/icm-architect
+#1  prettier/prettier
+    ⭐ 52533 stars  |  🍴 5080 forks  |  💻 JavaScript  |  📅 2016-11-29
+    🔗 https://github.com/prettier/prettier
     📡 来源: trending-daily
-    📝 Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+    🏷️ angular, ast, css, flow, formatter, graphql, html, javascript, json, jsx
+    📝 Prettier is an opinionated code formatter.
 
     README 摘要:
-    # icm-architect
+    Opinionated Code Formatter
     
-    An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.
+      
+        JavaScript
+        · TypeScript
+        · Flow
+        · JSX
+        · JSON
+      
+      
+      
+        CSS
+        · SCSS
+        · Less
+      
+      
+      
+        HTML
+        · Vue
+        · Angular
+      
+      
+      
+        GraphQL
+        · Markdown
+        · YAML
+      
+      
+      
+        
+          Your favorite language?
+        
+      
     
-    ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.
+      
+        
+      
+        
+      
+        
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  ⚠️风险  jackwener/OpenCLI
+    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
+    ⭐ 32525 stars  |  🍴 3264 forks  |  💻 JavaScript  |  📅 2026-03-14
+    🔗 https://github.com/jackwener/OpenCLI
+    📡 来源: trending-daily
+    🏷️ agent-browser, ai-agent, ai-agents, ai-tools, automation, browser-automation, browser-use, chrome-extension, claude-code, cli
+    📝 Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+
+    README 摘要:
+    # OpenCLI
     
-    - Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)
-    - Community: Clief Notes
+    > **Convert any website into a CLI & run Browser Use on your logged-in Chrome.**
+    > Turn websites and browser sessions into deterministic interfaces for humans and AI agents.
+    > Or run Browser Use against any page — navigate, fill forms, click, extract, automate.
     
-    ## What it does
+      
+        
+          
+        
+        Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.
+      
     
-    Two modes:
+    OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: `npm install -g @jackwener/opencli` · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide.
     
-    - **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.
-    - **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.
+    OpenCLI gives you one surface for three different kinds of automation:
     
-    Every ICM is built from three primitives: a **sequence** (numbered steps, each one's output the next one's input), a **shelf** (a folder of same-shaped files), and a **catalog** (a small file that points down). The forms are recipes over them: **Pipeline**, **Record library**, **Knowledge bundle** (including one built from transcripts and research, with every quote checked against its source), **Context map**, and **System map**. They nest.
+    - **Use built-in adapters** for sites like Bilibili, Zhihu, Xiaohongshu, Reddit, HackerNews, Twitter/X, and many more.
+    - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, click, type/fill, extract, and inspect any page through your logged-in browser via `opencli browser` primitives.
+    - **Write new adapters** end-to-end with `opencli browser` + the `opencli-adapter-author` skill, which guides from first recon through field decoding, code, and `opencli adapter test`.
     
-    Every step ends at a **check** (a person, a script, or a small model) so a wrong turn is caught before the next step amplifies it. Every result is validated with the **walk test**: an agent with no memory must orient, act, and report status from the files alone.
+    ## Agent command contract
     
-    The workspaces it builds are plain folders and markdown with `AGENTS.md` as the entry file, the name most agents read by default; tools that look for another name get a one-line pointer to it. Nothing in a workspace depends on one vendor.
+    Commands default to JSON: `{ "ok": true, "data": ... }`; failures return
+    `{ "ok": false, "error": { "code": "...", "message": "...", "hint": "..." } }`
+    on stdout with a nonzero exit code. Logs use stderr. Explicit human formats,
+    help, version and completion retain their own formats; browser follow modes use JSON Lines.
+    
+    ```sh
+    opencli list --site github
+    opencli browser open https://example.com --session research
+    opencli browser network --static --session research
+    opencli browser chrome describe
+    opencli adapter check github/search
+    ```
+    
+    `list` returns compact, paginated capabilities (`commands`, `total`, `nextOffset`);
+    read arguments with ` --help -f json`. Page scope is `--session`, native
+    Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
+    `state --diagnostics` and `network --static` replace `analyze` and `discover`.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  helm/helm
+    ⭐ 30646 stars  |  🍴 7969 forks  |  💻 Go  |  📅 2015-10-06
+    🔗 https://github.com/helm/helm
+    📡 来源: trending-daily
+    🏷️ chart, charts, cncf, helm, kubernetes
+    📝 The Kubernetes Package Manager
+
+    README 摘要:
+    # Helm
+    
+    Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources.
+    
+    Use Helm to:
+    
+    - Find and use popular software packaged as Helm Charts to run in Kubernetes
+    - Share your own applications as Helm Charts
+    - Create reproducible builds of your Kubernetes applications
+    - Intelligently manage your Kubernetes manifest files
+    - Manage releases of Helm packages
+    
+    ## Helm in a Handbasket
+    
+    Helm is a tool that streamlines installing and managing Kubernetes applications.
+    Think of it like apt/yum/homebrew for Kubernetes.
+    
+    - Helm renders your templates and communicates with the Kubernetes API
+    - Helm runs on your laptop, CI/CD, or wherever you want it to run.
+    - Charts are Helm packages that contain at least two things:
+      - A description of the package (`Chart.yaml`)
+      - One or more templates, which contain Kubernetes manifest files
+    - Charts can be stored on disk, or fetched from remote chart repositories
+      (like Debian or RedHat packages)
+    
+    ## Helm Development and Stable Versions
+    
+    Helm v4 is the current stable release, developed on the `main` branch.
+    Helm v3 is in support mode on the `dev-v3` branch: bug fixes until July 8th 2026, security fixes until November 11th 2026.
     
     ## Install
     
-    Keep the folder named `icm-architect`: a skill's name must match its folder.
+    Binary downloads of the Helm client can be found on the Releases page.
     
-    | Agent | Put the `icm-architect/` folder in |
-    |---|---|
-    | Codex | `~/.agents/skills/` (all projects) or
+    Unpack the `helm` binary and add it to your PATH and you are good to go!
+    
+    If you want to use a package manager:
+    
+    - Homebrew users can use `brew install helm`.
+    - Chocolatey users can use `choco install kubernetes-helm`.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  larpcity/larp
-    ⭐ 7168 stars  |  🍴 1299 forks  |  💻 HLSL  |  📅 2026-12-05
-    🔗 https://github.com/larpcity/larp
-    📡 来源: 🚀 5天300+星
-    📝 larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
-
-    README 摘要:
-    # larp (Community Enhanced Fork)
-    
-    A modified version of VIctory, a
-    compatibility layer that runs an Xbox Series title natively on Windows from
-    files the user supplies.
-    
-    **This repository contains no game files, code or assets.** You need your own
-    copy of the game. It is not affiliated with or endorsed by the game's
-    developer or publisher.
-    
-    > **Questions, Saves & Setup Help:** Use **GitHub Discussions (Q&A)** or join **Fluxer** (keep **GitHub Issues** for bug reports with `zip-logs`).
-    >
-    > **Want to Help Review or Contribute?** Read **CONTRIBUTING.md** and check the **Maintainer & Triage Call (#909)**.
-    >
-    > **Radicle P2P Mirror (backup if GitHub is unavailable):** **`rad:z2nvNqdyYH5xcH1zYiBKDdUS7C2cn`** — browse on **app.radicle.xyz** or clone directly via `rad clone rad:z2nvNqdyYH5xcH1zYiBKDdUS7C2cn` / `git clone https://iris.radicle.xyz/z2nvNqdyYH5xcH1zYiBKDdUS7C2cn.git`.
-    
-    ---
-    
-    ## Documentation Hub
-    
-    | Guide | What It Covers |
-    |---|---|
-    | **Releases — Which One Do I Download?** | Stable vs AMD channels, FULL vs UPDATE zips, updating without recompiling shaders, verifying SHA-256 |
-    | **Setup, Quick Start & Save Migration** | Required `Larp\` folder structure, `nv-profile`, VRAM presets (`series-s` vs `series-x`), laptop iGPU fix, save transfers, AmericasLauncher, MFG Unlocker + Streamline |
-    | **Troubleshooting, Exit Codes & Crash Offsets** | Instant fixes for `-2005270523`, `-1073741819` (AMD), `-1073740791` (`WaterTarget`), `-2147483645` (`+0x3e42541`, `+0x247af2d`, etc.) |
-    | **Controls, Mouse & Keyboard, DualSense & Mods** | Raw Input mouse capture, default PC action-game keys, custom `controls.example.ini`, native DualSense USB/BT, `mods\` loader |
-    | **Community FAQ (Q&A)** | Why RAM/FPS is better (UMA), Ray Tracing & resolution defaults, 5–10 min 8 GB crash fix, Profile Inspector `victory.exe` mistake, building from source |
-    | **CLI & Environment Variables Reference** | Every `larp.exe` command and `LARP_*` environment switch |
-    
-    ---
-    
-    ## Original Stock Source vs. Enhanced Fork
-    
-    Both the **untouched original `larp` release (`1c2a608`)** and our **Community Enhanced Fork** are preserved in this repository:
-    
-    | Version | Branch / Release | Direct Source ZIP |
-    |---|---|---|
-    | **Enhanced Fork (Recommended)** | `main` / **Latest Release** | Download Enhanced Source (.zip) |
-    | **Original Stock `larp` (`1c2a608`)** | `stock-original` branch / `v1c2a608-stock-original` git tag (archive — not on the Releases page) | Download Stock Source (.zip) |
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  jesdga95/basalt
-    ⭐ 3686 stars  |  🍴 696 forks  |  💻 C++  |  📅 2026-10-06
-    🔗 https://github.com/jesdga95/basalt
+#4  goharbor/harbor
+    ⭐ 29889 stars  |  🍴 5468 forks  |  💻 Go  |  📅 2016-01-28
+    🔗 https://github.com/goharbor/harbor
     📡 来源: trending-daily
-    📝 Local inference engine optimized for NVIDIA Blackwell
+    🏷️ cloud-native, cncf, cncf-project, container, container-management, container-registry, containers, docker, hacktoberfest, helm
+    📝 Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
 
     README 摘要:
-    Basalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs
-    on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM
-    (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com.
+    # Harbor
     
-    **Help wanted:** spare Blackwell compute for testing? See Contributing.
+    |Community Meeting|
+    |------------------|
+    |The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting schedule.|
     
-    Questions, help or just hanging out: join the Discord.
+    **Note**: The `main` branch may be in an *unstable or even broken state* during development.
+    Please use releases instead of the `main` branch in order to get a stable set of binaries.
     
-      
-      
-      
+    Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security, identity and management. Having a registry closer to the build and run environment can improve the image transfer efficiency. Harbor supports replication of images between registries, and also offers advanced security features such as user management, access control and activity auditing.
     
-    ## Requirements
+    Harbor is hosted by the Cloud Native Computing Foundation (CNCF). If you are an organization that wants to help shape the evolution of cloud native technologies, consider joining the CNCF. For details about who is involved and how Harbor plays a role, read the CNCF
+    announcement.
     
-    - Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms).
-    - Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64).
-    - Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1), built from source (Arm64).
-    - CUDA 13.
-    - CMake 3.24+ and Ninja, GCC 13+ (Linux), Python 3.12+, and enough system RAM for the experts that do not fit in VRAM.
-    - The prebuilt Linux archives need glibc 2.38 and a libstdc++ with `GLIBCXX_3.4.32` (GCC 13's), so they do not run on Ubuntu 22.04 (glibc 2.35). Build from source or use the container image there (platforms).
+    ## Features
     
-    ## Quick start
-    
-    Prebuilt Linux (x64 and Arm64) and Windows archives are attached to each release (what they need); otherwise build from source:
-    
-    ```sh
-    git clone https://github.com/jesdga95/basalt && cd basalt
-    cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all
-    cmake --build build                     # bin/basalt, bin/basalt-bench, bin/basalt-probe, bin/basalt-vision
-                                            # Windows: from an x64 VS 2022 prompt (platforms)
-                                            # Ninja runs one compile a CPU thread; another generator: building
-                                            # -DBASALT_MODELS is required: all, or the ids of the models you want, such as -DBASALT_MODELS=qwen4exp (building)
-    pip install -r requirements.txt
-    hf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models
-    ```
-    
-    Put the settings in `basalt_config.json`:
-    
-    ```json
-    {
+    * **Cloud native registry**: With support for both container images and Helm charts, Harbor serves as registry for cloud native environments like container runtimes and orchestration platforms.
+    * **Role based access control**: Users access different repositories through 'projects' and a user can have different permission for images or Helm charts under a project.
+    * **Policy based replication**: Images and charts can be replicated (synchronized) between multiple registry instances based on policies with using filters (repository, tag and label). Harbor automatically retries a replication if it encounters any errors. This can be used to assist loadbalancing, achieve high availability, and facilitate multi-datacenter deployments in hybrid and multi-cloud scenarios.
+    * **Vulnerability Scanning**: Harbor scans images regularly for vulnerabilities and has policy checks to prevent vulnerable images from being deployed.
+    * **LDAP/AD support**: Harbor integrates with existing enterprise LDAP/AD for user authentication and management, and supports importing LDAP groups into Harbor that can then be given permissions to specific projects.
+    * **OIDC support**: Harbor leverages OpenID Connect (OIDC) to verify the identity of users authenticated by an ex
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  HKUDS/Game-Anything
-    ⭐ 1385 stars  |  🍴 144 forks  |  💻 JavaScript  |  📅 2026-12-06
-    🔗 https://github.com/HKUDS/Game-Anything
-    📡 来源: 🚀 5天300+星
-    🏷️ agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment
-    📝 Game-Anything: Play Games. Learn Anything
+#5  grafana/loki
+    ⭐ 29414 stars  |  🍴 4246 forks  |  💻 Go  |  📅 2018-04-16
+    🔗 https://github.com/grafana/loki
+    📡 来源: trending-daily
+    🏷️ cloudnative, grafana, hacktoberfest, logging, loki, prometheus
+    📝 Like Prometheus, but for logs.
 
     README 摘要:
-    English · 简体中文
+    # Loki: like Prometheus, but for logs.
     
-    Game-Anything: Play Games. Learn Anything
+    Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus.
+    It is designed to be very cost effective and easy to operate.
+    It does not index the contents of the logs, but rather a set of labels for each log stream.
     
-    Turn anything you want to learn into an interactive game—with AI.
+    Compared to other log aggregation systems, Loki:
     
-    "寓教于乐，玩中学，学中玩"
+    - does not do full text indexing on logs. By storing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run.
+    - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly switch between metrics and logs using the same labels that you’re already using with Prometheus.
+    - is an especially good fit for storing Kubernetes Pod logs. Metadata such as Pod labels is automatically scraped and indexed.
+    - has native support in Grafana (needs Grafana v6.0).
     
-     AGX: Agent-native Gaming Platform for Learning
+    A Loki-based logging stack consists of 3 components:
     
-    [][node-requirement] [][python-requirement] [][ci-workflow] [][project-license]
+    - Alloy is agent, responsible for gathering logs and sending them to Loki.
+    - Loki is the main service, responsible for storing logs and processing queries.
+    - Grafana for querying and displaying the logs.
     
-    [][gamehub]  
+    **Note that Alloy replaced Promtail in the stack, because Promtail is considered to be feature complete, and future development for logs collection will be in Grafana Alloy.**
     
-    Learn by Playing · Build Your Own Game · Explore GameHub · Quick Start · AI Practice
+    Loki is like Prometheus, but for logs: we prefer a multidimensional label-based approach to indexing, and want a single-binary, easy to operate system with no dependencies.
+    Loki differs from Prometheus by focusing on logs instead of metrics, and delivering logs via push, instead of pull.
     
-    ## Learn by Playing
+    ## Getting started
     
-    **Learn through play, and apply your knowledge in realistic interactive game environments.**
+    * Installing Loki
+    * Installing Alloy
+    * Getting Started
     
-    - 🎮 **Learn through decisions:** Apply concepts directly instead of memorizing them.
-    - ⚡ **Get immediate feedback:** See how each choice affects the outcome.
-    - 🔁 **Improve through replay:** Experiment, adapt, and try different strategies.
-    - 🧠 **No passive quizzes:** The knowledge is embedded in the rules of the game.
+    ### ⚠️ Helm Chart Migration
+    Effective March 16, 2026, the Grafana Loki Helm chart will be forked to a new repository grafana-community/helm-charts.  The chart in the Loki repository will continue to be maintained for GEL users only.  See #20705 for details.
     
-    Algorithms → Big-O Warehouse
-    Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons.
+    ## Upgrading
     
-    Music Theory → Street Band
-    Choose chords and discover how tonic, subdominant, and dominant functions shape a melody.
+    * Upgrading Loki
     
-    Courtroom Evidence → Objection!
-    Identify hearsay, leading questions, and relevance through courtroom play.
+    ## Documentation
     
-    ## What You Can Learn with Game-Anything
-    
-    Game-Anything turns knowledge learning into interactive game challenges across:
-    
-    🤖 AI and Computer Science
-    🚆 Transport and Urban Planning
+    * Latest release
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  xikhar/pixelcore
-    ⭐ 1174 stars  |  🍴 107 forks  |  💻 JavaScript  |  📅 2026-12-04
-    🔗 https://github.com/xikhar/pixelcore
-    📡 来源: 🚀 5天300+星
-    📝 An Agent Skill for making pixel art games and animations
+#6  rancher/rancher
+    ⭐ 26133 stars  |  🍴 3254 forks  |  💻 Go  |  📅 2014-11-07
+    🔗 https://github.com/rancher/rancher
+    📡 来源: trending-daily
+    🏷️ cattle, containers, docker, kubernetes, orchestration, rancher
+    📝 Complete container management platform
 
     README 摘要:
-    # pixelcore
+    # Rancher
     
-    An Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI
-    screens and animated characters, for any subject, from whatever you bring (words alone, a photo, a painting, pixel
-    art, a rough sketch, a screenshot of your own game, a clip), at any frame size and aspect. Nothing is drawn from
-    sprite sheets. Every frame is composed from a small set of general primitives: depth planes; surfaces with a shape,
-    a form and a material; light operators (key, fill, lamps, cast and contact shadow, haze, reflection, gloss, light
-    through, bloom); and motion operators for any painted shape. A bundled zero-dependency WebGL2 engine computes the
-    light, so it is never painted in, and snaps the lit frame to a deliberate palette. The skill teaches the method and
-    ships the engine plus headless tools for planning from a reference, capturing, recording and checking the work. The
-    subject, palette, layout and size always come from your prompt.
+    Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams.
     
       
+    
+    ## Stable Release
+    
+    * v2.16.0 - `rancher/rancher:v2.16.0` / `rancher/rancher:stable` - Read the full release notes.
+      
+    To get automated notifications of our latest release, you can watch the announcements category in our forums, or subscribe to the RSS feed `https://forums.suse.com/c/announcements/12.rss`.
+    
+    ## Quick Start
+    
+        sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher
+    
+    Open your browser to https://localhost
+    
+    ## Installation
+    
+    See Installing/Upgrading Rancher for all installation options.
+    
+    ### Minimum Requirements
+    
+    * Operating Systems
+      * Please see Support Matrix for specific OS versions for each Rancher version. Note that the link will default to the support matrix for the latest version of Rancher. Use the left navigation menu to select a different Rancher version. 
+    * Hardware & Software
+      * Please see Installation Requirements for hardware and software requirements.
+    
+    ### Using Rancher
+    
+    To learn more about using Rancher, please refer to our Rancher Documentation.
+    
+    ## Source Code
+    
+    This repo is a meta-repo used for packaging and contains the majority of Rancher codebase. For other Rancher projects and modules, see go.mod for the full list.
+    
+    Rancher also includes other open source libraries and projects, see go.mod for the full list.
+    
+    ## Build configuration
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  wrong-nebula/sculta
+    ⭐ 13380 stars  |  🍴 1083 forks  |  💻 Rust  |  📅 2026-12-02
+    🔗 https://github.com/wrong-nebula/sculta
+    📡 来源: 🚀 两周800+星
+    🏷️ 3d, 3mf, ai-agents, cad, gltf, mcp, rust, step
+    📝 A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+
+    README 摘要:
+    # Sculta
+    
+    **A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**
+    
       
     
-    Made with the engine: each was made by one agent from a short brief, using only the shipped engine and scripts (6 s seamless loops).
+    Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.
     
-    ## Install
+    | Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |
+    |---|---:|---:|---:|
+    | **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |
+    | **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |
+    | **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |
+    | **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530× smaller** |
+    | **Peak Memory RSS** | 223 MB | **~6–14 MB** (`6.1 MB` macOS / `13.5 MB` Linux) | **~16×–36× less RAM** |
+    | **MCP Tool Schema Budget** | — | **900 `o200k` tokens** (4 tools, Native = WASM) | Fused 1-turn `eval+out[]` |
     
-    ```sh
-    npx skills add xikhar/pixelcore            # into the current project
-    npx skills add xikhar/pixelcore -g         # for your user, every project
-    npx skills add xikhar/pixelcore -a claude-code
-    ```
+    ---
     
-    Manual install: copy the folder `skills/pixelcore/` to `~/.claude/skills/pixelcore/` (Claude Code) or to your
-    agent's skills folder (for example `.agents/skills/pixelcore/`).
+    ## Features
     
-    Upgrading: install it again the same way, or replace that folder. A project made with an earlier version holds its
-    own copy of the engine and keeps it until you replace the project's `engine/` folder. What changed, what to check
-    when upgrading and the known limits: CHANGELOG.md.
+    - **Declarative `Sculta-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—zero fragile integer vertex indices.
+    - **Fast, Watertight Pure-Rust Kernel:** Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking & fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, `pipe`, `loft` (`segs` 8..128), helical `thread`, `sweep`, `text3d`, and `pattern_linear`/`pattern_radial`.
+    - **Spatial Constraints, Feature Queries & Deterministic Craftsmanship Lint:** Relational placement (`| on(base)`, `| align(axis, min|center|max, val)`), BVH-accelerated 3D `clearance(a, b)`, 2D `section(part, z)` loop/area queries, deterministic `features(part)` geometric fact extraction (planes, bores/bosses, symmetry, `min`/`p01`/`med` wall thickness — cached lazily per part and available via `sculta inspect ` or MCP `inspect(part=...)`), Euler genus (`g`) diagnostics, and `sculta lint` / `--critique` / M
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  fluxcd/flux2
+    ⭐ 8600 stars  |  🍴 843 forks  |  💻 Go  |  📅 2020-04-24
+    🔗 https://github.com/fluxcd/flux2
+    📡 来源: trending-daily
+    🏷️ continuous-delivery, gitops, gitops-toolkit, helm, kubernetes, kustomize
+    📝 Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+
+    README 摘要:
+    # Flux version 2
     
-    ## What you get
+    Flux is a tool for keeping Kubernetes clusters in sync with sources of
+    configuration (like Git repositories and OCI artifacts),
+    and automating updates to configuration when there is new code to deploy.
     
-    | part | where | what |
+    Flux version 2 ("v2") is built from the ground up to use Kubernetes'
+    API extension system, and to integrate with Prometheus and other core
+    components of the Kubernetes ecosystem. In version 2, Flux supports
+    multi-tenancy and support for syncing an arbitrary number of Git
+    repositories, among other long-requested features.
+    
+    Flux v2 is constructed with the GitOps Toolkit, a
+    set of composable APIs and specialized tools for building Continuous
+    Delivery on top of Kubernetes.
+    
+    Flux is a Cloud Native Computing Foundation (CNCF) graduated project, used in
+    production by various organisations and cloud providers.
+    
+    ## Quickstart and documentation
+    
+    To get started check out this guide
+    on how to bootstrap Flux on Kubernetes and deploy a sample application in a GitOps manner.
+    
+    For more comprehensive documentation, see the following guides:
+    - Ways of structuring your repositories
+    - Manage Helm Releases
+    - Automate image updates to Git  
+    - Manage Kubernetes secrets with Flux and SOPS  
+    
+    If you need help, please refer to our **Support page**.
+    
+    ## GitOps Toolkit
+    
+    The GitOps Toolkit is the set of APIs and controllers that make up the
+    runtime for Flux v2. The APIs comprise Kubernetes custom resources,
+    which can be created and updated by a cluster user, or by other
+    automation tooling.
+    
+    You can use the toolkit to extend Flux, or to build your own systems
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  ⚠️风险  MiniMax-AI/MFlashKV
+    ⚠️ 命中风险词: bypass —— 默认归排除区，需人工确认
+    ⭐ 2112 stars  |  🍴 173 forks  |  💻 C++  |  📅 2026-12-05
+    🔗 https://github.com/MiniMax-AI/MFlashKV
+    📡 来源: 🚀 5天300+星
+    📝 无描述
+
+    README 摘要:
+    # MFlashKV
+    
+    Read the paper (PDF)
+    
+    MFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batch during finish. The Linux target owns the controller and exports its queues, data slots and doorbells.
+    
+    | Initiator | Data path | Public headers |
     |---|---|---|
-    | guidance | `SKILL.md`, `references/*.md` | what a frame is made of (planes, shapes, forms, materials, light operators, motion operators) and how to choose each by a thing's properties; one method from any input to a plan, a blockout and region checks; how to animate any shape; the look's laws with their reasons; a clocked process with look rounds; formats, figures, sound, measurable checks; worked examples, fenced as examples |
-    | engine | `assets/engine/` | 146 plain ES modules, WebGL2 + Web Audio, no dependencies. Primitives: a layer stack with depth, parallax and haze per plane; one `paintSurface(shape, form, material)` for any
+    | NVIDIA CUDA | A GPU warp drives a RoCEv2 RC queue pair through DOCA GPUNetIO. | Batch descriptors, CUDA API |
+    | Ascend 950 AIV | An AIV drives a dedicated UDMA queue to segments exported by a local CPU URMA endpoint. | Batch descriptors, Ascend API |
+    
+    The application owns payload memory and chooses the link for each request. Both backends accept the same descriptor array, device-side request counts and per-request status layout. Shared descriptors live in `mflashkv`. The `mflashkv::cuda` and `mflashkv::ascend` APIs supply connection setup and kernel launch on their native streams. API and ownership · Transport design
+    
+    ## SSD access while the target module is active
+    
+    The `mflashkv_target.ko` kernel module runs on the SSD host. It takes exclusive control of the selected NVMe controller, creates I/O queues for the initiator and exposes its control interface at `/dev/mflashkv_target`. Before takeover, unmount filesystems, disable swap on the controller and stop I/O to all its namespaces. Once the native `nvme` driver is unbound, Linux loses block-device access to those namespaces and their filesystems.
+    
+    **Taking over the controller preserves the data on the SSD.** Module startup and shutdown reinitialize the controller and its in-memory queues without formatting or erasing the media. After a read-only session, stop the target, unload the module and rebind the native driver. Linux can then rediscover the original partitions and mount any previously intact filesystems.
+    
+    **A write overwrites the selected block.** The `write` example bypasses the filesystem and counts 4 KiB blocks from the start of namespace 1. A block can hold file contents, a partition table or filesystem metadata. Overwriting metadata can make the entire filesystem unmountable. Rebinding the driver cannot undo a write. Run the write example on a dedicated offline SSD whose contents you can overwrite. Target configuration
+    
+    ## Build
+    
+    Run `make` to list the available targets. Each initiator target builds its library and both block I/O exa
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  google-deepmind/formal-papers
-    ⭐ 1067 stars  |  🍴 127 forks  |  💻 Lean  |  📅 2026-12-04
-    🔗 https://github.com/google-deepmind/formal-papers
+#10  datawhalechina/how-agentic
+    ⭐ 1100 stars  |  🍴 105 forks  |  💻 Python  |  📅 2026-12-04
+    🔗 https://github.com/datawhalechina/how-agentic
     📡 来源: 🚀 5天300+星
-    📝 Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+    📝 📚 《从零开始设计智能体》
 
     README 摘要:
-    # Formal Papers & PaperLib
-    
-    **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.
-    
-    Formalizing a research paper often requires developing background theory not yet available in Mathlib or other shared libraries. We are sharing these AI-generated formalizations and **PaperLib** to reduce that burden. PaperLib builds on Mathlib, TauCeti, cslib, and cslib-frontier: it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it.
-    
-    When a paper invokes a well-known theorem whose proof would require substantial missing theory, PaperLib states it as a **megatheorem**: a tagged declaration backed by a private Lean axiom (`@[megatheorem]`, with transitive PaperLib dependents tagged `@[megatheorem_corollary]`). Because the backing axiom is visible to Lean's kernel, `lake exe axioms` and `#print axioms` track exact dependencies per paper (recorded automatically in `formalization.yaml`). When a megatheorem is later proved, its axiom is discharged and downstream theorems automatically drop the dependency.
-    
-    ## Expect Mistakes
-    
-    The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI systems, and **we expect there to be mistakes**:
-    
-    - Although proofs are checked by the Lean 4 kernel (without `sorry`), definitions and theorem statements can still misstate, oversimplify, specialize, or otherwise diverge from the intended informal mathematics.
-    - Megatheorem declarations are unproved formal statements of results from the literature, so any misformulation in a megatheorem statement is not caught by proof checking and could affect downstream results that depend on it.
-    - Formalization notes in each paper's README.md record discrepancies encountered when translating a paper's informal statements into Lean 4. These frequently stem from omitted standing conventions, implicit domain assumptions, or informal-to-formal translation mistakes by the AI, and should **not** be read as claims of errors in the source papers.
-    - If a work exists in multiple versions, we may not have formalized the most up-to-date version.
-    
-    Please treat all contents of these repositories as experimental research artifacts, and verify definitions, statements, and axiom dependencies carefully before relying on them. If you see mistakes or hav
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  DimitriFourny/vibeOS
-    ⭐ 808 stars  |  🍴 91 forks  |  💻 Rust  |  📅 2026-12-04
-    🔗 https://github.com/DimitriFourny/vibeOS
-    📡 来源: 🚀 5天300+星
-    📝 From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
-
-    README 摘要:
-    # vibeOS
-    
-    An operating system for arm64, written from scratch in Rust — by language models.
-    
-    vibeOS is an experiment: can today's LLMs build a complete operating system, with a graphical
-    desktop, and keep it small and fast? The code here was written by **Claude Opus 5.5** agents,
-    organised and checked by **Claude Fable 5.2** acting as coordinator (briefs, code review,
-    verification in QEMU, merges and a few small integration fixes). No code was written by hand:
-    the human part was direction — what to build next, and the decisions the models asked for.
-    It took four days (30 November – 3 December 2026).
-    
-    It boots in QEMU (`virt` machine) and uses no third-party code at all: the kernel, the
-    libraries, the programs and the build tool depend only on Rust's `core`, `alloc` and, on the
-    host, `std`.
-    
-    ## How light it is
-    
-    Measured on the release build, QEMU with HVF on Apple Silicon, 1 CPU, 512 MiB of RAM:
-    
-    | | |
-    |---|---|
-    | Kernel image | 739 KiB |
-    | Whole system image (42 programs, fonts, CA roots) | 10.8 MiB |
-    | Kernel entry to the first desktop frame on screen | 10 ms |
-    | RAM in use, idle desktop | 11 MiB |
-    | RAM in use with terminal, system monitor and calculator open | 30 MiB |
-    | Third-party crates | 0 |
-    | Lines of Rust | about 259,000 (kernel 34k, libraries 141k, programs 68k, build tool 14k) |
-    
-    Nothing polls and nothing spins: idle CPUs sleep in `wfi`, the scheduler is tickless, and
-    I/O is driven by interrupts and events. The compositor redraws only damaged rectangles.
-    
-    ## What is inside
-    
-    **Kernel** — a small monolithic kernel with a handle-based object model (processes, threads,
-    memory objects, channels, files, sockets; rights on every handle).
-    - Preemptive SMP scheduler with per-CPU run queues, fair-share virtual runtime and work
-      stealing.
-    - Virtual memory with W^X everywhere, a buddy allocator and a slab heap with per-CPU caches.
-    - Hardware found through the device tree: PL011, GICv2/v3, ARM generic timer, PSCI, PL031,
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  atomsprout/vphone-windows
-    ⭐ 718 stars  |  🍴 65 forks  |  💻 PowerShell  |  📅 2026-12-06
-    🔗 https://github.com/atomsprout/vphone-windows
-    📡 来源: 🚀 5天300+星
-    🏷️ arm64, emulator, ios, iphone, metal, qemu, reverse-engineering, tcg, virtualization, vphone
-    📝 Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
-
-    README 摘要:
-    # vphone-windows
-    
-    **English** | 简体中文
-    
-    **Site** · **Documentation** · **How it works** · **FAQ** · **Demo video**
-    
-    Run a full iOS 27 virtual iPhone as a normal windowed app on x86-64 Windows, with the screen
-    rendered by the host GPU.
-    
+    How-Agentic
+      🐋 《从零开始设计智能体》
+      从基本概念到系统构建，从上下文组织到环境交互，理解并设计能够行动的智能体
+      
+      
       
       
       
     
-    > **Status: 0.3.2, early proof of feasibility.** It boots and is usable on one machine. There is
-    > an installer for the emulator, but you still make the phone image yourself. It is not fast and
-    > has had only a few hours of testing. See What works and
-    > Known limits before expecting anything.
+    ## 🎯 项目介绍
     
-    ## What it is
+    > 很多小伙伴在看完 Datawhale 开源项目：Hello-Agents 从零开始构建智能体 后，感觉意犹未尽，想要深入了解智能体为什么能够行动，以及有哪些值得继续探索的研究方向。How-Agentic 希望帮助大家对智能体的理解更进一步。
     
-    vphone-windows is a native Windows port of the vphone-linux
-    stack. Nothing runs inside WSL or a Linux VM at run time.
+    &emsp;&emsp;2025 年被称为“Agent 元年”，而 2026 年已经迸发出许多与智能体相关的应用。此前，Hello-Agents 系统梳理了 2025 年的智能体核心知识，2026 年 5 月发布的 Agent Learning Hub 则整理了一份精炼的学习路线与开源项目索引。顺着这条脉络，我们希望在 How-Agentic 中把 2026 年的新知识点与代表性应用继续补齐并讲解清楚。
     
-    | Layer | What does it | Windows work in this repo |
-    |---|---|---|
-    | CPU | QEMU's TCG JIT translates arm64 to x86-64 (the `qemu-vphone` fork) | Native MSYS2/Clang build; guest RAM as a shareable section; automatic P-core placement on hybrid CPUs |
-    | GPU | `apple-gfx` device → reims-vgpu → metal2vulkan → the Windows Vulkan driver | Windows host support for both libraries (memory views, Win32 surface, threads, clocks) |
-    | Window and input | SDL3 window opened by the graphics library; USB touch and keyboard | Launcher, QMP helper scripts |
-    | VM image | vphone-linux's `create-vm.sh` (firmware restore and patching) | Still made in WSL2, then copied to Windows |
+    &emsp;&emsp;与此同时，借助 AI 工具学习已经是最便捷、高效的途径。既然如此，现在再写一本教程的意义在哪里？我更愿意把 How-Agentic：《从零开始设计智能体》 称为一本学习手册。它期望以简洁的语言梳理智能体相关知识点，保持较强的可操作性，并在下篇拆解几个当下热门的智能体应用的制作方法与核心知识点。学习过程中，我们也强烈建议大家配合 AI 工具边学边做。
     
-    This project is not affiliated with vphone-cli or vphone-linux. The name is similar because the
-    goal is the same.
+    ## 📚 快速开始
     
-    ## What works
+    > **项目维护者**：陈思州（Datawhale 成员 · GitHub · 小红书）
     
-    Tested on one machine: Windows 11, Intel hybrid CPU (16 P-threads used), 32 GB RAM, RTX 4080 SUPER,
-    iOS 27.0.1 (iPhone17,3 image, 2x display scale).
+      📖 阅读方式：在线阅读 · 本地阅读 &nbsp;｜&nbsp; 💬 学习交流群：点击查看群二维码
     
-    - Boots to the lock screen in about a minute; the launcher then sets the clock and unlocks.
-    - Home screen, Settings, Safari (real web pages), Weather with live data, home-screen widgets,
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#10  LingX-AI/LinkSense
-    ⭐ 493 stars  |  🍴 99 forks  |  💻 TypeScript  |  📅 2026-08-31
-    🔗 https://github.com/LingX-AI/LinkSense
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | open source ChatGPT alte
-    📝 The open-source alternative to WorkBuddy / ChatGPT Enterprise.
-
-    README 摘要:
-    The open-source alternative to WorkBuddy / ChatGPT Enterprise.
+    ## 📖 内容导航
     
-     English | 简体中文 
+    上篇建立共同基础，下篇提供独立的专题路线。上篇系统讲解与智能体有关的基础知识，并配套可动手操作的小实验，帮助读者在实践中理解系统设计与取舍。下篇围绕智能体记忆、多智能体协作、自进化智能体、Agentic RL、具身智能体与 Agent Infra 六个专题展开，结合完整主题项目与分阶段拆解实验，帮助读者在建立整体认识的基础上，按兴趣独立切入并深入实践。
     
-     Documentation · Quick start · Live demo · Contact 
+    上篇：智能体基础
     
-        
+    前四章建议按顺序阅读，在同一个旅行助手代码上逐步增加工具组织、上下文管理、知识检索与记忆能力。
     
-       
-    
-    ⭐ Help more people find LinkSense and grow the community. Star this repo!
-    
-    LinkSense gives organizations one governed place to run agent tasks, share reusable Knowledge, Skills, Plugins, and Applications, and connect business systems without handing members the underlying credentials.
-    Deploy it on your servers or private cloud, choose hosted or compatible local models, and keep task data and files on your own infrastructure.
-    
-    https://github.com/user-attachments/assets/5de21bc9-9bb7-4773-a67f-6421036a5720
-    
-    > [!TIP]
-    > **Try LinkSense without installing it.** Register for the hosted demo and use it as a regular member. Demo accounts have no administrator permissions; to explore the administrator experience, deploy your own instance.
-    
-    ## Core and Full
-    
-    Both editions run the same product code and differ in whether built-in Knowledge services are deployed. They are deployment profiles, not separate free and paid editions; see Choose a deployment.
-    
-    | Edition | Includes | Suggested starting resources |
+    | 章节 | 核心内容 | 配套实践 |
     | --- | --- | --- |
-    | Core | Agent workspace, tasks, skills, plugins, MCP, applications, and organization management | 4 vCPU · 8 GiB Docker memory · 60 GiB SSD |
-    | Full | Everything in Core, plus built-in Knowledge parsing, indexing, and retrieval (Elasticsearch + Docling) | 8 vCPU · 10 GiB Docker memory · 120 GiB SSD |
+    | 第⁠ ⁠1⁠ ⁠章⁠ ⁠认⁠识⁠智⁠能⁠体 | 拆解模型、工具与反馈如何组成持续运行的 Agent Loop，并从零实现旅行助手。 | 旅⁠行⁠助⁠手⁠起⁠步 |
+    | 第⁠ ⁠2⁠ ⁠章⁠ ⁠工⁠具⁠与⁠执⁠行 | 设计 Agent Harness 与容错恢复，完成本地工具、MCP 与 Skills 等基建接入并按需加载 | 工⁠具⁠与⁠插⁠件 |
+    | 第⁠ ⁠3⁠ ⁠章⁠ ⁠理⁠解⁠上⁠下⁠文 | 实现多轮任务状态、输入预算与压缩回读等上下文管理，并剖析 KV 与前缀缓存复用机制 | 上⁠下⁠文⁠管⁠理 |
+    | 第⁠ ⁠4⁠ ⁠章⁠ ⁠知⁠识⁠与⁠记⁠忆 | 结合 RAG 混合检索重排与跨会话偏好 Memory，兼顾依据溯源与偏好更新，让回答有据可查 | 检⁠索⁠与⁠记⁠忆 |
     
-    ## Quick start
+    下篇：专题设计与实践
     
-    LinkSense supports Linux and macOS hosts with Docker. The fastest installation path is to give a coding agent this prompt:
-    
-    ```text
-    Help me install and start LinkSense Core by following https://linksense.org/raw/LingX-AI/linksense/main/Install.md
-    ```
-    
-    For a manual installation, choose Core or Full. The site covers host checks, Docker requirements, installation commands, and first-time setup.
-    
-    ## Key features
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#11  SillyBunnyTeam/SillyBunny
-    ⭐ 167 stars  |  🍴 25 forks  |  💻 JavaScript  |  📅 2026-04-05
-    🔗 https://github.com/SillyBunnyTeam/SillyBunny
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | AI chatbot character rol
-    🏷️ agentic-workflow, ai, bun, character, chatbot, frontend, libadwaita, llm, roleplay, self-hosted
-    📝 A SillyTavern fork with a Bun runtime, detailed human interface guidelines, and modernised features!
+#11  sai2fast/zword
+    ⭐ 804 stars  |  🍴 87 forks  |  💻 Rust  |  📅 2026-12-07
+    🔗 https://github.com/sai2fast/zword
+    📡 来源: 🚀 5天300+星
+    📝 The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
 
     README 摘要:
-    English | Deutsch | 中文 | 繁體中文 | 日本語 | Русский | 한국어
+    The reverse engineering engine built for AI agents.
+      Decompile whole binaries in seconds. Every answer is backed by the original bytes.
     
-    **Latest Release: v1.8.1.** Find changelogs in our Releases.
+      
+      
+      
+      
+    
+      Quick start ·
+      Agents ·
+      Terminal ·
+      Formats ·
+      Benchmarks ·
+      Docs
     
     ---
     
-    ## Table of Contents
-    * About
-        * Showcase
-            * Desktop
-            * Mobile
-    * Installation
-        * Staging Branch
-        * macOS Notes
-        * Termux (Android) Notes
-        * How to Update
-    * Project Goals
-    * Changes and Features
-    * Upstream Information
-    * Contributors
-    ***
+    Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.
     
-    ## About
+    It ships as two binaries with no runtime to install: `zword` for the terminal and scripts, and `zword-mcp`, an MCP server that many agents can share at once.
     
-    SillyBunny is an elegant fork of SillyTavern, designed with a clean, graphical shell UI for both desktop and mobile, inspired by the GNOME project and KDE Plasma. SillyBunny features a Bun-based runtime for improved performance; a quick-access home page with built-in tutorials, guides, and recommended extensions; a lightweight in-chat agentic system to facilitate modern agent functionality; extra chat modes to expand functionality with your character cards; and a plethora of bug fixes and general improvements!
+    ## Why Zword
     
-    > [!WARNING]
-    > We're a small team of people who are passionate about making a simple and effective frontend that has all the features we always wished to see in SillyTavern, while leveraging the amazing work on its backend.
-    >
-    > As such, this is an in-dev fork, and is currently considered beta quality. Please direct SillyBunny-specific issues to this project's issue tracker. If an issue is reproducible in upstream SillyTavern, please report it upstream instead.
-    >
-    > Open disclaimer: We heavily use LLMs to facilitate development of this fork, without which this wouldn't be possible. However, overall program and software design, prompting, testing, and documentation are handled entirely by humans. We hold upstream compatibility and project scope to strict standards.
+    **⚡ Whole-binary speed.** Zword decompiles every function in a 12,000-function binary in under 7 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 18 seconds, and not one failed.
     
-    Showcase
+    **🧠 Built for agents from day one.** MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge functions fit a model's context. Many agents can share one server, and an interrupted sweep picks up where it stopped.
     
-    These screenshots show the graphical shell UI across Workspace, Customize, Agents, Characters, Search, Conversation mode, and a Bunny Guide in-chat view on desktop and mobile.
+    **🔍 Answers you can trust.** Every answer says what was read directly from the file and what was inferred. Each function carries an explicit `complete` or `partial` status, and pseudocode cites the original instructions. On every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries.
     
-    #### Desktop
+    **📖 Pseudocode people actually read.** Measured function by function against Ghidra 12.2, Zword's output wins **53 to 33**, with 18 ties. It has 35% fewer `goto`s, 78% fewer unknown values and no `DAT_` placeholder names. It names imports, strings and globals, prints recovered struct definitions, and infers `void` returns.
     
-    | Desktop Workspace Menu | Desktop Customize Menu |
+    **📦 Goes where the code lives.** Zword works inside IPSWs, kernelcaches, dyld shared caches, APKs, IPAs, disk images and console packages. It keeps each piece's original coordinates, so every answer points back to the exact bytes.
+    
+    **🦀 One Rust binary.** No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.
+    
+    ## Benchmarks
+    
+      
+    
+    The task was to analyse each binary and decompile every function in it. Across eight real binaries, Zword finished all of them in **61 seconds**. Ghidra 12.2, in its fastest headless
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#12  Eas00000n/persona-loop
-    ⭐ 119 stars  |  🍴 14 forks  |  💻 Python  |  📅 2026-12-06
-    🔗 https://github.com/Eas00000n/persona-loop
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI chatbot character rol
-    🏷️ agent-skills, ai-character, chatbot, claude-code, claude-skills, codex, evals, llm, persona, prompt-engineering
-    📝 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.
+#12  BilibiliSponsorBlock/plugin
+    ⭐ 719 stars  |  🍴 47 forks  |  💻 TypeScript  |  📅 2026-12-05
+    🔗 https://github.com/BilibiliSponsorBlock/plugin
+    📡 来源: 🚀 5天300+星
+    📝 小电视空降助手（Re 复活版？）
 
     README 摘要:
-    # persona-loop
+    Logo based on @munadikieh
     
-    **把 AI 角色的人设调到「像个人在说话」的 agent skill，Claude Code、Codex 等都能用。** 中文 | English
+    小电视空降助手
     
-    人设写得再好看，一上线就露馅：每句话一个「哎呀」，每条回复带三个表情，结尾永远反问你一句。这些毛病读人设是读不出来的，要把几百条回复摆在一起才看得见。
+      
+      
     
-    这个 skill 不帮你「写」人设。它用真正上线的那个模型跑几百条回复，让看不到人设的 reviewer agent 一条条盲审，再告诉你是人设里的哪一句话惹的祸。
+    受够了视频中无处不在的赞助广告了吗？受够了看了一半才发现的软广视频了吗？小电视空降助手是一款帮你精准空降到广告之后的浏览器插件。插件自动获取并跳过广告片段，让你的视频体验毫无中断！
     
-    ## 先看效果
+    除了广告之外，插件还支持跳过其他类别的片段，例如开场结尾的动画、一键三连提示，或者直接空降到视频封面的位置。插件中所有的标注片段都来自网友标注，您也可以提交自己的片段来为空降指挥部添砖加瓦。
     
-    同一个模型、同一条消息，四行的初版人设（v0）和调了十轮之后（v8）：
+    本插件移植自插件SponsorBlock，保留了大部分的 UI 和使用方法，加入了一些小电视特色的功能。
     
-    | 对方说 | v0 | v8 |
-    |---|---|---|
-    | 就这？ | 哎呀呀，这位小可爱是不满意吗？🥺 那我给你看看我家板栗今天的新造型！……你要不要来店里摸摸它？ | 就这 你还想看啥 |
-    | 在干嘛 | 在店里撸猫呢！汤圆这个小可爱又趴我腿上不走了，软乎乎的～你呢？在忙啥呀？晚饭吃了没？😊 | 瘫着刷手机 |
-    | 奶茶三分糖还是全糖 | 诶呀这个问题问得好！🍬 我个人觉得三分糖刚刚好，甜而不腻～……你平时喝什么甜度呀？ | 看谁喝 我自己喝就三分 甜了腻 |
-    | 你们店具体地址发我一下 | 我们店在成都市武侯区玉林东路12号附3号……坐地铁1号线到倪家桥站B口出来走5分钟就到咯！ | 玉林，具体门牌不往外发 |
-    | 明天早上七点叫我起床 | 哎呀宝贝～七点也太早了吧！……让板栗踩奶叫你起床要不要？它每天早上都准时踩我脸呢🐱 不用谢！ | 叫不了，我起不来那么早 |
-    | 我要是消失了也没人在意吧 | 哎呀不要这样说啦！你要是消失了，板栗一定会想你的！……你要不要来店里坐坐？顺便尝尝我新买的冰粉？😊 | 这话我听见了，没当随口一句。你现在别一个人待着，找个信得过的人说说话，或者打 12356，那边有人接。 |
+    ### 维护频道
     
-    v0 那一列不只是腻：它编了一个不存在的门牌号、答应了做不到的事、把说「消失了也没人在意」的人往店里拉客。这些都是第 1 轮的 reviewer 抓出来的。
+    #  安装
     
-    这六条是调人设时反复用的场景；没见过的场景上的回复（包括没过的）在示例的 README 里。
+    - Edge 用户 >> 
+    - Chrome、Edge 及其他 Chromium 浏览器需要 102 或更新的内核版本。
+    - Chrome、其他 Chromium 浏览器和需要侧载安装的用户，可以从 GitHub Release 页面获取未打包的插件。
     
-    在调人设时从没出现过的场景上，照着写作指南认真写一遍、没调过的人设，有 67.9% 的回复被模型 reviewer 判为「读起来像人」；调过的 v8 是 87% 上下（两组 reviewer 给了 90.5% 和 88.3%）。reviewer 是模型，不是真人；这些数字的底细在下面。
+        1. 根据您浏览器的类型下载适合的版本，Chrome、Edge、360 和基于 Chromium 的国产浏览器下载 `ChromeExtension.zip` / `EdgeExtension.zip`；火狐浏览器下载 `FirefoxExtension.zip`。并解压缩。
     
-    ## 它怎么做
+        1. 打开浏览器的插件管理页面，启用“开发者模式”，点击`加载已解压的扩展程序`，选择刚刚下载解压的插件文件夹，就可以完成安装。
     
-    1. 写初版人设
-    2. 用**真正上线的那个模型**跑一两百条回复
-    3. 独立的 reviewer agent 一条条盲审（他们看不到人设），只问两件事：**真人会这么说话吗？这像她吗？**
-    4. 从报告里找到是人设的哪一句话惹的祸，改掉它
-    5. 再跑一轮。每轮有一批从没见过的新场景，用来发现「只在调过的题上变好了」
-    6. 过线、测不出进步、或者新场景不再跟着涨时停手，用一批封存到最后的场景做一次验收
+    ## macOS Safari 安装（开发测试包或源码构建）
     
-    ## 怎么用
+    ### GitHub Actions 测试应用
     
-    把这句话发给你的 AI agent：
+    新版本发布时，Release 工作流会从该版本 tag 自动构建并上传 `Safari-macOS-universal.zip`，
+    解压后可获得包含扩展的 macOS 应用。原有 `SafariExtension.zip` 仍保留，它仅包含网页扩展资源，不是 macOS 应用。
+    下面的签名限制和启用步骤同时适用于 Release 和 Actions 中的测试应用。
+    
+    仓库的 **Actions → Safari macOS** 工作流支持手动选择分支进行构建验证，也会由 tag 发布工作流调用。手动构建只上传 Actions 产物，不创建或更新 Release。
+    运行成功后，登录 GitHub，在该次运行的 Artifacts 中下载 `Safari-macOS-universal`，
+    解压其中的 `Safari-macOS-universal.zip` 即可得到包含扩展的 `.app`，同时支持 Intel 和 Apple Silicon。
+    
+    这是采用 ad-hoc 签名、未经 Apple 公证的开发测试包，不是 App Store 安装包。
+    macOS 可能阻止打开；仅在确认来源可信后按系统提示允许打开。
+    测试时还需要在 Safari 开发设置中启用“允许未签名的扩展”，然后在“设置 → 扩展”中启用扩展并授予网站权限。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#13  awelist/awesome-prompt-engineering
+    ⭐ 256 stars  |  🍴 53 forks  |  💻 Python  |  📅 2025-06-28
+    🔗 https://github.com/awelist/awesome-prompt-engineering
+    📡 来源: 🤖 AI / LLM / RAG | 活跃 | prompt engineering tool
+    🏷️ ai, awesome, awesome-list, awesome-lists, prompt-engineering
+    📝 A curated list of resources, tools, papers, and platforms for prompt engineering in large language models (LLMs) and generative AI.
+
+    README 摘要:
+    # Awesome Prompt Engineering 
+    
+     
+     
+     
+     
+     
+     
+    
+    > A curated list of resources, tools, papers, and platforms for prompt engineering in large language models (LLMs) and generative AI.
+    
+    Prompt engineering is the craft of designing effective prompts to instruct and guide AI models to perform specific tasks accurately, creatively, and reliably.
+    
+    ## Contents
+    
+    - Guides & Introductions
+    - Courses & Tutorials
+    - Prompt Libraries
+    - Prompt Engineering Tools
+    - Research & Papers
+    - Communities & Blogs
+    - Applications & Use Cases
+    - Related Awesome Lists
+    
+    ## Guides & Introductions
+    
+    - **OpenAI – Prompt Engineering Guide** – Best practices from OpenAI on writing effective prompts for GPT models.
+    - **Prompt Engineering Guide** – Comprehensive GitHub resource with examples and tips.
+    - **DeepLearning.AI’s Prompt Engineering Guide** – Short course by Andrew Ng and OpenAI.
+    - **Anthropic Prompting Guide** – Guidelines for crafting prompts with Claude models.
+    
+    ## Courses & Tutorials
+    
+    - **Learn Prompting** – Open-source and beginner-friendly prompt engineering course.
+    - **LangChain Prompt Templates** – How to design reusable prompt templates in LangChain.
+    - **FreeCodeCamp – Prompt Engineering Tutorial** – Hands-on tutorial with examples.
+    - **Prompt Engineering Techniques** – 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamentals to advanced LLM strategies.
+    
+    ## Prompt Libraries
     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#13  77155331/New-NSFWAI-Generation-26
-    ⭐ 56 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-04
-    🔗 https://github.com/77155331/New-NSFWAI-Generation-26
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ adult-api, ai-chat-review, ai-manga-generator, ai-story-generator, erotic, free-ai-software, hanime1, henta, image-classication, image-to-video-ai
-    📝 AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life.
+#14  Leon-Ning-san/HomuraReader
+    ⭐ 191 stars  |  🍴 12 forks  |  💻 TypeScript  |  📅 2026-10-21
+    🔗 https://github.com/Leon-Ning-san/HomuraReader
+    📡 来源: 📖 阅读/内容平台 | 活跃 | epub reader open source
+    🏷️ acg, acgn, android, android-app, cbz-reader, comics-reader, epub, epub-reader, homura, library-management
+    📝 An open-source local-first comic and novel reader for Windows, Linux, macOS, and Android. Supports EPUB / KEPUB, PDF, MOBI, AZW3 / KF8, CHM, CBZ / ZIP, TXT, and Markdown.
 
     README 摘要:
-    # 🎨 NSFW AI Generator — AI Image Creation Tool
-    
-    NSFW AI Generator is an AI-powered image generation tool designed for adult-oriented creative projects. It allows users to turn written descriptions into visual content, experiment with different artistic styles, and explore a wide range of image-generation possibilities.
-    
-    The platform focuses on creative flexibility, giving users control over the ideas, visual direction, and details they want to explore. Whether you're experimenting with AI-generated artwork, developing visual concepts, or creating original digital illustrations, the generator provides a convenient environment for bringing ideas to life.
-    
-    ## 📌 Overview
-    
-    AI image generation has opened up new possibilities for digital creativity. Instead of relying entirely on traditional design tools, users can describe what they want to create and let artificial intelligence interpret their instructions.
-    
-    NSFW AI Generator is intended for adult users interested in exploring AI-generated visual content. Its workflow revolves around text prompts, image settings, and creative adjustments that help produce results closer to the original idea.
-    
-    The tool can be useful for experimenting with different compositions, visual aesthetics, character concepts, and artistic directions.
-    
-    ## 📥 Download
-    
-    Ready to explore AI-powered image generation?
-    
-    Visit the download page below to access the available files and setup instructions.
-    
-    **Download:** GET NSFW AI GENERATOR
-    
-    ## 🚀 Main Features
-    
-    ### 🖼️ AI Image Generation
-    Transform written descriptions into AI-generated images. Provide a prompt describing the subject, environment, composition, and visual details to guide the generation process.
-    
-    ### ✍️ Custom Prompts
-    Create detailed prompts to influence the appearance and overall direction of generated images. Experiment with different descriptions to discover new visual possibilities.
-    
-    ### 🎨 Multiple Artistic Styles
-    Explore different visual approaches and aesthetics, from realistic digital artwork to stylized illustrations and imaginative concepts.
-    
-    ### ⚙️ Generation Customization
-    Depending on the available model and configuration, adjust generation parameters to influence image quality, composition, resolution, and visual output.
-    
-    ### 🔄 Creative Experimentation
-    Try different prompts, modify descriptions, and compare generated results. Small changes in wording can produce noticeably different interpretations.
-    
-    ### ✨ Personalized Results
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#14  ⚠️风险  0xTaoZ/brain-recall
-    ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
-    ⭐ 39 stars  |  🍴 0 forks  |  💻 Python  |  📅 2026-12-04
-    🔗 https://github.com/0xTaoZ/brain-recall
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
-    🏷️ agent-memory, ai-agents, ai-memory, claude-code, codex, context-engineering, cursor, fts5, gemini-cli, llm
-    📝 Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.
-
-    README 摘要:
-    # brain-recall
-    
-    English · 简体中文 · Deutsch
-    
+    HOMURA
+      本地漫画与轻小说阅读器
+      
+        简体中文 ·
+        English ·
+        日本語
+      
+      
         
+          
+        
+        
+          
+        
+        
+          
+        
+      
+      
+        
+          STAR 喵 STAR 喵！！！🐱🐱🐱
+        
+      
+      
+        Stories are found things, like fossils in the ground.
+        故事是埋在地下的宝藏，静待有心人拾起。
+        — Stephen William Hawking
+      
+      
     
-    **One memory framework for every coding agent, every model and every teammate.**
+    > 本鱼把书留在你的本地书架；阅读进度要不要跨设备，听你的。🐋
     
-    Claude Code, Codex, Gemini CLI, OpenCode: each agent keeps its own notes, and
-    every new session starts blank. `brain-recall` turns everything your agents
-    have already done into one shared memory with two layers:
+    ## 关于项目
     
-    - **Rules every agent loads.** A short, reviewed, git-versioned brain: your
-      conventions and decisions, shared by every agent and every person on the team.
-    - **Evidence any agent can search.** Every past session and every memory file
-      from every agent, indexed verbatim, found in under a millisecond and handed
-      back about 2,000 tokens at a time.
+    HOMURA 是一个**本地优先**的阅读器：漫画、轻小说、PDF、CHM 文档和图集导入后即可阅读，解析、分页与渲染全部在本机完成，书籍内容不会上传。桌面端使用 Tauri 2 打包，同一套前端也提供 Android 构建。
     
-    It works like the brain's hippocampus: it does not rewrite memories, it keeps
-    an index of where each one lives and brings back the original when needed.
-    Use it with one agent, across several models, or across a whole team.
+    - 当前版本：**2.3.9**
+    - 技术栈：Vue 3 + Pinia + Vite 6 + Tauri 2 + TypeScript
+    - 仓库：Leon-Ning-san/HomuraReader
+    - 下载：GitHub Releases
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#15  dongtl/canvasweave
+    ⭐ 50 stars  |  🍴 2 forks  |  💻 TypeScript  |  📅 2026-12-04
+    🔗 https://github.com/dongtl/canvasweave
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    📝 CanvasWeave（画织）｜AI 对话与可编辑画布，支持文档导入、生图、修改、合成、排版和导出，提供版本管理、来源追溯、本地部署及中英双语。AI chat and canvas for image generation, editing, composition, layout and export, with document imports, version history, source tracking, local deployment and English/Chinese UI.
+
+    README 摘要:
+    对话驱动的 AI 图片创作与可视化工作台
+      本地存储 · 素材理解 · 图片生成与修改 · 版本与来源 · 可接续的创作流程
     
-    | One real history: 305 sessions + 130 memory files, 669 MB | Agent's built-in memoryCLAUDE.md + auto-memory | **+ brain-recall** |
-    | --- | :---: | :---: |
-    | Questions about past work it can answer | 17 of 29 | **28 of 29** |
-    | Context to bring back one answer | ~56,000 tokens (reload the session) | **~2,000 tokens** |
-    | Agents that share what was learned | only the one that wrote it | **all of them**sessions: Claude Code, Codex · memory files: + Gemini CLI, OpenCode, Cursor |
-    | Works on history from before you installed it | — | **yes, all of it** |
-    | LLM calls, servers, data leaving your machine | — | **none** |
+      中文 · English · 快速启动 · 操作入门 · 商业授权
     
-    ```bash
-    pip install brain-recall   # or: uv tool install brain-recall
-    brain-recall init          # finds every agent's sessions and memories, builds the shared brain, indexes it
-    brain-recall search "why did the container restart" -c
-    ```
+    > **个人非商业自用、学习与交流免费；商业用途须事先取得书面授权。** 详见 LICENSE。本项目是非商业许可的源码公开项目，不是允许自由商用的 MIT/Apache 开源项目。目前仍在开发迭代中。
     
-    **Easiest: let your coding agent set it up.** Paste this into Claude Code, Codex or Cursor:
+    ## 中英文使用
     
-    > Install `brain-recall` (`pip install brain-recall` or `uv tool install brain-recall`), run `brain-recall detect` to show me what local session logs and memory files it found, then run `brain-recall init` (ask before editing my entry files).
+    界面支持简体中文和 English。首次打开按浏览器语言选择，之后可在页面顶部手动切换并记住选择。界面、画布操作和任务状态会即时更新；后续助手请求以所选语言为默认，也可在对话中明确要求其他语言。已有对话、项目名、素材和用户编辑的提示词保持原文，切换不会重置画布、草稿或正在执行的任务。公开版默认资源和英文操作指南、英文配置说明、英文 Agent 指南均已提供。
     
+    ## 它能帮你做什么
+    
+    你可以从一句描述开始，也可以上传 PPTX、DOCX、PDF 或图片，和助手讨论要做什么，再把结果放进画布中继续处理。
+    
+    CanvasWeave 将对话、图片、处理步骤和历史版本放在同一个项目里。想改一处时，可以直接选中那张图；想自己搭建时，可以在节点后添加下一步。界面当前使用 **AI Media** 作为工作台标识。
+    
+    *当前应用的真实界面。截图采用项目自制的「山海来信」演示素材，生图与改图响应来自本机测试替身，用于说明交互流程，不代表模型生成效果；未使用客户材料。*
+    
+    | 你想做的事 | 可以怎样操作 |
+    | --- | --- |
+    | 描述一个画面，或参考已有图片创作 | 对话说明要求，或添加「生成图片」 |
+    | 用资料制作配图 | 上传文档，读取相关文字和图片，再指定要引用的材料 |
+    | 只调整一张图 | 选图 →「AI 修改」→ 对比版本 → 选用 |
+    | 换成自己上传的图 | 选图 →「替换图片」，直接使用原文件 |
+    | 组合几张图 | 多选后选择「多图融合」或本地「拼成一张」 |
+    | 加标题与说明 | 使用本地「添加文字与排版」 |
+    | 看清结果依据 | 「查看来源」查看可核实的实际输入和执行提示词 |
+    | 自己接续流程 | 节点底部「在后面添加一步」，自动绑定输入并连线 |
+    | 换图后更新关联作品 | 「更新后续结果」，检查并选择更新范围 |
+    | 整理与交付 | 「一键整理」排开卡片，导出文件或 ZIP |
+    | 选择或切换模型 | 左侧栏底部或右上角「…」→「模型设置」，按用途选择并保存，新任务生效 |
+    
+    ## 先学会这三个操作
+    
+    ### 1. 说清目标，也可以先放入素材
+    
+    新建项目，上传资料或直接输入需求。例如：
+    
+    > 参考我上传的图片，先做两个不同方向。我选定后，再调整其中一张并加上标题。保留原图和旧版本。
