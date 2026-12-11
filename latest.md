@@ -1,371 +1,461 @@
-📊 开源日报 — 2026-12-10
-共发现 8 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-11
+共发现 11 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  tiann/iDroid
-    ⭐ 3899 stars  |  🍴 507 forks  |  💻 C++  |  📅 2026-12-09
-    🔗 https://github.com/tiann/iDroid
-    📡 来源: 🚀 5天300+星
-    🏷️ android, ios, virtual-machine
-    📝 Open an app. You're in iOS.
+#1  KKKKhazix/khazix-skills
+    ⭐ 23381 stars  |  🍴 2459 forks  |  💻 Python  |  📅 2026-04-06
+    🔗 https://github.com/KKKKhazix/khazix-skills
+    📡 来源: trending-daily
+    🏷️ agent-skills, ai-agents, claude, claude-code, codex, developer-tools, llm, skills, vibe-coding
+    📝 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 
     README 摘要:
-    iDroid
+    **中文** · English
     
-      Run unmodified iOS natively on Android, inside an ordinary app.
-      No flashing. No root. No CPU emulation.
+    # 🧰 Khazix Skills
     
-      Website ·
-      Download APK ·
-      Demo Video ·
-      Known Issues ·
-      Discussions
+    #### 我自己每天在用的一些 AI Skill，都开源在这里
+    
+    都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。
+    
+    这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。
     
     ---
     
-    iDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively
-    on your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU
-    emulation and no hypervisor: a small program, `ikernel`, stands in for Apple's XNU kernel.
+    ## 📋 目录
     
-    > **Work in progress.** Expect rough edges and missing features. iDroid contains no Apple
-    > software: the app downloads the firmware directly from Apple's servers onto your device.
+    | 名字 | 一句话 | 讲解 |
+    |---|---|---|
+    | 🎭 **agent-cast（多模型协作）** | 让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动 | 详细说明 |
+    | 🧭 **leader（领导）** | 帮你把一句模糊的想法定义成一个清晰的**目标**，让 AI 拿着自己跑几个小时到完成 | — |
+    | 💽 **storage-analyzer（清理垃圾）** | 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 | 公众号文章 |
+    | 🔥 **aihot（AI HOT 资讯查询）** | 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key | aihot.news |
+    | 🧹 **neat-freak（洁癖）** | 干完活跑一下 `/neat`，自动对齐项目文档、CLAUDE.md、Agent 记忆，并审计规则有没有被执行 | 公众号文章 |
+    | 🔭 **hv-analysis（横纵分析法）** | 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 | 公众号文章 |
+    | ✍️ **khazix-writer（卡兹克写作）** | 装上之后，Agent 用我的口吻和节奏写公众号长文 | 公众号文章 |
     
-    ## Demo
+    ---
+    
+    ## 📦 安装方式
+    
+    在 Claude Code、Codex 等支持 Agent Skills 的工具里，直接说：
+    
+    ```
+    帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/
+    ```
+    
+    把 `` 换成你想装的那个，比如 `agent-cast`、`leader`、`neat-freak`。Agent 会自己 clone 到对应目录，不用你操心路径。
+    
+    装的时候把整个 Skill 文件夹一起放进去，别只复制单个 `SKILL.md`——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不了；具体用哪个模型或搜索工具都行，不挑厂商。
+    
+    手动安装就把整个目录放进 Agent 读取的 skills 目录：
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  MervinPraison/PraisonAI
+    ⭐ 9980 stars  |  🍴 1725 forks  |  💻 Python  |  📅 2024-03-19
+    🔗 https://github.com/MervinPraison/PraisonAI
+    📡 来源: trending-daily
+    🏷️ agents, ai, ai-agent-framework, ai-agent-sdk, ai-agents, ai-agents-sdk, aiagents, air-gapped, framework, llm
+    📝 Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+
+    README 摘要:
+    # PraisonAI
+    
+    **AI agents that run on your own computers, even fully offline.**
+    
+    2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT
+    
+    Private AI (early access)
+    Private AI that earns trust one task at a time. Each task moves to your own AI only after it passes a test. If quality slips, it moves back automatically, and every step is recorded for regulators. For banks, insurers and hospitals.
+    
+    How the handover works · What's new
+    
+    Agents
+    Python agent framework: teams, workflows, memory, tools.
+    pip install praisonaiagents
+    Your first agent
+    
+    Bot
+    Your agent on Telegram, Discord, Slack and WhatsApp, 24/7.
+    pip install "praisonai-bot[gateway,bot]"
+    praisonai-bot onboard
+    
+    Code
+    An agent in your terminal that reads and edits your code.
+    pip install praisonai-code
+    praisonai-code code
+    
+    MCP
+    Your agents and tools inside Cursor, Claude Desktop and other MCP clients.
+    pip install praisonai-mcp
+    praisonai-mcp connect cursor
+    
+    Train
+    Fine-tune an open model on your own GPUs, and train agents on past runs.
+    pip install "praisonai-train[llm]"
+    praisonai-train --help
+    
+    All of it
+    CLI, bots, dashboard and integrations in one install.
+    pip install "praisonai[dashboard]"
+    praisonai setup
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  dmtrKovalenko/fframes
+    ⭐ 6713 stars  |  🍴 223 forks  |  💻 Rust  |  📅 2021-11-22
+    🔗 https://github.com/dmtrKovalenko/fframes
+    📡 来源: trending-weekly
+    🏷️ agentic-ai, motion-graphics, remotion, video
+    📝 programmatic video rendering framework that is actually fast
+
+    README 摘要:
+    &emsp;&emsp;
+    
+      Video vibe coding framework that is actually fast.
+    
+      
+      
+      
+    
+    https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5
+    
+    ---
+    
+    ## What is it for 
+    
+    fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code fora video yourself our goal is **quick and efficient** iteration speed for your AI agent, **great and useful real time preview for you**, and **fastest in industry rendering speed** (we are over 30x faster than remotion).
+    
+    ## Get started 
+    
+    Start with a skill and ask your favorite AI agent to make something you want. Then iterate.
+    
+    ```sh
+    npx skills add https://fframes.studio
+    ```
+    
+    ## Here is how your videos composed in the code 
+    
+    Every frame is an SVG tree returned by a Rust function, written with the `svgr!` macro. From
+    examples/hello-world, shortened: a square moves along a timeline and a line
+    of text prints the current frame.
+    
+    Show the code
+    
+    ```rust
+    impl Video for HelloWorldVideo {
+        const FPS: usize = 30;
+        const WIDTH: usize = 1920;
+        const HEIGHT: usize = 1080;
+    
+        fn duration(&self) -> fframes::Duration {
+            fframes::Duration::Seconds(30.)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  weave-os/router
+    ⭐ 5910 stars  |  🍴 301 forks  |  💻 Go  |  📅 2026-04-27
+    🔗 https://github.com/weave-os/router
+    📡 来源: trending-daily
+    🏷️ agentic-coding, ai-gateway, anthropic, claude-code, codex, model-router, openai-compatible
+    📝 Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
+
+    README 摘要:
+    # Weave Router
+    
+    Weave Router is a proxy that selects a model for each API request. It works with
+    Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your
+    own application. You can use the hosted router or run it yourself with your own
+    provider keys. For the best experience, use the managed router hosted by Weave.
+    
+    > [!TIP]
+    > Want to use the router to get the most out of open source models for $10/month? Try Weave Max, first month free!
+    
+    The router uses an HMM classifier policy to choose from enabled models.
+    It supports streaming, tool calls, and vision.
+    
+    ## Get started
+    
+    For the hosted router, run the installer and follow the setup prompts:
+    
+    ```bash
+    npx @weave-os/router
+    ```
+    
+    You'll need Node 18 or later. The hosted setup page can help you get a router
+    key; you can also create one in the Weave dashboard
+    under Settings → API keys. To choose a tool directly, use one of these commands:
+    
+    ```bash
+    npx @weave-os/router --claude
+    npx @weave-os/router --codex
+    npx @weave-os/router --copilot
+    npx @weave-os/router --opencode
+    npx @weave-os/router --pi
+    ```
+    
+    The installer configures your selected tool to use Weave. For Copilot, it adds
+    Weave Router to the model picker; you can also start it with
+    `copilot --model weave/auto`.
+    
+    For example, to switch Codex back to its previous provider, run
+    `npx @weave-os/router off --codex`. Use `on --codex` to switch back to Weave,
+    or `--uninstall --codex` to remove the configuration. See the installation guide for
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  51bodila/all-uncensored-ai
+    ⭐ 4024 stars  |  🍴 392 forks  |  💻 Python  |  📅 2026-12-10
+    🔗 https://github.com/51bodila/all-uncensored-ai
+    📡 来源: 🚀 5天300+星
+    🏷️ abliterated, cli, gguf, llm, local-ai, local-llm, offline-ai, ollama, privacy, python
+    📝 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+    README 摘要:
+    Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.
+      One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on 0xcodila.com/uncensored-ai.
+    
+      
+      
+      
+      
+    
+    Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup:
+    
+    - It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits.
+    - It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K).
+    - It tests the speed, and `uai test` asks 20 harmless questions that mainstream assistants often refuse.
+    
+    Measured on an RTX 3060 12 GB with Windows 11 and Ollama 0.40.21: Qwen3.5-9B-heretic-v2 Q4_K_M ran at 38.5 to 41 tokens/s with a 32K context and answered 20 of 20 in `uai test`. With the Ollama server default at 4,096, `my-ai` still loaded with 32,768 tokens. Mac, Linux and phones are not measured yet.
+    
+    | | uai | Ollama alone | llmfit | Locally Uncensored |
+    |---|---|---|---|---|
+    | Finds a model that fits your hardware | Yes: the best uncensored model and the best original, side by side | You choose | Yes, from hundreds of models | Marks what fits, you choose |
+    | Ranks by how freely a model answers and how much it knows | Yes (UGI and NatInt) | No | Scores quality, speed, fit and context | Uncensored and mainstream models in one catalog |
+    | Context length | 8K to 64K, sized to free memory | 4K default under 24 GB VRAM | Scores each model on context | Folds older turns into a summary |
+    | Refusal test | `uai test`, 20 questions | No | Speed benchmark (`llmfit bench`) | Benchmarks speed, cost and correctness |
+    | How you use it | Terminal or a coding agent | Terminal, API or app | Terminal UI, CLI or web dashboard | Desktop app for chat, images and video; Android app |
+    | License | MIT | MIT | MIT | AGPL-3.0 |
+    
+    ## Install
+    
+    **macOS and Linux**
+    
+    ```bash
+    curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash
+    ```
+    
+    **Windows (PowerShell)**
+    
+    ```powershell
+    irm https
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  QwenLM/Qwen-SVG
+    ⭐ 2408 stars  |  🍴 82 forks  |  💻 None  |  📅 2026-12-08
+    🔗 https://github.com/QwenLM/Qwen-SVG
+    📡 来源: 🚀 5天300+星
+    📝 无描述
+
+    README 摘要:
+    📖 Chinese &nbsp;|&nbsp;
+      🌐 English
+    
+      🏠 Homepage &nbsp;|&nbsp;
+      📝 Blog &nbsp;|&nbsp;
+      📄 Paper
+    
+    ## Overview
+    
+    **A central challenge in multimodal intelligence is semantic alignment across modalities.** Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret.
+    To bridge this semantic gap at its root, we need an explicit, unified, and interpretable representation. This motivates our proposal:
+    
+    **Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code.**
+    
+    - **Vision | Drawing with code 🎨** — Images and videos use `` to draw shapes, `` to depict light and shadow, and `` to set objects in motion.
+    - **Language | Writing with code ✍️** — `` lays out multilingual text, while `` traces letterforms and calligraphic strokes.
+    - **Audio | Synthesizing sound with code 🎵** — `` stores quantized cosine coefficients, and `` represents low-level noise. A JavaScript decoder uses both to reconstruct speech, sound effects, and music.
+    
+    ## One code file for visuals, text, and sound
+    
+    The tea scene uses **CodeImage for appearance, CodeVideo for motion, CodeLanguage for subtitles, and CodeAudio for sound**.
+    CodeImage draws Doraemon and his teacup. CodeVideo animates him lifting the cup, CodeLanguage displays his dialogue as subtitles, and CodeAudio encodes his voice.
+    All four appear in a single SVG file. The browser renders the scene, and JavaScript decodes the audio.
+    Watch the rendered video with sound (MP4) or download the source file (SVG) and open it in your browser. (If your browser blocks audio autoplay, click the scene to hear the sound.)
+    
+    ## Vision | Drawing with code
+    
+    ### CodeImage · Paths for shape and gradients for color
+    
+    CodeImage builds objects from `` elements and basic shapes. Gradients such as `` depict lighting and materials, while `` groups elements by object or part. This structure makes it easy to find and edit individual parts of a rendered image.
+    The photograph of lilacs and a teacup shows how a photo translates into code. Paths trace the outlines, gradients capture variations in the color of the petals and the tea, and opacity gives the glass its translucent appearance.
+    View the rendered image (PNG) or download the image source (SVG) and open it in your
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  PathOfBuildingCommunity/PathOfBuilding-PoE2
+    ⭐ 2056 stars  |  🍴 587 forks  |  💻 Lua  |  📅 2024-12-02
+    🔗 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+    📡 来源: trending-daily
+    📝 无描述
+
+    README 摘要:
+    # Path of Building 2 Community
+    ## Welcome to Path of Building 2, an offline build planner for Path of Exile 2!
+    
+      
+      
+    
+    ## Download
+    Head over to the Releases page to download the install wizard or portable zip.
+    
+    ## Features
+    * Comprehensive offence + defence calculations:
+      * Calculate your skill DPS, damage over time, life/mana/ES totals and much more!
+      * Can factor in auras, buffs, charges, curses, monster resistances and more, to estimate your effective DPS
+      * Also calculates life/mana reservations
+      * Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived
+      * Supports all skills and support gems, and most passives and item modifiers
+        * Throughout the program, supported modifiers will show in blue and unsupported ones in red
+      * Full support for minions
+      * Support for party play and support builds
+    * Passive skill tree planner:
+      * Support for jewels including most radius/conversion and timeless jewels
+      * Features alternate path tracing (mouse over a sequence of nodes while holding shift, then click to allocate them all)
+      * Fully integrated with the offence/defence calculations; see exactly how each node will affect your character!
+      * Can import PathOfExile.com and PoEPlanner.com passive tree links; links shortened with PoEURL.com also work
+    * Skill planner:
+      * Add any number of main or supporting skills to your build
+      * Supporting skills (auras, curses, buffs) can be toggled on and off
+      * Automatically applies Socketed Gem modifiers from the item a skill is socketed into
+      * Automatically applies support gems granted by items
+    * Item planner:
+      * Add items from in game by copying and pasting them straight into the program!
+      * Automatically adds quality to non-corrupted items
+      * Search the trade site for the most impactful items
+      * Fully integrated with the offence/defence calculations; see exactly how much of an upgrade a given item is!
+      * Contains a searchable database of all uniques that are currently in game (and some that aren't yet!)
+        * You can choose the modifier rolls when you add a unique to your build
+        * Includes all league-specific items and legacy variants
+      * Features an item crafting system:
+        * You can select from any of the game's base item types
+        * You can select prefix/suffix modifiers from lists
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  anshpay/simbox
+    ⭐ 1590 stars  |  🍴 133 forks  |  💻 Python  |  📅 2026-12-08
+    🔗 https://github.com/anshpay/simbox
+    📡 来源: 🚀 5天300+星
+    🏷️ apple, devtools, ios-simulator, kvm, linux, macos, qemu, swift, swiftui, vulkan
+    📝 Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+
+    README 摘要:
+    # simbox
+    
+    **The all-in-one Linux orchestrator & performance layer for Apple’s ecosystem.**
+    Built on top of `x86sim`, `reims-vgpu`, and `xtool` — unifying unmodified ARM64 **iOS, iPadOS, watchOS, tvOS & visionOS 27.2** simulators (zero macOS VM), full **Mac-free SwiftUI / XCTest / React Native / Flutter** builds, and **instant-wake macOS 26 & 27 KVM** behind one open-source CLI.
+    
+      Live Demos ·
+      Benchmarks ·
+      Quickstart ·
+      Architecture ·
+      Mac-Free Dev Loop ·
+      Hardware Support ·
+      Full Matrix
     
       
         
+        
+        
       
     
-      Watch on YouTube Shorts: iOS 27.2 running on Android in an ordinary app
-      · Interactive preview at idroid.run
+    ---
     
-    ## What it can do
+    ## Live Demos
     
-    - **Ordinary app, no flashing or root.** Your Android system and data stay untouched.
-      Switching away keeps iOS running in the background; force-stopping or uninstalling the app
-      shuts it down cleanly.
-    - **Native speed.** iOS code runs directly on your phone's CPU with no instruction
-      translation. After initial setup, iOS boots to the Home Screen in under a minute.
-    - **Hardware-accelerated graphics (up to 120 FPS).** On supported GPUs, Metal runs on your
-      phone's GPU via Vulkan at up to your screen's refresh rate; otherwise iOS falls back to
-      CPU rendering.
-    - **Full-screen touch, gestures, keys, and sound.** Displays edge-to-edge around camera
+    Every clip below was captured live at 1080p60 on a single `x86_64` Linux laptop (AMD Ryzen 7 5800H · Radeon Vega `RADV` · `/dev/udmabuf`):
+    
+      
+        
+          
+          Foldable iPhone Duo (iOS 27.2 · 3D Hinge, Zero VM)
+        
+        
+          
+          iPhone 18 Pro Max (iOS 27.2 · Face ID, 60fps Metal)
+        
+      
+      
+        
+          
+          iPad Pro 13-inch M5 (iPadOS 27.2 · Landscape &amp; Trackpad)
+        
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  laravel/rust
-    ⭐ 3083 stars  |  🍴 163 forks  |  💻 TypeScript  |  📅 2026-10-05
-    🔗 https://github.com/laravel/rust
-    📡 来源: trending-weekly
-    📝 Laravel Rust is a full-stack web framework for ambitious applications.
-
-    README 摘要:
-    ## About Laravel
-    
-    Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. Laravel gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
-    
-    - Simple, fast routing engine.
-    - Modern frontends in React or Vue with Inertia.
-    - Expressive request validation.
-    - Multiple back-ends for session and cache storage.
-    - Expressive, intuitive database ORM.
-    - Database agnostic schema migrations.
-    - Robust background job processing.
-    - Concurrent task management.
-    - Durable, fault-tolerant workflows.
-    - Real-time event broadcasting.
-    
-    Laravel is accessible, powerful, and provides tools required for large, robust applications.
-    
-    ## Learning Laravel
-    
-    Laravel for Rust has extensive and thorough documentation, making it a breeze to get started with the framework. If you're new to Laravel for Rust, start with the installation guide.
-    
-    ## Code of Conduct
-    
-    In order to ensure that the Laravel community is welcoming to all, please review and abide by the Code of Conduct.
-    
-    ## Security Vulnerabilities
-    
-    Please review our security policy on how to report security vulnerabilities.
-    
-    ## License
-    
-    Laravel for Rust is open-sourced software licensed under the MIT license.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  MiniMax-AI/minimax-code
-    ⭐ 2854 stars  |  🍴 355 forks  |  💻 TypeScript  |  📅 2026-06-01
-    🔗 https://github.com/MiniMax-AI/minimax-code
-    📡 来源: trending-daily
-    🏷️ coding-agents, harness, minimax
-    📝 MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-
-    README 摘要:
-    MiniMax Code
-    Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator.
-    
-      Download MCode ·
-      Install CLI ·
-      Technical Report ·
-      Capabilities ·
-      SDKs &amp; ACP ·
-      Bunny (Preview) ·
-      Documentation ·
-      Contributing
-    
-    English · 简体中文
-    
-      
-      
-      
-      
-      
-    
-    **MiniMax Code (`mcode`, v0.8.5)** pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors.
-    
-    | Pillar | What ships in this repository |
-    | --- | --- |
-    | **Bunny Coordinator (Preview)** | Long-lived "AI Chief" main conversation backed by a SQLite working-state ledger, segment compaction, parallel **Spaces** (`/space`), delegated **Assignments**, and a deliverable browser (`/library`). |
-    | **PTC & Context Engineering** | Default-on QuickJS WebAssembly tool orchestration (`run_code`), session `store` / `load`, reusable scripts, and cache-friendly auto-compaction that preserves working commands and dead ends. |
-    | **Multi-Surface Runtime** | Interactive terminal TUI (`mcode`), headless CI runner (`mcode exec` & `exec review`), official TypeScript & Python SDKs, and ACP editor server. |
-    | **Open Models, MCP & Sandbox** | MiniMax Token Plan or 4-protocol BYOK (OpenAI, Anthropic, Gemini), multimodal media budgeting, remote MCP OAuth + `tool_search`, Plugin V1 + Hooks, headless Chrome `run_script`, and OS sandboxing. |
-    
-    Read the Technical Report on arXiv → · Explore the runtime architecture → · What's new in 0.8.5 → · Watch recorded demos →
-    
-    ## Technical Report
-    
-    **MiniMax Code: Harness Engineering for Agent Efficiency** — arXiv:2612.13801 · arXiv PDF · GitHub PDF · 简体中文 PDF
-    
-    Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency—accepted work per unit of scarce resource under a non-inferiority quality gate—across three human-centered layers: *Token Efficiency* (eliminating quadratic context re-reading),
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  ⚠️风险  51bodila/quant-trading-math
-    ⚠️ 命中风险词: trading bot —— 默认归排除区，需人工确认
-    ⭐ 2253 stars  |  🍴 525 forks  |  💻 Python  |  📅 2026-12-09
-    🔗 https://github.com/51bodila/quant-trading-math
+#9  RitOnchain/awesome-free-ai-apis
+    ⭐ 1515 stars  |  🍴 191 forks  |  💻 Python  |  📅 2026-12-10
+    🔗 https://github.com/RitOnchain/awesome-free-ai-apis
     📡 来源: 🚀 5天300+星
-    🏷️ algorithmic-trading, black-scholes, python, quant, quant-interview, quantitative-finance
-    📝 The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+    🏷️ awesome-list, free-llm-api
+    📝 Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
 
     README 摘要:
+    **🔑 Providers** &nbsp;·&nbsp;
+    **🧠 Models** &nbsp;·&nbsp;
+    **🤖 Claude Code** &nbsp;·&nbsp;
+    **🚀 Quickstart** &nbsp;·&nbsp;
+    **🔁 Failover** &nbsp;·&nbsp;
+    **💻 Local** &nbsp;·&nbsp;
+    **🪦 Graveyard**
+    
+    ⭐ If this saves you money, star the repo so others can find it, and follow @RitOnchain for new free AI APIs almost every day.
+    
     ---
     
     ## ⚡ What is this?
     
-    **The entire math behind quant trading bots, in one repo.** 10 levels, 50 formulas. For every formula you get:
+    The most complete, **hand-verified** list of AI APIs you can use **for free**, plus everything you need to actually use them: base URLs, model IDs, real limits, copy-paste code, and setups for **Claude Code**, Cursor, Codex and every major framework.
     
-    - 🧠 **What it means**, in one plain sentence
-    - 💰 **Where it makes money**, with the arithmetic worked step by step
-    - 🎯 **How interviews test it**, with the answer hidden until you click
-    - 🐍 **A tested Python function** you can import into any trading system, backtester or bot
+    - 🔑 **89 providers**: 32 permanent free tiers, 29 with renewing credits, 28 one-time trials. **82 need no credit card.**
+    - 🧠 **458 free model routes** (263 distinct models): chat, reasoning, coding, vision, embeddings, speech, image and video
+    - 🤖 **10 providers speak the Anthropic API**, so they plug straight into **Claude Code**
+    - 📄 **A page for every provider**: what's free, limits, sign-up friction, base URL, every model ID, curl + Python + Claude Code snippets
+    - 🔁 **Failover-ready**: the same model free on up to 15 hosts, plus a runnable router that rotates when you hit a 429
+    - 🪦 **Honest about change**: 259 logged changes and a graveyard of 26 free tiers that ended
+    - 🚫 **No resellers of closed models.** Nothing here hands out "free GPT/Claude" from a stolen or shared key.
     
-    Every number on the sheet is reproduced by a unit test. **205 tests, 148 functions, numpy + scipy only.**
-    
-    ## 🚀 Install
-    
-    ```bash
-    pip install git+https://github.com/51bodila/quant-trading-math
-    ```
-    
-    ```python
-    import qtmath as qm
-    
-    qm.kelly_fraction(p=0.55, b=1.0)                              # 0.10   bet 10% at even odds with a 55% edge
-    qm.black_scholes_call(S=100, K=100, r=0.05, sigma=0.2, T=1)  # 10.45  the classic call price
-    qm.sharpe_t_stat(0.2, 36)                                     # 1.2    monthly Sharpe 0.2 over 3 years is NOT significant
-    qm.prob_at_least_one_false_win(20)                            # 0.64   20 backtests at 5%: 64% chance of a fake winner
-    qm.parametric_var(sigma=0.02, value=1_000_000)                # 32897  one-day 95% VaR on $1M with 2% daily vol
-    qm.research.expected_max_sharpe(50, 0.5)                      # 1.14   the best of 50 random strategies "looks" this good
-    ```
-    
-    Every level is also a submodule: `qm.probability`, `qm.statistics`, `qm.linear_algebra`, `qm.optimization`, `qm.time_series`, `qm.stochastic`, `qm.derivatives`, `qm.risk`, `qm.microstructure`, `qm.research`.
+    > [!TIP]
+    > **Fastest path:** grab a free key from Google AI Studio, Groq or OpenRouter (no card, 2 minutes), then run `examples/python/basic.py`. Want zero sign-up? BlockRun and Kilo AI Gateway work with **no account at all**.
     
     ---
     
-    ## 🗺️ The 10 levels
+    ## 🧭 Pick your path
     
-      
-    
-    | Level | What it answers | The 5 formulas | Code |
-    |:-:|---|---|---|
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  Misakago/langcore-live2d-studio
-    ⭐ 1286 stars  |  🍴 122 forks  |  💻 TypeScript  |  📅 2026-12-09
-    🔗 https://github.com/Misakago/langcore-live2d-studio
-    📡 来源: 🚀 5天300+星
-    🏷️ 2d-animation, agent-skills, ai-agent, anime, arkit, avatar, cloudflare-workers, face-tracking, gemini, live2d
-    📝 Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-
-    README 摘要:
-    English ·
-      简体中文 ·
-      日本語 ·
-      한국어
-    
-    # LangCore Live2D Studio
-    
-      
-        
-      
-    
-    **1 Character Sheet → 47-Part Live2D Rig with Nano Banana 3 🍌 · Zero-SDK WebGL2 · Local ARKit 52 Face Tracking**
-    
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-    
-      
-        
-      
-    
-    A zero-SDK, browser-native WebGL2 Live2D Studio featuring **LangCore (语核酱)** — decomposed from a single character sheet into **47 pixel-aligned RGBA layers** with **Nano Banana 3**, driven by custom 4×4 Cubic Bézier FFD, WebGL2 Hardware Stencil masking, Physics3 coupled pendulums, and 100% local MediaPipe ARKit 52 face tracking.
-    
-    - **Live Demo (Desktop & Mobile)**: https://langcore-live2d-studio.togetherconsider.workers.dev
-    - **Demo on Bilibili**: https://www.bilibili.com/video/BV1vgCez2Ekv/
-    - **Showcase on X (Twitter)**: https://x.com/misakagogogo/status/2130546112713179347
-    - **QQ group**: Join langcore-live2d-studio交流群 (1137322972).
-    - **Discord**: https://discord.gg/8xuhXXWG8
-    - **Technical walkthrough by zwil Pan**: https://x.com/myzwilpan/status/2130981360412291566
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  forcedotcom/sf-skills
-    ⭐ 1272 stars  |  🍴 426 forks  |  💻 Python  |  📅 2025-11-07
-    🔗 https://github.com/forcedotcom/sf-skills
-    📡 来源: trending-daily
-    📝 Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-
-    README 摘要:
-    # Salesforce Skills and Plugins Library
-    
-    This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.
-    
-    The skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills. For guided Salesforce development, start with the Salesforce Development plugin README and the Salesforce Development plugin documentation.
-    
-    ## See the development workflow
-    
-    Go from a natural-language request to an app deployed in Salesforce. These short demos
-    were recorded with Salesforce Development 2.5.0 and show a terminal workflow followed by the finished app.
-    
-    | Demo | Length | Watch or download |
-    |---|---:|---|
-    | Claude Code: Lightning app | 35 seconds | GIF · MP4 |
-    | Codex CLI: Lightning app | 30 seconds | GIF · MP4 |
-    | Claude Code: internal React app | 32 seconds | GIF · MP4 |
-    
-    The Codex Lightning demo also uses Experience LWC 0.3.0; the React demo uses
-    Experience React 0.2.1. The clips combine real terminal excerpts with captured views
-    of the deployed apps. Accelerated terminal sections are labeled. All Account data
-    shown is fictional. See the recording notes.
-    
-    Preview Codex CLI and React
-    
-    ### Codex CLI: Lightning app
-    
-    ### Claude Code: internal React app
-    
-    > ⚠️ **Expect frequent changes.** The Salesforce skills and plugins library is evolving rapidly as we refine patterns and incorporate feedback. Skills and plugins may be renamed, restructured, or removed between releases — they do not follow the same stability guarantees as GA platform APIs. If you’ve forked or synced the repository, be prepared for upstream changes that may conflict with local modifications. This repository is always the source of truth.
-    
-    ## 🗂️ Structure
-    
-    ```
-    sf-skills/
-    ├── .claude-plugin/
-    │   └── marketplace.json  # Salesforce plugin marketplace catalog
-    ├── plugins/
-    │   └── builder/          # Plugins for Salesforce development
-    │       ├── salesforce-development/
-    │       └── ...
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  laravel/rust-framework
-    ⭐ 1190 stars  |  🍴 274 forks  |  💻 Rust  |  📅 2026-10-05
-    🔗 https://github.com/laravel/rust-framework
-    📡 来源: trending-weekly
-    📝 Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
-
-    README 摘要:
-    ## About Laravel
-    
-    > **Note:** This repository contains the core code of the Laravel for Rust framework. If you want to build an application using Laravel for Rust, visit the main Laravel for Rust repository.
-    
-    Laravel for Rust is a full-stack web framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. Laravel gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
-    
-    - Simple, fast routing engine.
-    - Expressive request validation.
-    - Multiple back-ends for session and cache storage.
-    - Expressive, intuitive database ORM.
-    - Database agnostic schema migrations.
-    - Robust background job processing.
-    - Concurrent task management.
-    - Durable, fault-tolerant workflows.
-    - Real-time event broadcasting.
-    - Modern full-stack frontend integration with Inertia.
-    
-    Laravel is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation gives you a complete toolset required to build any application with which you are tasked.
-    
-    ## Learning Laravel
-    
-    Laravel for Rust has extensive and thorough documentation, making it a breeze to get started with the framework. If you're new to Laravel for Rust, start with the installation guide.
-    
-    ## Code of Conduct
-    
-    In order to ensure that the Laravel community is welcoming to all, please review and abide by the Code of Conduct.
-    
-    ## Security Vulnerabilities
-    
-    Please review our security policy on how to report security vulnerabilities.
-    
-    ## License
-    
-    The Laravel for Rust framework is open-sourced software licensed under the MIT license.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  rajucs/shiporix-ai-engineering-toolkit
-    ⭐ 755 stars  |  🍴 204 forks  |  💻 JavaScript  |  📅 2018-10-16
-    🔗 https://github.com/rajucs/shiporix-ai-engineering-toolkit
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | prompt engineering tool
-    🏷️ agentic-engineering, agents-md, ai-assisted-development, ai-coding-tools, ai-engineering, claude-code, developer-resources, developer-tools, mcp, openai-codex
-    📝 Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows, AGENTS.md and CLAUDE.md templates, MCP config examples, and production-readiness checklists.
-
-    README 摘要:
-    # Shiporix — Open-Source AI Engineering Toolkit
-    
-    **From vibe coding to production-ready software.** Shiporix helps you build with AI coding tools (Claude Code, OpenAI Codex, Cursor, Copilot and others) and then do the engineering that makes the result trustworthy. It is not another list of links: it combines verified AI coding tool data, reusable prompts, agentic development workflows with human approval points, `AGENTS.md` and `CLAUDE.md` templates, MCP configuration examples, and production-readiness checklists.
-    
-    > **Status: pre-release.** Phase 1 (foundation) is in progress. What exists today is listed honestly below; what is planned is in the roadmap. Prompts and workflows are labelled **Untested** until proven otherwise.
-    
-    ## Why this exists
-    
-    AI can produce a working prototype in an afternoon. Turning it into software you can trust takes engineering: requirements, tests, review, security, deployment and rollback. This project helps you do that part: **AI accelerates engineering, it does not replace engineering knowledge.**
-    
-    ## Quick start
-    
-    1. **Pick a tool** in the AI tools directory. Read the caveats: tools change status quickly.
-    2. **Give your agent instructions.** Copy `templates/AGENTS.md` (and `CLAUDE.md` if you use Claude Code) into your project.
-    3. **Follow a workflow**, for example Idea to MVP or Feature implementation.
-    4. **Use a prompt** from the prompt library for the task at hand, and validate the output yourself.
-    5. **Check before you ship** with the production readiness checklist.
-    
-    ## What is inside
-    
-    | Section | What you get | Count |
+    | I want… | Start with | Then |
     |---|---|---|
-    | AI tools directory | Coding agents, IDEs, local models, MCP, agent frameworks, browser automation, testing and security tools, each with licence, cost *link*, status and a `last verified` date | 30 entries |
-    | Learning resources | Official docs and free, reputable material for AI apps and engineering fundamentals | 22 entries |
-    | Prompt library | Original prompts with objective, inputs, constraints, deliverables, validation and safety | 10 prompts |
-    | Workflows | Step-by-step processes with approval checkpoints, failure modes and rollback | 5 workflows |
-    | Templates | AGENTS.md, CLAUDE.md, MCP config, env example, PRD, ADR, PR and review checklists | 9 templates |
-    | AI application guides | Building software that *uses* models: structured outputs, tools and agents, prompt injection and data safety, evaluation | 5 guides |
-    | Learning paths | Prerequisites, stages, exercises, mini-projects, se
+    | 🚀 **A free key in 2 minutes** | Quickstart | Choosing a provider |
+    | 🤖 **Free models inside Claude Code** | Claude Code with free models | Anthropic-compatible providers |
+    | 🛠️ **Cursor / Codex / OpenCode / Cline** | Coding tools setup | Failover & rate limits |
+    | 🧱 **To build an app or agent** | Frameworks | Python examples |
+    | 💳 **No card, no phone, no hassle** | No-card providers | Permanent free tiers |
+    | 🔢 **Embeddings / RAG for free** | Embedding models | Privacy & commercial use |
+    | 🔒 **Unlimited & private** | Local & self-hosted | Claude Code offline |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  LightningTruss/Uncensored-AI-Generation
+    ⭐ 132 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-11
+    🔗 https://github.com/LightningTruss/Uncensored-AI-Generation
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-roleplay, ai-roleplay-chat, gpt-uncensored, hanime1, henta, nomi-ai, nsfw-ai-generator-2026, nudity, realistic-ai-porn, rule34xxx
+    📝 AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/
+
+    README 摘要:
+    # Uncensored-AI-Generation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#11  Cockatricecliblast/Uncensored-AI-Porn-Generation
+    ⭐ 82 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-10
+    🔗 https://github.com/Cockatricecliblast/Uncensored-AI-Porn-Generation
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-freedom, ai-no-restrictions, gpt-uncensored, uncensored-ai-image-video-generator
+    📝 Open-source AI platform for generating adult-oriented images and videos with customizable models and local generation support.
+
+    README 摘要:
+    (README 获取失败)
