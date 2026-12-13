@@ -1,263 +1,348 @@
-📊 开源日报 — 2026-12-12
-共发现 6 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-13
+共发现 7 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  BaaRai/ARTEX
-    ⭐ 38727 stars  |  🍴 14016 forks  |  💻 Go  |  📅 2026-10-08
-    🔗 https://github.com/BaaRai/ARTEX
+#1  ⚠️风险  KeygraphHQ/shannon
+    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
+    ⭐ 53156 stars  |  🍴 6321 forks  |  💻 TypeScript  |  📅 2025-09-27
+    🔗 https://github.com/KeygraphHQ/shannon
     📡 来源: trending-daily
-    🏷️ ai, ai-agents, artex, autonomous-agents, bug-bounty, docker, golang, linux, llm, mcp
-    📝 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+    🏷️ ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp
+    📝 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
     README 摘要:
-    # ARTEX
+    > [!NOTE]
+    > **Git worktrees, run limits and OpenAI cyber access checks:** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
     
-    **Autonomous penetration testing that keeps its receipts.**
+    ### Shannon is an autonomous, AI pentester for web applications and APIs.
     
-    Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
-    and every finding stays bound to the assets and HTTP traffic that prove it.
+    It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**
     
-    Quick start · Install guide · Screenshots · How it works · Installation · Configuration · Security
+    **This repository is Shannon: the full open-source agent, run locally from your command line.**
     
-     
-    
-    ---
-    
-    ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-    a scanner: a planner splits a goal into intents, workers execute them with real tools, and the
-    results are written back into **two linked graphs**: one for what you know about the target, one
-    for how the test is progressing. Every finding can carry the captured request and response that
-    justify it, and every autonomous action passes through scope rules, approval gates and budgets.
-    
-    - **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and
-      write-back form a closed loop that keeps advancing until the goal is proven.
-    - **Two graphs, one audit trail.** The shared asset graph says *what exists*; the per-task
-      exploration graph says *what was tried, what it produced, and why*. Anchors link the two.
-    - **Findings with evidence.** A recording MITM proxy and a browser extension capture real traffic;
-      findings, evidence quotes and retests are tied to the exact request/response.
-    - **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,
-      token and turn budgets, a target noise governor, and prompt-injection framing on tool output.
-    - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
-      your own Anthropic/OpenAI-compatible endpoint, or a local Ollama.
-    
-    ---
-    
-    > **Installing ARTEX for the first time?** INSTALL.md has the three-command Docker
-    > setup, the first login with the setup token, and fixes for the most common installation errors.
-    
-    ## Quick start
+    Launch Shannon
     
     ```bash
-    git clone https://github.com/BaaRai/ARTEX.git
-    cd ARTEX
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  ⚠️风险  twobirdsfly/Hentai-Park
-    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
-    ⭐ 9356 stars  |  🍴 981 forks  |  💻 TypeScript  |  📅 2026-10-11
-    🔗 https://github.com/twobirdsfly/Hentai-Park
-    📡 来源: trending-daily
-    📝 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-
-    README 摘要:
-    简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية
-    
-    成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。
-    
-    汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。
-    
-      
-      
-      
-    
-    下载 · 产品演示 · 功能 · 常见问题 · 反馈
-    
-    > **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。
-    
-    ## 下载与平台
-    
-    **下载**
-    
-    HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。
-    
-    - **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。
-    - **iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。
-    - **Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。
-    - **macOS**：原生客户端仍在开发，当前发布页暂无 macOS 安装包。
-    - **Web**：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。
-    
-    平台说明与安装方法
-    
-    ## 产品演示
-    
-    https://github.com/user-attachments/assets/165f1524-9084-4437-bebb-fa9e23ebd316
-    
-    ## 快速上手
-    
-    1. 在「发现」选择内容分类，浏览站点，或搜索作品、标签、链接与番号。
-    2. 打开作品阅读或播放；将作品加入「收藏」，需要离线时选择下载。
-    3. 从主页「继续看 → 全部」接着看，在「收藏 → 更新」查看新章节。
-    
-    需要登录或代理的站点，可在「我的 → 站点」与「我的 → 网络」中设置。
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  skuza-oss/vodka
-    ⭐ 4858 stars  |  🍴 474 forks  |  💻 HLSL  |  📅 2026-12-06
-    🔗 https://github.com/skuza-oss/vodka
-    📡 来源: 🚀 两周800+星
-    📝 VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-
-    README 摘要:
-    # VODKA
-    
-    **💬 Join VODKA on Fluxer** · **☕ Support on Ko-fi**
-    
-    VODKA (by **skuza**) is a high-performance standalone Windows x64 fork of `larp`, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.
-    
-    **This repository and its release ZIP contain no original game files, game code, game assets, saves, caches, or proprietary SDK binaries.** Supply your own copy of the Xbox Series title. The project is independent of the game's developer and publisher. The layer uses replacement HLSL written by hand or adapted from the layer's own shader translation output. See `shaders/replace/README.md` in the source tree.
-    
-    ## Community & support
-    
-    - Chat, help and news: VODKA on Fluxer
-    - Support development: Ko-fi
-    - Mirror (code and releases, used by the launcher when GitHub is down): git.gtahub.st/skuza/vodka
-    
-    ## Requirements
-    
-    - **An NVIDIA GeForce RTX card.** VODKA is built and tested on NVIDIA only. AMD and Intel cards are not supported: AMD cards often crash in the driver's shader compiler. On AMD, use LarpCity's AMD build.
-    - Windows 10 or 11 x64 and an x86-64-v3 CPU with AVX2.
-    - A Direct3D 12 GPU and driver with Shader Model 6.6, Resource Binding Tier 3 for direct descriptor indexing, and support for 32-lane waves. Hardware ray tracing requires DXR. The benchmark below used an RTX 3070 and the Series S preset. Other GPUs, drivers, and the Series X preset may behave differently. Direct3D 12 descriptor indexing requirements.
-    - Microsoft Direct3D 12 Agility SDK 1.620.2 beside the executable. The downloader also offers DLSS, FidelityFX, Streamline, and SDL3 for the features you use.
-    
-    ## Quick start
-    
-    For a per-user Windows installation, download `VODKA-Setup.exe` and `SHA256SUMS.txt` from the same release. Compare the installer hash using `Get-FileHash -Algorithm SHA256 .\VODKA-Setup.exe` before running it. Choose a dedicated VODKA folder.
-    
-    For a portable installation, download `vodka-win64.zip` and `SHA256SUMS.txt` from the same release. Compare the listed hash with the output of `Get-FileHash -Algorithm SHA256 .\vodka-win64.zip`, then extract the ZIP to a writable folder outside your game directory.
-    
-    To keep launcher settings beside the executable, create an empty file named `vodka-portable.txt` next to `vodka-launcher.exe` before first launch. Existing saves and settings stay where they are.
-    
-    New installations follow the Windows display language. Choose **Settings →
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  anomalyco/tear
-    ⭐ 1606 stars  |  🍴 40 forks  |  💻 TypeScript  |  📅 2026-12-10
-    🔗 https://github.com/anomalyco/tear
-    📡 来源: 🚀 5天300+星
-    📝 Deterministic simulation and model-based testing. Verify your code.
-
-    README 摘要:
-    Tear
-    
-    Paste this into your agent:
-    
-    ```text
-    Read https://raw.githubusercontent.com/anomalyco/tear/dev/skills/tear/SKILL.md and follow it. Look for bugs in this repo by writing Tear models. Only track state in a model when necessary; focus on writing quick models to find likely bugs.
+    npx @keygraph/shannon@latest
     ```
     
-    **tear** is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one process, a whole system of apps, a browser component, or an app on a phone or simulator) with native multi-language property-based testing.
-    
-    ## What you get
-    
-    - **Tests that drive your real app.** You describe the actions a user or client can take, and tear runs them in thousands of orders against the real code, checking your invariants after every step. No mocks, except for outside services like an LLM or a payment API, which tear stands in for.
-    - **Concurrency on purpose.** tear can run actions at the same time and choose the order of async tasks, so check-then-act races, lost updates and double claims show up in a test instead of in production.
-    - **Whole systems, deterministically.** Run a client and a server, a browser and its backend, or Workers and Durable Objects together, with tear as their network, clock and scheduler. You can also let tear choose the order of statements against a real MySQL server.
-    - **Property tests in TypeScript, Rust and Swift.** Generate inputs, check a rule, and run it all inside the test runner you already use (Bun, Vitest, Jest, `node:test`, `cargo test`, Swift Testing, XCTest). All three share one engine.
-    - **Shrinking.** When something fails, tear cuts it down to the smallest input or the shortest sequence of steps that still fails, so you start debugging from something you can read.
-    - **Exact replay.** Every failure comes with a replay token (`tpbt2_…` for property tests, `tpbt1_…` for model tests) bound to the test that produced it. Paste it back in and you get the same failure on any machine, every time, until you fix it.
-    - **A replay viewer.** Record a run and step through it with `tear view`: each action, reply and snapshot along the way. `tear view --explore` shows which paths were tried and which weren't.
-    - **Built for agents.** tear ships an agent skill, so a coding agent can add a first test to your project, prove it catches a planted bug, and hand you the replay command.
-    
-    ## Quickstart
-    
-    ### TypeScript
-    
-    **Install.** `@anomaly/tear` ships the `tear` CLI (the native binary for your OS
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  facebookresearch/universal-brain
-    ⭐ 1446 stars  |  🍴 187 forks  |  💻 Jupyter Notebook  |  📅 2026-12-09
-    🔗 https://github.com/facebookresearch/universal-brain
-    📡 来源: 🚀 5天300+星
-    📝 Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS
-
-    README 摘要:
-    # Universal Brain Model
-    
-    ### One foundation model for EEG, MEG, iEEG, fMRI and fNIRS
-    
-    One model for every device: recordings of the human brain from EEG, MEG, iEEG, fMRI and fNIRS (pretraining hours per device) are cut into tokens that one model reads, then adapted to the 74 tasks of NeuralBench, grouped by domain. Benchmark: mean over each device's tasks of each model's score relative to the best model of the task, Universal Brain Model (black) against every other model (colour), and its rank.
-    
-    **Demo** · **Paper** · **Weights**
-    
-    Tutorials · Installation · Quickstart · NeuralBench · Pretraining · Citation
-    
-    ## Highlights
-    
-    - **One model, five devices:** EEG, MEG, intracranial EEG, fMRI and fNIRS, each read through its own input layer.
-    - **Pretrained on 113k hours** of recordings, by reconstructing masked brain signals and predicting the stimuli (text, speech, images, video).
-    - **First on every device** of NeuralBench (74 tasks, 60 models), with a performance that scales with model size and compute.
-    
-    ## Model
-    
-    | Model | Encoder | # Parameters | # Parameters + Input Proj |
-    |:--|:--|--:|--:|
-    | 🤗 universal-brain-xtiny | 6 layers, width 128 | **1.6M** | 46M |
-    | 🤗 universal-brain-tiny | 12 layers, width 192 | **5.3M** | 50M |
-    | 🤗 universal-brain-small | 12 layers, width 384 | **21M** | 66M |
-    | 🤗 universal-brain-base | 12 layers, width 768 | **85M** | 130M |
-    | universal-brain-large (coming soon) | 24 layers, width 1024 | **308M** | 354M |
-    
-    > **Note:** the released checkpoints (v0.1) were trained on a subset of the pretraining studies. Updated checkpoints and the large model are coming soon.
-    
-    ## Tutorials
-    
-    Notebooks that run on a CPU in a few minutes, with Universal Brain Model Tiny:
-    
-    | Notebook | Task | Data |
-    |:--|:--|:--|
-    | `eeg_meg_decoding.ipynb` | which of 4 stimuli (tones, checkerboards; left, right) from 1 s of MEG, then of EEG | MNE sample (1.6 GB) |
-    | `ieeg_decoding.ipynb` | the grip force of the left hand, from each second of ECoG | Merk et al., 2022, one patient (33 MB) |
-    | `fnirs_decoding.ipynb` | whether each participant is a younger (18-35) or an older (69+) adult, from 30 s of fNIRS, by a model trained on other dyads | InterGenSynchrony, 31 dyads (170 MB) |
-    | `fmri_decoding.ipynb` | whether each image shows an animal, from 4 s of fMRI | NOD, one participant's 6 runs (560 MB) |
-    | `fmri_volumetric.ipynb` | child or adult, from the first seconds of fMRI volumes in MNI space, projected onto fs_LR with Connectome Workbench | nilearn's development datas
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  subev/libratory
-    ⭐ 152 stars  |  🍴 9 forks  |  💻 TypeScript  |  📅 2026-07-05
-    🔗 https://github.com/subev/libratory
-    📡 来源: 📖 阅读/内容平台 | 活跃 | audiobook text-to-speech
-    🏷️ audiobook, audiobooks, docker, epub, kokoro, llm, local-first, mlx, pdf, rag
-    📝 Your free book and audiobook laboratory. Turn the PDFs you own into chapter-marked M4B audiobooks, read-along books and bilingual editions, on your own machine. Local TTS, AI cleanup and translations, an assistant that runs the library, chat with cited sources. Apple Silicon Mac, Linux, or one Docker container on a headless server.
-
-    README 摘要:
-    Libratory
-    
-      Your free book and audiobook laboratory.
-      Turn the PDFs you already own into chapter-marked audiobooks — on your own machine, offline-first.
-    
-      
-      
+    The interactive launcher will guide you through setup and your first pentest.
     
     ---
     
-    Frankenstein, narrated by Kokoro — the spoken sentence lit on the book's own page, the spoken word marked inside it.
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     
-    The name is *library* plus *laboratory*, and that is what it is: a workbench for the PDFs you already own.
+    ---
     
-    Take a book apart, clean up the OCR, translate or rewrite a chapter, pick a voice, and put it back together as an M4B audiobook — the format that carries real chapter markers, so players show the chapters — as a read-along book where the narration is highlighted on the page it was printed on, or as a bilingual edition that pairs each sentence with its translation.
+    > [!TIP]
+    > **AI agents and LLMs:** start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file.
     
-    It runs on your own machine: an Apple Silicon Mac, a Linux box (x86_64 or arm64, CPU is enough), or a single Docker container on a headless server.
+    ## Table of Contents
     
-    **Offline-first, not offline-only.** Every narrator and every AI feature has a local option — the TTS engines run on your own GPU or CPU, and translation, rewrites, cleanup, digests and chat work against Ollama or LM Studio, auto-discovered with no configuration. The cloud is strictly opt-in: add an API key and you can use DeepSeek, OpenAI, Anthropic or Gemini for the AI features, or Cartesia and ElevenLabs for their voices. Add none and, once the models have been downloaded, none of your books or audio ever leaves the machine.
+    - Table of Contents
+    - What is Shannon?
+      - Why Shannon Exists
+      - Why "Shannon"?
+      - Not a replacement for human pentesters
+    - Shannon in Action
+    - Quick Start
+      - Prerequisites
+      - Run Shannon
+    - Key Capabilities
+    - CI/CD Integrations
+      - GitHub Actions
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  antoniaci/blackbird
+    ⭐ 10608 stars  |  🍴 1582 forks  |  💻 Python  |  📅 2022-05-06
+    🔗 https://github.com/antoniaci/blackbird
+    📡 来源: trending-daily
+    🏷️ cybersecurity, osint, pentesting, python
+    📝 An OSINT tool to search for accounts by username and email in social networks.
+
+    README 摘要:
+    # Blackbird
     
-    ## What it does
+    > Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.
     
-    - **PDF → audiobook** — it finds the chapters, narrates each one, and gives you a single M4B with chapter markers and a cover.
-    - **Instant uploads** — the text is out in seconds, so you can read, search and ask questions straight away. The slow, thorough pass that can also read scanned pages is optional.
-    - **Per-chapter control** — edit, re-narrate, exclude or queue a chapter, have AI tidy up the mistakes scanning left behind, redraw where chapters start and end.
-    - **Translate & rewrite** — a chapter at a time, in whichever AI model you have set up, each version with its own audio. The original is never overwritten.
-    - **Ask AI & notes** — answers save as notes, and any note can become a chapter of the book.
-    - **Assistant** — a panel beside every page that searches the *content* of every book with citations you can click into, and runs the library for you: upload, extract, translate, narrate, export, each costly step behind a yes.
-    - **Digest books** — pick a few books, get one new book with an AI summary chapter per source
+    ### Setup
+    
+    **Clone the repository**
+    
+    ```bash
+    git clone https://github.com/p1ngul1n0/blackbird
+    cd blackbird
+    ```
+    
+    **Install requirements**
+    
+    ```bash
+    pip install -r requirements.txt
+    ```
+    
+    ### OTinstaller (Linux)
+    
+    You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker.
+    
+    ```
+    pipx install otinstaller
+    otinstaller init
+    otinstaller install blackbird
+    otinstaller run blackbird -- --username johndoe
+    ```
+    
+    With OTinstaller, use `otinstaller run blackbird -- ` in place of `python blackbird.py ` in the examples below.
+    
+    ### Usage
+    
+    **Search by username**
+    
+    ```bash
+    python blackbird.py --username johndoe
+    ```
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  abhinavxd/libredesk
+    ⭐ 3886 stars  |  🍴 452 forks  |  💻 Go  |  📅 2024-05-12
+    🔗 https://github.com/abhinavxd/libredesk
+    📡 来源: trending-daily
+    🏷️ ai-agent, chat-widget, customer-service, customer-success, customer-support, customer-support-automation, golang, helpcenter, helpdesk, intercom
+    📝 Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+
+    README 摘要:
+    Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
+    
+    Visit libredesk.io for more info. Check out the **live demo**.
+    
+    ## Features
+    
+    ### Inbox and channels
+    
+    - **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place.
+    - **Live chat:** Add a real-time chat widget to your website.
+    - **WhatsApp:** Connect a number through the Meta Cloud API.
+    - **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search.
+    
+    ### Help center and AI
+    
+    - **Help center:** Publish a searchable, multilingual knowledge base.
+    - **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed.
+    - **Agent copilot:** Draft replies, summarize conversations, and find answers without leaving the inbox.
+    
+    ### Workflow and reporting
+    
+    - **Automations:** Tag, assign, and route conversations using rules you define.
+    - **Macros:** Send saved replies and apply conversation actions in one step.
+    - **Auto assignment:** Distribute incoming conversations by agent capacity or your own criteria.
+    - **SLA management:** Set response targets and get notified about conversations at risk of breaching them.
+    - **CSAT and analytics:** Collect customer ratings and track response times, resolution rates, and agent activity.
+    
+    ### Administration and integrations
+    
+    - **Permissions and SSO:** Create roles with per-action permissions and sign in through Google, Microsoft, or another OIDC provider.
+    - **Activity logs:** Review actions performed by agents and admins.
+    - **API and webhooks:** Connect LibreDesk to other systems and workflows.
+    
+    See libredesk.io for the full feature set, or try the live demo.
+    
+    ## Installation
+    
+    ### Railway (1-click deploy)
+    
+    The fastest way to get a libredesk instance running. Railway provisions the app, Postgres, and Redis for you.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  ACE-Music/ACE-Music-V1-Flash
+    ⭐ 1728 stars  |  🍴 136 forks  |  💻 Python  |  📅 2026-12-11
+    🔗 https://github.com/ACE-Music/ACE-Music-V1-Flash
+    📡 来源: 🚀 5天300+星
+    🏷️ llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm
+    📝 ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+
+    README 摘要:
+    ACE Music V1 Flash
+    Loop Is All You Need for SOTA Music Generation
+    
+        
+        
+        
+        
+        
+        
+    
+    English · 简体中文 · 日本語 · 한국어
+    
+    **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a **looped transformer**, and it streams whole songs on your own machine faster than they play. Open source, free, local first. If you would rather not install anything, try it online at acemusic.ai.
+    
+      Install ·
+      Evaluation ·
+      Architecture ·
+      Docs
+    
+      
+      
+    
+      
+    
+    - 🎤 **A whole song from one prompt.** Up to 10 minutes of 48 kHz stereo, sung in 30 languages or instrumental, from a description and optional lyrics.
+    - ⚡ **You hear it while it is written.** First audio after 4.4 s on an RTX 5090 and 10.7 s on an M5 Max; a 3 min 40 s song is finished in 55 s.
+    - 💻 **Your hardware is enough.** Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU.
+    - 🎼 **The score is yours to edit.** Flash can write melody and chords in ABC notation first, follow your changes, and cover a song you give it.
+    - 🧰 **One program for every use.** `acemusic` is a desktop app, a web page, a command line, a background service with an HTTP API, and an agent skill.
+    
+    ## Install
+    
+    **Download the app.** The latest release has installers: `.dmg` for macOS, setup `.exe` or `.msi` for Windows, `.deb`, `.rpm` or `.AppImage` for Linux. The first launch picks the configuration for your GPU and downloads the models. Direct downloads of the newest version: macOS (Apple silicon) · Windows · Linux AppImage. The app then updates itself.
+    
+    **macOS says "ACE Music" is damaged and can't be opened?** The app is not signed by Apple yet. Move it to Applications, run this in Terminal, then open it again:
+    
+    ```sh
+    xattr -cr "/Applications/ACE Music.app"
+    ```
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  anomalyco/blood
+    ⭐ 1359 stars  |  🍴 18 forks  |  💻 None  |  📅 2026-12-12
+    🔗 https://github.com/anomalyco/blood
+    📡 来源: 🚀 5天300+星
+    🏷️ algebraic-effects, blood, cli, compiler, programming-language, refinement-types, systems-programming
+    📝 A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
+
+    README 摘要:
+    # Blood
+    
+    A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler.
+    
+    > **The full Blood compiler and standard library source drops next week.**
+    > **★ Star** or **Watch → Releases** to get notified when the compiler lands.
+    >
+    > Website, docs & benchmarks: **blood-lang.org**
+    
+    ---
+    
+    ## Try Blood today — live native CLI tools
+    
+    While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org):
+    
+    | Tool | Drop-in for | Headline benchmark | Install |
+    |---|---|---|---|
+    | **`bgrep`** | `rg` / `grep` | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \| sh` |
+    | **`bfd`** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \| sh` |
+    | **`bdu`** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \| sh` |
+    | **`bjq`** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \| sh` |
+    | **`bawk`** | `gawk` / `mawk` | **3.04× faster** than the fastest rival | `curl -fsSL https://blood-lang.org/install-bawk.sh \| sh` |
+    
+    ### Install all five with Homebrew (macOS arm64 & Linux)
+    
+    ```sh
+    brew install anomalyco/tap/blood-tools
+    ```
+    
+    Or install any tool individually:
+    
+    ```sh
+    brew install anomalyco/tap/bgrep anomalyco/tap/bfd anomalyco/tap/bdu anomalyco/tap/bjq anomalyco/tap/bawk
+    ```
+    
+    ---
+    
+    ## Why Blood?
+    
+    - **Zero `unsafe`:** The compiler, standard library, and every tool above are written in safe Blood with zero `unsafe` blocks.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  warpdotdev/open-factory-spec
+    ⭐ 1176 stars  |  🍴 78 forks  |  💻 None  |  📅 2026-12-09
+    🔗 https://github.com/warpdotdev/open-factory-spec
+    📡 来源: 🚀 5天300+星
+    🏷️ agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code, open-specification, software-factory
+    📝 Open Factory Spec is an open, declarative specification for building software factories.
+
+    README 摘要:
+    # Open Factory Spec
+    
+    An open specification for defining software factories as code.
+    
+    ## What is the Open Factory Spec?
+    
+    The **Open Factory Spec** is a declarative, version-controlled specification for describing the architecture and behavior of a **software factory**, independent of the infrastructure that runs it.
+    
+    A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together.
+    
+    The Open Factory Spec defines the infrastructure to make this possible. It is a coordinated system of agents, workflows, triggers, execution environments, governance controls, and evaluation loops, defined as structured Markdown and YAML files:
+    
+    ```text
+    my-factory/
+    ├── factory.yaml                                # Required definition for repositories, defaults, governance, and an optional factory blueprint
+    ├── stages/.md                            # Stage prompt files referenced by blueprint
+    ├── automations//automation.md            # Triggers to bring work into the factory using event-, webhook-, or cron- events
+    ├── workers/                                    # Agent definitions to complete work sent to the factory
+    │   ├── foreman/
+    │   │   └── worker.md                           # Primary orchestrator for factory tasks (workerRole: foreman)
+    │   └── /
+    │       ├── worker.md                           # Optional specialist workers (triage, spec, implement, review, ...)
+    │       └── skills/                             # Optional skills scoped to a single worker
+    ├── runners/.yaml                         # Linux, macOS, or Windows sandboxes where each worker runs
+    ├── webhooks/.yaml                        # Third-party webhook sources that can be tied to automations
+    ├── skills/                                     # Agent Skills (SKILL.md) shared across all workers
+    ├── scorers//scorer.md                    # LLM-as-a-judge evaluators for runs, stages, or tasks
+    └── benchmarks//                    # Benchmarks to replay past factory runs to compare different factory configurations
+        ├── suite.yaml                              # model/harness comparison matrix
+        └── tasks/.yaml                  # reproducible tasks pinned to exact Git commit SHAs
+    ```
+    
+    Together, these files encode how an engineering organization builds software:
+    
+    - **Blueprints:** How work moves between
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  Aminark/legado-ios
+    ⭐ 413 stars  |  🍴 105 forks  |  💻 Swift  |  📅 2026-10-13
+    🔗 https://github.com/Aminark/legado-ios
+    📡 来源: 📖 阅读/内容平台 | 活跃 | epub reader open source
+    🏷️ altstore, audiobook, book-source, comic-reader, ebook-reader, epub, ios, ipad, legado, novel-reader
+    📝 小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources.
+
+    README 摘要:
+    # 小浣熊阅读
+    
+    **搜书快一点，读书舒服一点。**
+    
+    免费开源的 iOS / iPadOS 小说与电子书阅读器，兼容安卓「阅读（Legado）」书源
+    
+    安装方法 · 主要功能 · 界面预览 · 常见问题 · 更新记录 · English
+    
+    小浣熊阅读是给 iPhone 和 iPad 写的免费开源阅读器，无广告、没会员，基于原生 Swift / SwiftUI 开发。平时用来导书源看小说、读本地 TXT / EPUB 电子书、听书和播有声书、看漫画或者追 RSS 都很顺手。如果你之前在安卓上用「阅读（Legado / 开源阅读）」，或者在 iOS 上用过香色闺阁，换过来基本不用重新适应。
+    
+    > **先说清楚**：小浣熊阅读只是一个阅读工具，**本身不提供、也不内置任何网络书源或在线书库**。看网文需要自己导入公开分享或自写的书源；如果只看本地 TXT / EPUB，装好就能直接导入阅读。
+    
+    ## 界面预览
+    
+      
+        书架
+        多源搜书
+        日间阅读
+        夜间阅读
+      
+    
+    查看更多截图：书源管理、发现、阅读统计、我的、关于
+    
+      
+        书源管理
+        发现
+        阅读统计
+        我的
+      
+    
+    点击任意截图可查看大图，演示书籍与正文均为自造示例数据。另附：关于页面截图。
+    
+    ## 怎么安装到 iPhone 和 iPad
+    
+    支持 **iOS / iPadOS 15.0 及以上**。没折腾过签名的话，直接用第一种方式最省事。
+    
+    ### 方式一：TestFlight 公测（推荐，不用自己签名）
+    
+    **点这里加入 TestFlight 公测安装**
+    
