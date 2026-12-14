@@ -1,348 +1,471 @@
-📊 开源日报 — 2026-12-13
-共发现 7 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-14
+共发现 10 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  ⚠️风险  KeygraphHQ/shannon
-    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
-    ⭐ 53156 stars  |  🍴 6321 forks  |  💻 TypeScript  |  📅 2025-09-27
-    🔗 https://github.com/KeygraphHQ/shannon
+#1  Genymobile/scrcpy
+    ⭐ 157582 stars  |  🍴 14443 forks  |  💻 C  |  📅 2017-11-21
+    🔗 https://github.com/Genymobile/scrcpy
     📡 来源: trending-daily
-    🏷️ ai-penetration-testing, ai-security, api-security, appsec, ci-cd, cybersecurity, devsecops, ethical-hacking, offensive-security, owasp
-    📝 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+    🏷️ android, c, camera, ffmpeg, libav, mirroring, recording, screen, sdl3, virtualdisplay
+    📝 Display and control your Android device
 
     README 摘要:
-    > [!NOTE]
-    > **Git worktrees, run limits and OpenAI cyber access checks:** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.
+    > [!WARNING]
+    > **This GitHub repo () is the only official
+    source for the project. Do not download releases from random websites, even if
+    their name contains `scrcpy`.**
     
-    ### Shannon is an autonomous, AI pentester for web applications and APIs.
+    # scrcpy (v5.1)
     
-    It analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**
+    _pronounced "**scr**een **c**o**py**"_
     
-    **This repository is Shannon: the full open-source agent, run locally from your command line.**
+    This application mirrors Android devices (video and audio) connected via USB or
+    TCP/IP and allows control using the
+    computer's keyboard and mouse. It does not require _root_ access or an app
+    installed on the device. It works on _Linux_, _Windows_, and _macOS_.
     
-    Launch Shannon
+    &nbsp;
+    &nbsp;
+    &nbsp;
     
-    ```bash
-    npx @keygraph/shannon@latest
-    ```
+    It focuses on:
     
-    The interactive launcher will guide you through setup and your first pentest.
+     - **lightness**: native, displays only the device screen
+     - **performance**: 30~120fps, depending on the device
+     - **quality**: 1920×1080 or above
+     - **low latency**: [35~70ms][lowlatency]
+     - **low startup time**: ~1 second to display the first image
+     - **non-intrusiveness**: nothing is left installed on the Android device
+     - **user benefits**: no account, no ads, no internet required
+     - **freedom**: free and open source software
     
-    ---
+    [lowlatency]: https://github.com/Genymobile/scrcpy/pull/646
     
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    
-    ---
-    
-    > [!TIP]
-    > **AI agents and LLMs:** start with llms.txt for a concise map of this repository, or use llms-full.txt for the README and docs combined into one file.
-    
-    ## Table of Contents
-    
-    - Table of Contents
-    - What is Shannon?
-      - Why Shannon Exists
-      - Why "Shannon"?
-      - Not a replacement for human pentesters
-    - Shannon in Action
-    - Quick Start
-      - Prerequisites
-      - Run Shannon
-    - Key Capabilities
-    - CI/CD Integrations
-      - GitHub Actions
+    Its features include:
+     - audio forwarding (Android 11+)
+     - recording
+     - virtual display
+     - mirroring with Android device screen off
+     - copy-paste in both directions
+     - configurable quality
+     - camera mirroring (Android 12+)
+     - mirroring as a webcam (V4L2) (Linux-only)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  antoniaci/blackbird
-    ⭐ 10608 stars  |  🍴 1582 forks  |  💻 Python  |  📅 2022-05-06
-    🔗 https://github.com/antoniaci/blackbird
+#2  openai/openai-cookbook
+    ⭐ 77982 stars  |  🍴 13177 forks  |  💻 Jupyter Notebook  |  📅 2022-03-11
+    🔗 https://github.com/openai/openai-cookbook
     📡 来源: trending-daily
-    🏷️ cybersecurity, osint, pentesting, python
-    📝 An OSINT tool to search for accounts by username and email in social networks.
+    🏷️ chatgpt, gpt-4, openai, openai-api
+    📝 Examples and guides for using the OpenAI API
 
     README 摘要:
-    # Blackbird
+    > ✨ Navigate at cookbook.openai.com
     
-    > Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.
+    Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=`, which will be picked up by the notebooks.
     
-    ### Setup
+    Most code examples are written in Python, though the concepts can be applied in any language.
     
-    **Clone the repository**
+    For other useful tools, guides and courses, check out these related resources from around the web.
     
-    ```bash
-    git clone https://github.com/p1ngul1n0/blackbird
-    cd blackbird
-    ```
+    ## License
     
-    **Install requirements**
-    
-    ```bash
-    pip install -r requirements.txt
-    ```
-    
-    ### OTinstaller (Linux)
-    
-    You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker.
-    
-    ```
-    pipx install otinstaller
-    otinstaller init
-    otinstaller install blackbird
-    otinstaller run blackbird -- --username johndoe
-    ```
-    
-    With OTinstaller, use `otinstaller run blackbird -- ` in place of `python blackbird.py ` in the examples below.
-    
-    ### Usage
-    
-    **Search by username**
-    
-    ```bash
-    python blackbird.py --username johndoe
-    ```
-    
+    MIT License
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  abhinavxd/libredesk
-    ⭐ 3886 stars  |  🍴 452 forks  |  💻 Go  |  📅 2024-05-12
-    🔗 https://github.com/abhinavxd/libredesk
+#3  qbittorrent/qBittorrent
+    ⭐ 42515 stars  |  🍴 5105 forks  |  💻 C++  |  📅 2012-02-04
+    🔗 https://github.com/qbittorrent/qBittorrent
     📡 来源: trending-daily
-    🏷️ ai-agent, chat-widget, customer-service, customer-success, customer-support, customer-support-automation, golang, helpcenter, helpdesk, intercom
-    📝 Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+    🏷️ bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent, torrent-client
+    📝 qBittorrent BitTorrent client
 
     README 摘要:
-    Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.
+    # qBittorrent - A BitTorrent client in Qt
     
-    Visit libredesk.io for more info. Check out the **live demo**.
+    qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses
+    [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.
     
-    ## Features
+    It aims to be a good alternative to all other BitTorrent clients
+    out there. qBittorrent is fast, stable and provides Unicode
+    support as well as many features.
     
-    ### Inbox and channels
+    The free [IP to Country Lite database] by [DB-IP] is used for resolving the countries of peers.
+    The database is licensed under the [Creative Commons Attribution 4.0 International License].
     
-    - **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place.
-    - **Live chat:** Add a real-time chat widget to your website.
-    - **WhatsApp:** Connect a number through the Meta Cloud API.
-    - **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search.
-    
-    ### Help center and AI
-    
-    - **Help center:** Publish a searchable, multilingual knowledge base.
-    - **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed.
-    - **Agent copilot:** Draft replies, summarize conversations, and find answers without leaving the inbox.
-    
-    ### Workflow and reporting
-    
-    - **Automations:** Tag, assign, and route conversations using rules you define.
-    - **Macros:** Send saved replies and apply conversation actions in one step.
-    - **Auto assignment:** Distribute incoming conversations by agent capacity or your own criteria.
-    - **SLA management:** Set response targets and get notified about conversations at risk of breaching them.
-    - **CSAT and analytics:** Collect customer ratings and track response times, resolution rates, and agent activity.
-    
-    ### Administration and integrations
-    
-    - **Permissions and SSO:** Create roles with per-action permissions and sign in through Google, Microsoft, or another OIDC provider.
-    - **Activity logs:** Review actions performed by agents and admins.
-    - **API and webhooks:** Connect LibreDesk to other systems and workflows.
-    
-    See libredesk.io for the full feature set, or try the live demo.
+    [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent
+    [Creative Commons Attribution 4.0 International License]: https://creativecommons.org/licenses/by/4.0/
+    [DB-IP]: https://db-ip.com/
+    [IP to Country Lite database]: https://db-ip.com/db/download/ip-to-country-lite
+    [libtorrent]: https://libtorrent.org/
     
     ## Installation
     
-    ### Railway (1-click deploy)
+    Refer to the [INSTALL] file.
     
-    The fastest way to get a libredesk instance running. Railway provisions the app, Postgres, and Redis for you.
+    [INSTALL]: INSTALL
+    
+    ## License
+    
+    Refer to the [COPYING] file.
+    
+    [COPYING]: COPYING
+    
+    ## PGP Public Key
+    
+    Starting from v3.3.4 all source tarballs and binaries are signed. \
+    The key currently used is 4096R/5B7CC9A2 with fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2`. \
+    You can also download it. \
+    **PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/520EC6F6 with fingerprint `F4A5FD201B117B1C2AB590E2A1ACCAE4520EC6F6`.
+    
+    ## Misc
+    
+    For more information please visit:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  ACE-Music/ACE-Music-V1-Flash
-    ⭐ 1728 stars  |  🍴 136 forks  |  💻 Python  |  📅 2026-12-11
-    🔗 https://github.com/ACE-Music/ACE-Music-V1-Flash
-    📡 来源: 🚀 5天300+星
-    🏷️ llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm
-    📝 ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+#4  LewisOrton/tailremote
+    ⭐ 4041 stars  |  🍴 312 forks  |  💻 C  |  📅 2026-12-02
+    🔗 https://github.com/LewisOrton/tailremote
+    📡 来源: 🚀 两周800+星
+    🏷️ hevc, hyprland, linux, low-latency, macos, omarchy, remote-desktop, screen-sharing, self-hosted, tailscale
+    📝 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
 
     README 摘要:
-    ACE Music V1 Flash
-    Loop Is All You Need for SOTA Music Generation
+    # TailRemote
     
-        
-        
-        
-        
-        
-        
+    **0.5 MB native remote desktop (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, built on Tailscale.**
     
-    English · 简体中文 · 日本語 · 한국어
+    **Website** &nbsp;·&nbsp; **Docs** &nbsp;·&nbsp; **SKILL.md** &nbsp;·&nbsp; **Support**
     
-    **ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB. It is built on Qwen3.5 2B modified into a **looped transformer**, and it streams whole songs on your own machine faster than they play. Open source, free, local first. If you would rather not install anything, try it online at acemusic.ai.
-    
-      Install ·
-      Evaluation ·
-      Architecture ·
-      Docs
+    English ·
+    简体中文 ·
+    繁體中文 ·
+    日本語 ·
+    한국어 ·
+    Deutsch ·
+    Français ·
+    Español ·
+    Português
     
       
       
-    
       
     
-    - 🎤 **A whole song from one prompt.** Up to 10 minutes of 48 kHz stereo, sung in 30 languages or instrumental, from a description and optional lyrics.
-    - ⚡ **You hear it while it is written.** First audio after 4.4 s on an RTX 5090 and 10.7 s on an M5 Max; a 3 min 40 s song is finished in 55 s.
-    - 💻 **Your hardware is enough.** Apple silicon, NVIDIA, AMD, Vulkan or CPU, down to an 8 GB laptop GPU.
-    - 🎼 **The score is yours to edit.** Flash can write melody and chords in ABC notation first, follow your changes, and cover a song you give it.
-    - 🧰 **One program for every use.** `acemusic` is a desktop app, a web page, a command line, a background service with an HTTP API, and an agent skill.
-    
-    ## Install
-    
-    **Download the app.** The latest release has installers: `.dmg` for macOS, setup `.exe` or `.msi` for Windows, `.deb`, `.rpm` or `.AppImage` for Linux. The first launch picks the configuration for your GPU and downloads the models. Direct downloads of the newest version: macOS (Apple silicon) · Windows · Linux AppImage. The app then updates itself.
-    
-    **macOS says "ACE Music" is damaged and can't be opened?** The app is not signed by Apple yet. Move it to Applications, run this in Terminal, then open it again:
-    
-    ```sh
-    xattr -cr "/Applications/ACE Music.app"
-    ```
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  anomalyco/blood
-    ⭐ 1359 stars  |  🍴 18 forks  |  💻 None  |  📅 2026-12-12
-    🔗 https://github.com/anomalyco/blood
-    📡 来源: 🚀 5天300+星
-    🏷️ algebraic-effects, blood, cli, compiler, programming-language, refinement-types, systems-programming
-    📝 A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
-
-    README 摘要:
-    # Blood
-    
-    A safe systems programming language with **zero `unsafe`**, typed effects, ownership & value semantics, and a self-hosting compiler.
-    
-    > **The full Blood compiler and standard library source drops next week.**
-    > **★ Star** or **Watch → Releases** to get notified when the compiler lands.
+    > Every modern browser already decodes hardware HEVC over WebRTC. Your devices already share an encrypted WireGuard tunnel. Yet remote desktop software still demands 100 MB Electron clients, cloud accounts, and third-party relays.
     >
-    > Website, docs & benchmarks: **blood-lang.org**
+    > **TailRemote is the missing 0.5 MB native host.** Install it on macOS, Windows, or Omarchy (Arch Linux · Hyprland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.
     
-    ---
+    ## Quick Start
     
-    ## Try Blood today — live native CLI tools
-    
-    While we finish the final compiler cleanup for open source, five pure-Blood, zero-`unsafe` CLI replacements are live today for macOS and Linux (and Windows on blood-lang.org):
-    
-    | Tool | Drop-in for | Headline benchmark | Install |
-    |---|---|---|---|
-    | **`bgrep`** | `rg` / `grep` | Faster than ripgrep on multi-core search, with pure-Blood `-z` decompression | `curl -fsSL https://blood-lang.org/install-bgrep.sh \| sh` |
-    | **`bfd`** | `fd` | **1.88× faster** than `fd`, **3.58× less RAM** | `curl -fsSL https://blood-lang.org/install-bfd.sh \| sh` |
-    | **`bdu`** | `du` / `dua` / `dust` | **1.12× faster** than `dua`, **12.6× less RAM** than `dust` | `curl -fsSL https://blood-lang.org/install-bdu.sh \| sh` |
-    | **`bjq`** | `jq` / `jaq` | **7.28× faster** than `jaq` (**14.96×** on NDJSON) | `curl -fsSL https://blood-lang.org/install-bjq.sh \| sh` |
-    | **`bawk`** | `gawk` / `mawk` | **3.04× faster** than the fastest rival | `curl -fsSL https://blood-lang.org/install-bawk.sh \| sh` |
-    
-    ### Install all five with Homebrew (macOS arm64 & Linux)
-    
-    ```sh
-    brew install anomalyco/tap/blood-tools
-    ```
-    
-    Or install any tool individually:
-    
-    ```sh
-    brew install anomalyco/tap/bgrep anomalyco/tap/bfd anomalyco/tap/bdu anomalyco/tap/bjq anomalyco/tap/bawk
-    ```
-    
-    ---
-    
-    ## Why Blood?
-    
-    - **Zero `unsafe`:** The compiler, standard library, and every tool above are written in safe Blood with zero `unsafe` blocks.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  warpdotdev/open-factory-spec
-    ⭐ 1176 stars  |  🍴 78 forks  |  💻 None  |  📅 2026-12-09
-    🔗 https://github.com/warpdotdev/open-factory-spec
-    📡 来源: 🚀 5天300+星
-    🏷️ agentic-ai, ai-agents, coding-agents, developer-tools, factories-as-code, open-specification, software-factory
-    📝 Open Factory Spec is an open, declarative specification for building software factories.
-
-    README 摘要:
-    # Open Factory Spec
-    
-    An open specification for defining software factories as code.
-    
-    ## What is the Open Factory Spec?
-    
-    The **Open Factory Spec** is a declarative, version-controlled specification for describing the architecture and behavior of a **software factory**, independent of the infrastructure that runs it.
-    
-    A software factory centralizes a system of agents into one shared configuration to build high-quality software. This means progressing from localized agent setups on each contributor's machine to a single definition, so that a team can build, measure, and improve agent outputs together.
-    
-    The Open Factory Spec defines the infrastructure to make this possible. It is a coordinated system of agents, workflows, triggers, execution environments, governance controls, and evaluation loops, defined as structured Markdown and YAML files:
+    Ask your agent to install it:
     
     ```text
-    my-factory/
-    ├── factory.yaml                                # Required definition for repositories, defaults, governance, and an optional factory blueprint
-    ├── stages/.md                            # Stage prompt files referenced by blueprint
-    ├── automations//automation.md            # Triggers to bring work into the factory using event-, webhook-, or cron- events
-    ├── workers/                                    # Agent definitions to complete work sent to the factory
-    │   ├── foreman/
-    │   │   └── worker.md                           # Primary orchestrator for factory tasks (workerRole: foreman)
-    │   └── /
-    │       ├── worker.md                           # Optional specialist workers (triage, spec, implement, review, ...)
-    │       └── skills/                             # Optional skills scoped to a single worker
-    ├── runners/.yaml                         # Linux, macOS, or Windows sandboxes where each worker runs
-    ├── webhooks/.yaml                        # Third-party webhook sources that can be tied to automations
-    ├── skills/                                     # Agent Skills (SKILL.md) shared across all workers
-    ├── scorers//scorer.md                    # LLM-as-a-judge evaluators for runs, stages, or tasks
-    └── benchmarks//                    # Benchmarks to replay past factory runs to compare different factory configurations
-        ├── suite.yaml                              # model/harness comparison matrix
-        └── tasks/.yaml                  # reproducible tasks pinned to exact Git commit SHAs
+    Read https://tailremote.com/SKILL.md and install TailRemote on this machine.
     ```
     
-    Together, these files encode how an engineering organization builds software:
+    Or, if you prefer the traditional way:
     
-    - **Blueprints:** How work moves between
+    | Platform | Requirements | Direct Download |
+    | :--- | :--- | :--- |
+    | **macOS** | macOS 13.0+ (Apple Silicon) | TailRemote-arm64.dmg (0.50 MB) · R2 Mirror |
+    | **Windows** | Windows 10 / 11 (x64) | TailRemote-windows-x64-setup.exe (0.47 MB) · Portable .zip · R2 Mirror |
+    | **Omarchy** | Arch Linux · Hyprland (x86_64) | Arch `.pkg.tar.zst` (~293 KB) · `pacman -U tailremote-*.pkg.tar.zst` |
+    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  Aminark/legado-ios
-    ⭐ 413 stars  |  🍴 105 forks  |  💻 Swift  |  📅 2026-10-13
-    🔗 https://github.com/Aminark/legado-ios
-    📡 来源: 📖 阅读/内容平台 | 活跃 | epub reader open source
-    🏷️ altstore, audiobook, book-source, comic-reader, ebook-reader, epub, ios, ipad, legado, novel-reader
-    📝 小浣熊阅读｜免费开源的 iOS / iPadOS 小说与电子书阅读器（Legado / 开源阅读 iOS 版），兼容阅读书源，支持快速搜书、本地 TXT / EPUB、离线听书与多人朗读、有声书、漫画与 WebDAV 同步，支持 TestFlight / IPA / 巨魔安装。Open-source iOS novel & ebook reader compatible with Legado book sources.
+#5  petergpt/cpp-3d-styles
+    ⭐ 1556 stars  |  🍴 181 forks  |  💻 C++  |  📅 2026-12-11
+    🔗 https://github.com/petergpt/cpp-3d-styles
+    📡 来源: 🚀 5天300+星
+    📝 Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
 
     README 摘要:
-    # 小浣熊阅读
+    # C++ 3D Styles
     
-    **搜书快一点，读书舒服一点。**
+    **Browse all 630 styles on ChatGPT Sites** · Explore 15 longer films · Watch the 20-second demo
     
-    免费开源的 iOS / iPadOS 小说与电子书阅读器，兼容安卓「阅读（Legado）」书源
+    Coding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one movement and keep everything else in the shot.
     
-    安装方法 · 主要功能 · 界面预览 · 常见问题 · 更新记录 · English
+    Each style comes with a six-second film, a short recipe for the look and the C++ that made it.
     
-    小浣熊阅读是给 iPhone 和 iPad 写的免费开源阅读器，无广告、没会员，基于原生 Swift / SwiftUI 开发。平时用来导书源看小说、读本地 TXT / EPUB 电子书、听书和播有声书、看漫画或者追 RSS 都很顺手。如果你之前在安卓上用「阅读（Legado / 开源阅读）」，或者在 iOS 上用过香色闺阁，换过来基本不用重新适应。
+    ## Inside the films
     
-    > **先说清楚**：小浣熊阅读只是一个阅读工具，**本身不提供、也不内置任何网络书源或在线书库**。看网文需要自己导入公开分享或自写的书源；如果只看本地 TXT / EPUB，装好就能直接导入阅读。
+    **Night Shift · 13 short films** runs for 23 minutes and 44 seconds. In one film a conductor has to keep the orchestra together while somebody unwraps a sweet. In another, a dog chases a ball through five paintings. Pick a film to download the MP4, find a shot in the edit and see the C++ that draws it and plays the score.
+    
+      
+    
+    **Twelve Steps from the Sea** follows Mei back to Hong Kong at ninety with a map she drew at seven. The sea has moved. Explore all 20 shots, the camera moves and the score. You can render the night market with sound on a Mac or Linux machine.
+    
+    **Parkour** reconstructs a five-shot sequence from WWDC24. The picture turns from full colour to clay and architectural linework while the camera keeps moving. Build both versions in C++. The optional 4K comparison uses a local copy of the original clip.
+    
+    ## Make a film with your agent
+    
+    Give your agent the link and a story. Try this prompt or swap in your own idea.
+    
+    ```text
+    Open https://github.com/petergpt/cpp-3d-styles
+    Read AGENTS.md and follow the Code to Video (C++) skill.
+    
+    Make a 12-second film. The last ferry has just left. We see its
+    lights receding in a puddle on the pier. A bicycle wheel rolls
+    up and stops. Hold for a beat. The lights come back.
+    
+    Suggest up to three styles and recommend one. Once I choose,
+    adapt its C++ to this story. Test the reflection in motion,
+    render and review the film, then give me the MP4 and editable C++.
+    ```
+    
+    ## What the agent does
+    
+    1. **Finds a look.** It suggests a few styles and explains how each would change the feel of the film.
+    2. **Builds your scene.** Say you pick **#503 · Wet streets at night**. The agent studies the code behind the tram’s reflection in the demo above and adapts it to the ferry lights on the pier.
+    3. **Tests the shot in motion.** It renders a short preview. Can you tell the ferry is coming back without ever seeing the boat?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  ⚠️风险  51bodila/awesome-chatgpt-trading
+    ⚠️ 命中风险词: 0-day, trading agent, bypass —— 默认归排除区，需人工确认
+    ⭐ 1034 stars  |  🍴 119 forks  |  💻 Python  |  📅 2026-12-11
+    🔗 https://github.com/51bodila/awesome-chatgpt-trading
+    📡 来源: 🚀 5天300+星
+    🏷️ ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt, codex, learn-trading, llm, multi-agent, openai
+    📝 Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
+
+    README 摘要:
+    # Awesome ChatGPT Trading
+    
+    **Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.**
+    
+    **🗺️ Learning map** &nbsp;·&nbsp;
+    **📈 Strategies** &nbsp;·&nbsp;
+    **🧪 Code** &nbsp;·&nbsp;
+    **🤖 ChatGPT & Codex** &nbsp;·&nbsp;
+    **🏦 AI hedge fund** &nbsp;·&nbsp;
+    **🧯 Backtesting** &nbsp;·&nbsp;
+    **🪙 On-chain** &nbsp;·&nbsp;
+    **🎯 Interviews**
+    
+    ⭐ If this helps you, star the repo so others can find it, and follow @51bodila for new free resources.
+    
+    ---
+    
+    ## Pick one: learn trading, or trade now
+    
+    | | Path | What you get | Start |
+    |---|---|---|---|
+    | **A** | **Learn quant trading from zero** | The course: a learning map, a 30-day plan, 44 strategies, 13 runnable backtests and 100 ChatGPT prompts. ChatGPT or Codex is your tutor, coder and risk manager. | Learning map · 30-day plan |
+    | **B** | **Trade now with trading agents** | The desk: GPT-6.3 Astra as the brain on top of three proven open-source trading repos (Vibe-Trading, TradingAgents, ai-hedge-fund). You get GO, GO SMALLER or NO-GO with entry, stop, two targets and size, then paper orders on Alpaca. Live trading stays off until you switch it on. | Desk guide · Live trading |
+    
+    **Not sure? Let the repo ask you.** Open it in Codex:
+    
+    ```bash
+    git clone https://github.com/51bodila/awesome-chatgpt-trading.git
+    cd awesome-chatgpt-trading
+    codex
+    ```
+    
+    Say hi. Codex reads AGENTS.md and first asks whether you want to learn trading (A) or trade now with the agents (B), then sets up the path you pick. In plain ChatGPT, paste this:
+    
+    ```text
+    Open github.com/51bodila/awesome-chatgpt-trading and read its README and AGENTS.md. Ask me one question first: do I want to learn quant trading from zero, or trade now with the repo's trading agents? Then guide me step by step through the path I pick.
+    ```
+    
+    ### B. Trade now: the desk in 3 commands
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  ShintoKosei/Opusetta
+    ⭐ 873 stars  |  🍴 73 forks  |  💻 Kotlin  |  📅 2026-12-11
+    🔗 https://github.com/ShintoKosei/Opusetta
+    📡 来源: 🚀 5天300+星
+    🏷️ android, claude, jetpack-compose, kotlin, libxposed, lsposed, miuix, privacy, region-spoofing, xposed
+    📝 LSPosed (API 102) Device Region & Environment Guard Module for Android
+
+    README 摘要:
+    # Opusetta
+    
+    **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块**
+    
+    **简体中文** · English
+    
+    基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、语言与时区、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与防封体检及双 UI 引擎（Miuix / Material 3 Expressive）。
+    
+    > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块仅 3 MB 出头、克制利落的体量。
+    
+    ---
     
     ## 界面预览
     
       
-        书架
-        多源搜书
-        日间阅读
-        夜间阅读
+    
+    ---
+    
+    ## 核心特性
+    
+    - **多维度设备环境一致性隔离（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、语言与时区、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。
+    - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。
+    - **实时热重载与跨框架兼容**：依托 `libxposed` API 102 服务通道，同时兼容 JingMatrix LSPosed 与 Vector `v2.2+`；配置修改支持即时热重载（修改 `Build.*` 机型需重启目标应用），内置应用扫描与一键作用域管理。
+    - **本机 IP 体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。
+    - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支持完整 JSON 导入/导出、带签名与摘要校验的应用内更新，以及零敏感信息诊断快照与本地日志即时清理。
+    - **双 UI 引擎、动态取色与预测性返回**：支持 **Miuix**（含液态玻璃与实时高斯模糊）与 **Material 3 Expressive** 双界面引擎实时切换，内置莫奈 HCT 动态取色（Spec 2021 / Spec 2025）、10 种调色板样式及多种预测性返回动画。
+    
+    ---
+    
+    ## 开源范围说明（Open-Core）
+    
+    为兼顾界面与数据层的开源透明性及底层兼容逻辑的可持续维护，本项目采用**开源管理端外壳 + 专有运行时核心**的分层架构：
+    
+    - **本公开仓库（GNU GPL-3.0 + 第 7 条附加许可）**：完整开源管理端 UI（Miuix / Material 3 Expressive 双引擎）、配置模型与编解码、本机网络与出口体检、四源地图选点器、LSPosed 服务状态与作用域管理，以及可独立编译的 `XposedModule` 入口桩（`app/src/publicHook`）。
+    - **专有运行时核心（`core-private`）**：进程内环境一致性引擎、系统信号隔离与启动前网络守卫由 ShintoKosei 在独立私有仓中持续维护；官方发行版由私有构建流水线统一编译加固并签名，**仅分发正式签名的 Release APK**。
+    
+    ---
+    
+    ## 快速使用
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  huami1314/Facet
+    ⭐ 854 stars  |  🍴 59 forks  |  💻 Swift  |  📅 2026-12-12
+    🔗 https://github.com/huami1314/Facet
+    📡 来源: 🚀 5天300+星
+    📝 iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
+
+    README 摘要:
+    Facet
+    
+      
+      
+      
       
     
-    查看更多截图：书源管理、发现、阅读统计、我的、关于
+      English · 简体中文
+    
+    An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by huamidev.
+    
+    ## Features
+    
+    | Category | Tools |
+    | --- | --- |
+    | Wallet Card Face | Browse Wallet passes, card detail page, interactive drag & pinch-to-zoom crop (`1536×969`), automatic backup, backup history & one-tap restore |
+    | Custom App Icons | Replace Home Screen app icons with square drag/zoom crop, auto-hide original apps in place, single or full layout restore |
+    | App Badges | Customize any app's Home Screen red badge (number or text), or clear all badges at once |
+    | Status Bar | Carrier name (dual-SIM), network type (`5G` / `5GA` / `5G+` / `4G` / `LTE` / Satellite, iOS 27+), cellular bars, clock text, battery percentage, Wi-Fi bars, hide system icons (VPN, Location, Rotation Lock, Alarm, Silent Bell, Focus, Bluetooth on iOS 27+), one-tap restore |
+    | Camera | Verified native Camera switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video) |
+    | System Tweaks | Show seconds in system time (`HH:mm:ss`, Date & Time — does not affect status bar), status bar build version, freeze Clock icon second hand, Metal performance HUD, accessory developer mode |
+    | Call Recording Tones | Silence call recording start/stop disclosure tones, automatic backup & restore |
+    | Shortcuts & Control Center | App Intents (Clear Badges & Respring, Clear All App Badges, Clear App Badge for a single app, Refresh SpringBoard) & iOS 18+ Control Center widgets |
+    | Refresh SpringBoard | Built-in NeoSpring respring |
+    | Diagnostics & Languages | Built-in log viewer; English, Simplified Chinese, Traditional Chinese |
+    
+    ## Compatibility
+    
+    - **iOS 16.0 – 27.3 RC** (requires `hotd0g`-compatible build).
+    - **Status Bar**: automatically uses the classic `statusBarOverrides` struct on **iOS 16–26** and `StatusBarOverrides.archive` on **iOS 27+**.
+    - **Control Center Widgets**: requires **iOS 18.0+**.
+    
+    ## Screenshots
     
       
-        书源管理
-        发现
-        阅读统计
-        我的
+      
+      
       
     
-    点击任意截图可查看大图，演示书籍与正文均为自造示例数据。另附：关于页面截图。
+    ## Download
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  philschmidd/veyra-wallet
+    ⭐ 762 stars  |  🍴 3 forks  |  💻 TypeScript  |  📅 2026-12-14
+    🔗 https://github.com/philschmidd/veyra-wallet
+    📡 来源: 🚀 5天300+星
+    📝 Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.
+
+    README 摘要:
+    # Veyra
     
-    ## 怎么安装到 iPhone 和 iPad
+    **A local wallet simulator with post-quantum transaction signatures.** Explore a six-asset portfolio, sign a simulated transfer, and verify the resulting receipt with ML-DSA-65.
     
-    支持 **iOS / iPadOS 15.0 及以上**。没折腾过签名的话，直接用第一种方式最省事。
+    > [!WARNING]
+    > This is an unaudited prototype. All balances, prices, addresses and transfers are simulated. Never send real funds or enter an existing wallet secret.
     
-    ### 方式一：TestFlight 公测（推荐，不用自己签名）
+    ## Try it
     
-    **点这里加入 TestFlight 公测安装**
+    Open the standalone `index.html` from a completed build in a modern browser. A fresh temporary wallet opens with demo assets. No account, API key or network connection is needed for the built file.
     
+    1. Choose **Send**, enter `0.01` BTC and select a demo contact.
+    2. Review the recipient and amount, then select **Sign & confirm**. Choose **Verify signature** in the receipt.
+    3. Try **Swap** for a fixed-price conversion or **Receive** for a simulated 100 USDC credit. Only your own local ledger changes.
+    4. Choose **Save wallet** to keep this wallet after reloading. Set a new demo-only password, then open **Security → Download backup**.
+    5. Choose **Lock wallet** to end the session. Unlock with the same password. **Restore from backup** replaces the current wallet after confirmation.
+    
+    The portfolio chart is illustrative. The four entries marked **Sample** do not affect balances. New entries marked **Signed** include verifiable receipts.
+    
+    ## Build from source
+    
+    Use Node.js 22.12 or newer and npm.
+    
+    ```sh
+    npm ci
+    npm run dev
+    ```
+    
+    Open the local URL printed by Vite. For a single portable HTML file, run the checks and build.
+    
+    ```sh
+    npm run check
+    ```
+    
+    Open `dist/index.html` directly or use `npm run preview`. Browser storage is scoped to where you open the wallet. Back up before switching locations.
+    
+    ## Test
+    
+    ```sh
+    npm test
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  museaigen/awesome-muse-prompts
+    ⭐ 111 stars  |  🍴 13 forks  |  💻 None  |  📅 2026-12-11
+    🔗 https://github.com/museaigen/awesome-muse-prompts
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-image-prompts, ai-video-prompts, awesome-list, muse-ai, muse-image, muse-video, text-to-video
+    📝 Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
+
+    README 摘要:
+    # ✨ Awesome Muse Prompts
+    
+    **English · 简体中文**
+    
+         
+    
+    A curated, open-source collection of **Muse Video & Muse Image** AI prompts.Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
+    
+    **🌐 Live Prompt Gallery →** &nbsp;·&nbsp; **⚡ Explore Muse Models →** &nbsp;·&nbsp; **🚀 Try Online →**
+    
+    ---
+    
+    ## 💖 Sponsors
+    
+      
+        
+          
+        
+        
+          AI2Key &nbsp;
+          All-in-one AI creative studio aggregating 500+ leading global models — pay-as-you-go with no subscription! Full support for Muse Image &amp; Muse Video generation.
+          
+            
+            &nbsp;&nbsp;https://ai2key.com
+          
+        
+      
+    
+    ## 🗂️ Topic Collections (9)
+    
+      
+        
+          Fashion Close-Up Videos &nbsp;8 prompts
+          Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
+          📄 Browse in Repo · 🌐 Watch Online →
+        
+        
+          Selfie Vlog Videos &nbsp;25 prompts
+          Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
+          📄 Browse in Repo · 🌐 Watch Online →
