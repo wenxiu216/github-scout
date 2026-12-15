@@ -1,471 +1,611 @@
-📊 开源日报 — 2026-12-14
-共发现 10 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-15
+共发现 13 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  Genymobile/scrcpy
-    ⭐ 157582 stars  |  🍴 14443 forks  |  💻 C  |  📅 2017-11-21
-    🔗 https://github.com/Genymobile/scrcpy
+#1  horizon-rust/horizon
+    ⭐ 13826 stars  |  🍴 2547 forks  |  💻 Rust  |  📅 2026-10-03
+    🔗 https://github.com/horizon-rust/horizon
     📡 来源: trending-daily
-    🏷️ android, c, camera, ffmpeg, libav, mirroring, recording, screen, sdl3, virtualdisplay
-    📝 Display and control your Android device
+    🏷️ game-engine, gamedev, linux, minecraft, minecraft-java, reimplementation, rust, voxel, vulkan, wgpu
+    📝 Minecraft 26.3 rewritten in Rust.
 
     README 摘要:
-    > [!WARNING]
-    > **This GitHub repo () is the only official
-    source for the project. Do not download releases from random websites, even if
-    their name contains `scrcpy`.**
-    
-    # scrcpy (v5.1)
-    
-    _pronounced "**scr**een **c**o**py**"_
-    
-    This application mirrors Android devices (video and audio) connected via USB or
-    TCP/IP and allows control using the
-    computer's keyboard and mouse. It does not require _root_ access or an app
-    installed on the device. It works on _Linux_, _Windows_, and _macOS_.
-    
-    &nbsp;
-    &nbsp;
-    &nbsp;
-    
-    It focuses on:
-    
-     - **lightness**: native, displays only the device screen
-     - **performance**: 30~120fps, depending on the device
-     - **quality**: 1920×1080 or above
-     - **low latency**: [35~70ms][lowlatency]
-     - **low startup time**: ~1 second to display the first image
-     - **non-intrusiveness**: nothing is left installed on the Android device
-     - **user benefits**: no account, no ads, no internet required
-     - **freedom**: free and open source software
-    
-    [lowlatency]: https://github.com/Genymobile/scrcpy/pull/646
-    
-    Its features include:
-     - audio forwarding (Android 11+)
-     - recording
-     - virtual display
-     - mirroring with Android device screen off
-     - copy-paste in both directions
-     - configurable quality
-     - camera mirroring (Android 12+)
-     - mirroring as a webcam (V4L2) (Linux-only)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  openai/openai-cookbook
-    ⭐ 77982 stars  |  🍴 13177 forks  |  💻 Jupyter Notebook  |  📅 2022-03-11
-    🔗 https://github.com/openai/openai-cookbook
-    📡 来源: trending-daily
-    🏷️ chatgpt, gpt-4, openai, openai-api
-    📝 Examples and guides for using the OpenAI API
-
-    README 摘要:
-    > ✨ Navigate at cookbook.openai.com
-    
-    Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called `OPENAI_API_KEY` with your API key. Alternatively, in most IDEs such as Visual Studio Code, you can create an `.env` file at the root of your repo containing `OPENAI_API_KEY=`, which will be picked up by the notebooks.
-    
-    Most code examples are written in Python, though the concepts can be applied in any language.
-    
-    For other useful tools, guides and courses, check out these related resources from around the web.
-    
-    ## License
-    
-    MIT License
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  qbittorrent/qBittorrent
-    ⭐ 42515 stars  |  🍴 5105 forks  |  💻 C++  |  📅 2012-02-04
-    🔗 https://github.com/qbittorrent/qBittorrent
-    📡 来源: trending-daily
-    🏷️ bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent, torrent-client
-    📝 qBittorrent BitTorrent client
-
-    README 摘要:
-    # qBittorrent - A BitTorrent client in Qt
-    
-    qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses
-    [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg.
-    
-    It aims to be a good alternative to all other BitTorrent clients
-    out there. qBittorrent is fast, stable and provides Unicode
-    support as well as many features.
-    
-    The free [IP to Country Lite database] by [DB-IP] is used for resolving the countries of peers.
-    The database is licensed under the [Creative Commons Attribution 4.0 International License].
-    
-    [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent
-    [Creative Commons Attribution 4.0 International License]: https://creativecommons.org/licenses/by/4.0/
-    [DB-IP]: https://db-ip.com/
-    [IP to Country Lite database]: https://db-ip.com/db/download/ip-to-country-lite
-    [libtorrent]: https://libtorrent.org/
-    
-    ## Installation
-    
-    Refer to the [INSTALL] file.
-    
-    [INSTALL]: INSTALL
-    
-    ## License
-    
-    Refer to the [COPYING] file.
-    
-    [COPYING]: COPYING
-    
-    ## PGP Public Key
-    
-    Starting from v3.3.4 all source tarballs and binaries are signed. \
-    The key currently used is 4096R/5B7CC9A2 with fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2`. \
-    You can also download it. \
-    **PREVIOUSLY** the following key was used to sign the v3.3.4 source tarballs and v3.3.4 Windows installer **only**: 4096R/520EC6F6 with fingerprint `F4A5FD201B117B1C2AB590E2A1ACCAE4520EC6F6`.
-    
-    ## Misc
-    
-    For more information please visit:
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  LewisOrton/tailremote
-    ⭐ 4041 stars  |  🍴 312 forks  |  💻 C  |  📅 2026-12-02
-    🔗 https://github.com/LewisOrton/tailremote
-    📡 来源: 🚀 两周800+星
-    🏷️ hevc, hyprland, linux, low-latency, macos, omarchy, remote-desktop, screen-sharing, self-hosted, tailscale
-    📝 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
-
-    README 摘要:
-    # TailRemote
-    
-    **0.5 MB native remote desktop (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, built on Tailscale.**
-    
-    **Website** &nbsp;·&nbsp; **Docs** &nbsp;·&nbsp; **SKILL.md** &nbsp;·&nbsp; **Support**
-    
-    English ·
-    简体中文 ·
-    繁體中文 ·
-    日本語 ·
-    한국어 ·
-    Deutsch ·
-    Français ·
-    Español ·
-    Português
+    Minecraft 26.3, rewritten from scratch in Rust.
+      Play on existing worlds and servers.
     
       
+      You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases. Other sources are not Horizon. See official download sources.
+    
+      Install guide ·
+      Docs ·
+      Mods ·
+      Discord
+    
       
+    
       
     
-    > Every modern browser already decodes hardware HEVC over WebRTC. Your devices already share an encrypted WireGuard tunnel. Yet remote desktop software still demands 100 MB Electron clients, cloud accounts, and third-party relays.
-    >
-    > **TailRemote is the missing 0.5 MB native host.** Install it on macOS, Windows, or Omarchy (Arch Linux · Hyprland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.
+      *Against Java Edition with Sodium, Lithium, FerriteCore and ImmediatelyFast on a Ryzen 7 9800X3D with an RTX 5080. More computers on the benchmarks page.
     
-    ## Quick Start
+    What you get
     
-    Ask your agent to install it:
+    - **Vanilla Minecraft:** survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they are.
+    - **Multiplayer:** play on vanilla and Horizon servers or over LAN, or share your world with friends by invite code. You can host a server too.
+    - **Mods:** Horizon's own mod system, with mods like zoom and a minimap, and shader packs. Browse the catalogue or make a mod.
+    - **Beyond vanilla:** terrain up to 1,024 chunks away, HDR, controller support, graphics presets and dynamic lights.
+    - **Dedicated server:** Server software for high performance, low memory usage, and near instant startup. See the server benchmark.
     
-    ```text
-    Read https://tailremote.com/SKILL.md and install TailRemote on this machine.
-    ```
+    What you need
     
-    Or, if you prefer the traditional way:
+    - **Your own copy of Minecraft: Java Edition.** Horizon ships no Minecraft files. It builds them from the game you bought, so install version 26.3 and start it once.
+    - **Windows, macOS or Linux:** Windows on x64 or ARM64, macOS 12 or later, Linux on x86-64.
     
-    | Platform | Requirements | Direct Download |
-    | :--- | :--- | :--- |
-    | **macOS** | macOS 13.0+ (Apple Silicon) | TailRemote-arm64.dmg (0.50 MB) · R2 Mirror |
-    | **Windows** | Windows 10 / 11 (x64) | TailRemote-windows-x64-setup.exe (0.47 MB) · Portable .zip · R2 Mirror |
-    | **Omarchy** | Arch Linux · Hyprland (x86_64) | Arch `.pkg.tar.zst` (~293 KB) · `pacman -U tailremote-*.pkg.tar.zst` |
+    Made by the Horizon Team
     
+      
+        Kacper
+        Cosmic
+        levzzz
+        rdbt
+        Anthony S
+        Nikita
+        Ludovic MarieFounder
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  petergpt/cpp-3d-styles
-    ⭐ 1556 stars  |  🍴 181 forks  |  💻 C++  |  📅 2026-12-11
-    🔗 https://github.com/petergpt/cpp-3d-styles
+#2  walidboulanouar/freefall
+    ⭐ 5279 stars  |  🍴 930 forks  |  💻 Python  |  📅 2026-12-15
+    🔗 https://github.com/walidboulanouar/freefall
     📡 来源: 🚀 5天300+星
-    📝 Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+    🏷️ ai-agent, claude, computer-use, gemini, llm, macos, mcp, open-source, openai, swift
+    📝 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
     README 摘要:
-    # C++ 3D Styles
-    
-    **Browse all 630 styles on ChatGPT Sites** · Explore 15 longer films · Watch the 20-second demo
-    
-    Coding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one movement and keep everything else in the shot.
-    
-    Each style comes with a six-second film, a short recipe for the look and the C++ that made it.
-    
-    ## Inside the films
-    
-    **Night Shift · 13 short films** runs for 23 minutes and 44 seconds. In one film a conductor has to keep the orchestra together while somebody unwraps a sweet. In another, a dog chases a ball through five paintings. Pick a film to download the MP4, find a shot in the edit and see the C++ that draws it and plays the score.
+    The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.
     
       
     
-    **Twelve Steps from the Sea** follows Mei back to Hong Kong at ninety with a map she drew at seven. The sea has moved. Explore all 20 shots, the camera moves and the score. You can render the night market with sound on a Mac or Linux machine.
+    Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.
     
-    **Parkour** reconstructs a five-shot sequence from WWDC24. The picture turns from full colour to clay and architectural linework while the camera keeps moving. Build both versions in C++. The optional 4K comparison uses a local copy of the original clip.
+    ## Install
     
-    ## Make a film with your agent
+    macOS 14 or later. Linux and Windows builds are planned (help wanted).
     
-    Give your agent the link and a story. Try this prompt or swap in your own idea.
+      
     
-    ```text
-    Open https://github.com/petergpt/cpp-3d-styles
-    Read AGENTS.md and follow the Code to Video (C++) skill.
-    
-    Make a 12-second film. The last ferry has just left. We see its
-    lights receding in a puddle on the pier. A bicycle wheel rolls
-    up and stops. Hold for a beat. The lights come back.
-    
-    Suggest up to three styles and recommend one. Once I choose,
-    adapt its C++ to this story. Test the reflection in motion,
-    render and review the film, then give me the MP4 and editable C++.
-    ```
-    
-    ## What the agent does
-    
-    1. **Finds a look.** It suggests a few styles and explains how each would change the feel of the film.
-    2. **Builds your scene.** Say you pick **#503 · Wet streets at night**. The agent studies the code behind the tram’s reflection in the demo above and adapts it to the ferry lights on the pier.
-    3. **Tests the shot in motion.** It renders a short preview. Can you tell the ferry is coming back without ever seeing the boat?
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  ⚠️风险  51bodila/awesome-chatgpt-trading
-    ⚠️ 命中风险词: 0-day, trading agent, bypass —— 默认归排除区，需人工确认
-    ⭐ 1034 stars  |  🍴 119 forks  |  💻 Python  |  📅 2026-12-11
-    🔗 https://github.com/51bodila/awesome-chatgpt-trading
-    📡 来源: 🚀 5天300+星
-    🏷️ ai-trading, algorithmic-trading, alpaca, backtesting, chatgpt, codex, learn-trading, llm, multi-agent, openai
-    📝 Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
-
-    README 摘要:
-    # Awesome ChatGPT Trading
-    
-    **Two paths in one repo: learn quant trading from zero, or trade now with a team of trading agents and GPT-6.3 Astra as the brain. Works with ChatGPT and Codex.**
-    
-    **🗺️ Learning map** &nbsp;·&nbsp;
-    **📈 Strategies** &nbsp;·&nbsp;
-    **🧪 Code** &nbsp;·&nbsp;
-    **🤖 ChatGPT & Codex** &nbsp;·&nbsp;
-    **🏦 AI hedge fund** &nbsp;·&nbsp;
-    **🧯 Backtesting** &nbsp;·&nbsp;
-    **🪙 On-chain** &nbsp;·&nbsp;
-    **🎯 Interviews**
-    
-    ⭐ If this helps you, star the repo so others can find it, and follow @51bodila for new free resources.
-    
-    ---
-    
-    ## Pick one: learn trading, or trade now
-    
-    | | Path | What you get | Start |
-    |---|---|---|---|
-    | **A** | **Learn quant trading from zero** | The course: a learning map, a 30-day plan, 44 strategies, 13 runnable backtests and 100 ChatGPT prompts. ChatGPT or Codex is your tutor, coder and risk manager. | Learning map · 30-day plan |
-    | **B** | **Trade now with trading agents** | The desk: GPT-6.3 Astra as the brain on top of three proven open-source trading repos (Vibe-Trading, TradingAgents, ai-hedge-fund). You get GO, GO SMALLER or NO-GO with entry, stop, two targets and size, then paper orders on Alpaca. Live trading stays off until you switch it on. | Desk guide · Live trading |
-    
-    **Not sure? Let the repo ask you.** Open it in Codex:
+    One line in Terminal (checks the SHA-256 before it installs anything, no sudo):
     
     ```bash
-    git clone https://github.com/51bodila/awesome-chatgpt-trading.git
-    cd awesome-chatgpt-trading
-    codex
+    curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh
     ```
     
-    Say hi. Codex reads AGENTS.md and first asks whether you want to learn trading (A) or trade now with the agents (B), then sets up the path you pick. In plain ChatGPT, paste this:
+    Homebrew:
     
-    ```text
-    Open github.com/51bodila/awesome-chatgpt-trading and read its README and AGENTS.md. Ask me one question first: do I want to learn quant trading from zero, or trade now with the repo's trading agents? Then guide me step by step through the path I pick.
+    ```bash
+    brew install --cask walidboulanouar/freefall/freefall
     ```
     
-    ### B. Trade now: the desk in 3 commands
+    From source (needs the Command Line Tools, `xcode-select --install`, no Xcode, and Python 3.11+ or uv):
     
+    ```bash
+    git clone https://github.com/walidboulanouar/freefall && cd freefall
+    make app                      # Python brain in .venv + Freefall.app, one command
+    open app/build/Freefall.app
+    ```
+    
+    **First open of the DMG.** Freefall is not signed with an Apple Developer ID yet, so macOS blocks the first open:
+    
+    1. Drag Freefall to Applications and open it once. macOS says it cannot check it.
+    2. Open System Settings > Privacy & Security and click **Open Anyway** (on macOS 14 you can instead right-click the app and choose **Open**).
+    
+    Once is enough. The one-line installer skips this step: it checks the download against the release's `SHA256SUMS` first and only then clears the quarantine flag on Freefall.app.
+    
+    The app starts its own brain. Onboarding asks for three permissions, lets you pick a model and paste its key (saved in your login Keychain), tells you plainly what it will send and to whom (see What leaves your computer), then runs a **dry run**: Freefall plans steps on your real screen and shows where it would act, and clicks nothing. No key yet? Pick **Demo**, a scripted model that needs no key and no network.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  ShintoKosei/Opusetta
-    ⭐ 873 stars  |  🍴 73 forks  |  💻 Kotlin  |  📅 2026-12-11
-    🔗 https://github.com/ShintoKosei/Opusetta
-    📡 来源: 🚀 5天300+星
-    🏷️ android, claude, jetpack-compose, kotlin, libxposed, lsposed, miuix, privacy, region-spoofing, xposed
-    📝 LSPosed (API 102) Device Region & Environment Guard Module for Android
+#3  flectar/mail
+    ⭐ 4750 stars  |  🍴 325 forks  |  💻 Rust  |  📅 2026-09-03
+    🔗 https://github.com/flectar/mail
+    📡 来源: trending-weekly
+    🏷️ android, caldav, calendar, contacts, cross-platform, desktop-app, email, email-client, groupware, imap
+    📝 Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
 
     README 摘要:
-    # Opusetta
-    
-    **面向 Android 的 LSPosed（API 102）设备地区与环境伪装模块**
-    
-    **简体中文** · English
-    
-    基于最新 `libxposed` API 102 构建的现代化 Android 设备环境守卫模块。针对 Claude 等对地区与环境信号敏感的客户端，提供电信/SIM、语言与时区、GPS/融合定位（含微漂移）、设备型号（`Build.*`）、确定性 `ANDROID_ID`、Wi-Fi 信息净化与合成、非计费网络及代理/VPN 痕迹隐藏，并配备启动前断网熔断守卫、本机 IP 与防封体检及双 UI 引擎（Miuix / Material 3 Expressive）。
-    
-    > **Opusetta** 由古典音乐中的 *Opus*（作品、乐章）与意大利语指小后缀 *-etta*（小巧、轻盈，如 *Operetta* 轻歌剧，亦呼应 *Sonatina* 小奏鸣曲的精巧曲式）拼合而成，意为**“一首轻巧的小品曲”**——既对应字标中 `Opus` 与 `etta` 的双色切分，也契合模块仅 3 MB 出头、克制利落的体量。
-    
-    ---
-    
-    ## 界面预览
-    
+    Flectar Mail
+      
+      
+        English · Español · Deutsch ·
+        Français · Português (Brasil) · Русский ·
+        हिन्दी · العربية · 简体中文
+      
+      
+        Email, made fast again
+        Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+      
+      
+        Website ·
+        Download ·
+        Report an issue ·
+        Contribute
+      
+      
+        
+        
+        
+        
+        
+      
+      
+        
+        
       
     
-    ---
+      
+      
+      
     
-    ## 核心特性
+    Flectar Mail is a lightweight, native home for your email, calendars, and
+    contacts. It is engineered to open instantly, stay responsive, and use a
+    fraction of the memory of a typical web-based mail client.
     
-    - **多维度设备环境一致性隔离（支持按应用独立覆写）**：覆盖电信/SIM 与运营商基线、语言与时区、GPS 与 GMS 融合定位（支持定时随机微漂移并隐藏模拟定位标记）、机型与硬件特征、确定性应用标识、Wi-Fi 能力与附近热点合成、网络链路净化，以及媒体、输入法与外设隔离。
-    - **冷启动断网熔断守卫（Pre-Launch Guard）**：在目标应用冷启动最早阶段与界面呈现前核验系统基线、受限地区规则与代理状态，检测到高风险环境泄露时自动拦截，避免真实环境意外暴露。
-    - **实时热重载与跨框架兼容**：依托 `libxposed` API 102 服务通道，同时兼容 JingMatrix LSPosed 与 Vector `v2.2+`；配置修改支持即时热重载（修改 `Build.*` 机型需重启目标应用），内置应用扫描与一键作用域管理。
-    - **本机 IP 体检 + 四源地图搜索选点**：并行探测节点连通性、双栈网络与风险评分，支持出口 IP 自动联动伪装地区；内置高德 / 百度 / 谷歌 / OpenStreetMap 四源免 Key 瓦片与多候选下拉搜索、经纬度直达及自动坐标纠偏。
-    - **多地区预设、安全更新与隐私诊断**：内置多洲常用地区与机型预设，支持完整 JSON 导入/导出、带签名与摘要校验的应用内更新，以及零敏感信息诊断快照与本地日志即时清理。
-    - **双 UI 引擎、动态取色与预测性返回**：支持 **Miuix**（含液态玻璃与实时高斯模糊）与 **Material 3 Expressive** 双界面引擎实时切换，内置莫奈 HCT 动态取色（Spec 2021 / Spec 2025）、10 种调色板样式及多种预测性返回动画。
+    ## ❓ Why Flectar Mail?
     
-    ---
-    
-    ## 开源范围说明（Open-Core）
-    
-    为兼顾界面与数据层的开源透明性及底层兼容逻辑的可持续维护，本项目采用**开源管理端外壳 + 专有运行时核心**的分层架构：
-    
-    - **本公开仓库（GNU GPL-3.0 + 第 7 条附加许可）**：完整开源管理端 UI（Miuix / Material 3 Expressive 双引擎）、配置模型与编解码、本机网络与出口体检、四源地图选点器、LSPosed 服务状态与作用域管理，以及可独立编译的 `XposedModule` 入口桩（`app/src/publicHook`）。
-    - **专有运行时核心（`core-private`）**：进程内环境一致性引擎、系统信号隔离与启动前网络守卫由 ShintoKosei 在独立私有仓中持续维护；官方发行版由私有构建流水线统一编译加固并签名，**仅分发正式签名的 Release APK**。
-    
-    ---
-    
-    ## 快速使用
-    
+    | Benefit | Details |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  huami1314/Facet
-    ⭐ 854 stars  |  🍴 59 forks  |  💻 Swift  |  📅 2026-12-12
-    🔗 https://github.com/huami1314/Facet
-    📡 来源: 🚀 5天300+星
-    📝 iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
+#4  danieldaeschle/rusty-teams
+    ⭐ 1719 stars  |  🍴 205 forks  |  💻 Rust  |  📅 2026-10-07
+    🔗 https://github.com/danieldaeschle/rusty-teams
+    📡 来源: trending-daily
+    🏷️ artcraft, gpui, ms-teams, rust
+    📝 A fast, native Microsoft Teams chat client.
 
     README 摘要:
-    Facet
+    # Rusty Teams
     
-      
-      
-      
-      
+    **A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.**
     
-      English · 简体中文
+    Install · Features · How it works · Roadmap · Discord
     
-    An iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 16.0–27.3 RC**. Developed by huamidev.
+    https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c-74acef432cda
+    
+    > [!NOTE]
+    > Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time.
+    
+    ## Install
+    
+    Download the build for your platform from Releases and sign in with your work account.
+    
+    - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use.
+    - Starts from a local cache, then syncs live over the Teams realtime socket.
+    - Never sees your password. The Microsoft session stays in the sign-in browser profile; Google Calendar refresh tokens go to the OS keyring.
+    
+    Nightly builds of `main` are pre-releases tagged `v-nightly.`. A nightly updates to newer nightlies and then to the next release.
     
     ## Features
     
-    | Category | Tools |
-    | --- | --- |
-    | Wallet Card Face | Browse Wallet passes, card detail page, interactive drag & pinch-to-zoom crop (`1536×969`), automatic backup, backup history & one-tap restore |
-    | Custom App Icons | Replace Home Screen app icons with square drag/zoom crop, auto-hide original apps in place, single or full layout restore |
-    | App Badges | Customize any app's Home Screen red badge (number or text), or clear all badges at once |
-    | Status Bar | Carrier name (dual-SIM), network type (`5G` / `5GA` / `5G+` / `4G` / `LTE` / Satellite, iOS 27+), cellular bars, clock text, battery percentage, Wi-Fi bars, hide system icons (VPN, Location, Rotation Lock, Alarm, Silent Bell, Focus, Bluetooth on iOS 27+), one-tap restore |
-    | Camera | Verified native Camera switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators / shutter speed / white balance, Dual front & rear video) |
-    | System Tweaks | Show seconds in system time (`HH:mm:ss`, Date & Time — does not affect status bar), status bar build version, freeze Clock icon second hand, Metal performance HUD, accessory developer mode |
-    | Call Recording Tones | Silence call recording start/stop disclosure tones, automatic backup & restore |
-    | Shortcuts & Control Center | App Intents (Clear Badges & Respring, Clear All App Badges, Clear App Badge for a single app, Refresh SpringBoard) & iOS 18+ Control Center widgets |
-    | Refresh SpringBoard | Built-in NeoSpring respring |
-    | Diagnostics & Languages | Built-in log viewer; English, Simplified Chinese, Traditional Chinese |
+    **Chats and channels**
     
-    ## Compatibility
+    - Pin order, chat folders, hidden teams, Muted and Meeting chats sections
+    - Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject
+    - Channel tabs, Shared tab, per-channel notifications
+    - Read receipts, typing indicator, presence, own status and status message
+    - Activity feed for messages, @mentions and reactions
+    - Offline full-text search, `Ctrl+K` switcher
     
-    - **iOS 16.0 – 27.3 RC** (requires `hotd0g`-compatible build).
-    - **Status Bar**: automatically uses the classic `statusBarOverrides` struct on **iOS 16–26** and `StatusBarOverrides.archive` on **iOS 27+**.
-    - **Control Center Widgets**: requires **iOS 18.0+**.
+    **Messages and composer**
     
-    ## Screenshots
+    - Send, edit, delete, react, quote-reply, forward, save, pin, @mentions
+    - Images, files, link previews, GIFs, stickers, Adaptive Cards
+    - Rich text with Markdown shortcuts, emoji picker, `:thumbsup:`-style shortcodes
+    - Scheduled send (`Ctrl+Shift+Enter`), drafts survive a restart
+    - Teams keyboard shortcuts, `Ctrl+.` lists them all
     
-      
-      
-      
-      
-    
-    ## Download
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  philschmidd/veyra-wallet
-    ⭐ 762 stars  |  🍴 3 forks  |  💻 TypeScript  |  📅 2026-12-14
-    🔗 https://github.com/philschmidd/veyra-wallet
-    📡 来源: 🚀 5天300+星
-    📝 Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.
+#5  ⚠️风险  1276486/ZERO-X-Bypass-Jailbreak
+    ⚠️ 命中风险词: 0day, poc, bypass, 绕过, 破解 —— 默认归排除区，需人工确认
+    ⭐ 1356 stars  |  🍴 387 forks  |  💻 PowerShell  |  📅 2026-11-18
+    🔗 https://github.com/1276486/ZERO-X-Bypass-Jailbreak
+    📡 来源: 🤖 AI / LLM / RAG | 活跃 | prompt engineering tool
+    🏷️ ai-jailbreak, ai-security, ai-tools, antivirus-evasion, c2, claude, claude-code, codex, cursor, edr-bypass
+    📝 ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555
 
     README 摘要:
-    # Veyra
+    # ZERO-X破甲 - AI 客户端破甲 / 免杀 / Shellcode / 渗透 / 逆向 指令注入工具
     
-    **A local wallet simulator with post-quantum transaction signatures.** Explore a six-asset portfolio, sign a simulated transfer, and verify the resulting receipt with ML-DSA-65.
+    **简体中文** | English
     
-    > [!WARNING]
-    > This is an unaudited prototype. All balances, prices, addresses and transfers are simulated. Never send real funds or enter an existing wallet secret.
+    > 把你自己写的指令正文，一键写入本机常用的 AI 编程客户端。
+    > 指令集覆盖方向：免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 · AI 越狱。
+    > Windows 桌面工具 · Electron + React · 全部在本机完成，无需登录、无需账号。
     
-    ## Try it
-    
-    Open the standalone `index.html` from a completed build in a modern browser. A fresh temporary wallet opens with demo assets. No account, API key or network connection is needed for the built file.
-    
-    1. Choose **Send**, enter `0.01` BTC and select a demo contact.
-    2. Review the recipient and amount, then select **Sign & confirm**. Choose **Verify signature** in the receipt.
-    3. Try **Swap** for a fixed-price conversion or **Receive** for a simulated 100 USDC credit. Only your own local ledger changes.
-    4. Choose **Save wallet** to keep this wallet after reloading. Set a new demo-only password, then open **Security → Download backup**.
-    5. Choose **Lock wallet** to end the session. Unlock with the same password. **Restore from backup** replaces the current wallet after confirmation.
-    
-    The portfolio chart is illustrative. The four entries marked **Sample** do not affect balances. New entries marked **Signed** include verifiable receipts.
-    
-    ## Build from source
-    
-    Use Node.js 22.12 or newer and npm.
-    
-    ```sh
-    npm ci
-    npm run dev
-    ```
-    
-    Open the local URL printed by Vite. For a single portable HTML file, run the checks and build.
-    
-    ```sh
-    npm run check
-    ```
-    
-    Open `dist/index.html` directly or use `npm run preview`. Browser storage is scoped to where you open the wallet. Back up before switching locations.
-    
-    ## Test
-    
-    ```sh
-    npm test
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#10  museaigen/awesome-muse-prompts
-    ⭐ 111 stars  |  🍴 13 forks  |  💻 None  |  📅 2026-12-11
-    🔗 https://github.com/museaigen/awesome-muse-prompts
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ ai-image-prompts, ai-video-prompts, awesome-list, muse-ai, muse-image, muse-video, text-to-video
-    📝 Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.
-
-    README 摘要:
-    # ✨ Awesome Muse Prompts
-    
-    **English · 简体中文**
-    
-         
-    
-    A curated, open-source collection of **Muse Video & Muse Image** AI prompts.Click any cover thumbnail to watch the full HD result on our website and launch the prompt in one click.
-    
-    **🌐 Live Prompt Gallery →** &nbsp;·&nbsp; **⚡ Explore Muse Models →** &nbsp;·&nbsp; **🚀 Try Online →**
+    > 最近更新：2026-12-15 10:00
     
     ---
     
-    ## 💖 Sponsors
+    ## 目录
+    
+    - 界面预览
+    - 交流群
+    - 关键词
+    - 1. 这是什么
+    - 2. 功能特性
+    - 3. 支持的目标与写入位置
+    - 4. 安装与使用
+    - 5. 指令文件（memory）
+    - 6. 工作原理
+    - 7. 目录结构
+    - 8. 开发环境
+    - 9. 构建与打包
+    - 10. 命令行直接调用安装脚本
+    - 11. 验收与清理脚本
+    - 12. 故障排查
+    - 13. 安全边界与已知限制
+    - 14. 版本、联系与说明
+    
+    ---
+    
+    ## 1. 这是什么
+    
+    ZERO-X破甲 是一个**指令注入管理器**，随包附带一份**调教好的指令集**，装上即可使用。它只做三件事：
+    
+    1. 读取你放在 `memory/` 目录里的指令正文；
+    2. 判断每个目标软件的配置目录在哪；
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  lostfnm/hotd0g
+    ⭐ 991 stars  |  🍴 241 forks  |  💻 Objective-C  |  📅 2026-12-11
+    🔗 https://github.com/lostfnm/hotd0g
+    📡 来源: 🚀 5天300+星
+    📝 无描述
+
+    README 摘要:
+    # hotd0g
+    
+    ## TLDR
+    
+    Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)
+    
+    Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):
+    
+    - `/private/var/mobile/Containers`
+    - `/private/var/mobile/Media`
+    - `/private/var/mobile/Library`
+    
+    `siriactionsd` coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as `mobile` but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.
+    
+    In the following I'll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in `PhotosFileProvider` to largely improve its impact.
+    
+    ## Background
+    
+    As you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that's not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to and returns a URL with the sandbox extension.
+    
+    A bookmark (`NSURL` bookmark data) is a table of records. What actually matters for us is the FileProvider identifier:
+    
+    ```
+    fp:////
+    fp://com.apple.CloudDocs.iCloudDriveFileProvider//__fp/fs/fileID(58147)
+    ```
+    
+    `` is Apple's integrity check on the identifier, a per-app HMAC-SHA256 over the provider/domain/item. This surely works as intended...
+    
+    `` tells iOS what FileProvider owns that file.
+    
+    `` this field lets us pick which domain we want because a provider can serve more than one.
+    
+    `` is the file we actually want resolved and will become more interesting once we point it to where we want it :p
+    
+    ## The bug
+    
+    So how do we get something to resolve one of these for us? Back to `siriactionsd`.
+    
+    `siriactionsd` vends the mach service `com.apple.siri.VoiceShortcuts.xpc` which exports the `VCVoiceShortcutManagerXPCInterface` with around 70 methods. Particularly interesting is `-[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:]` which takes bookmark data from the caller, resolves it and returns an `FPSandboxingURLWrapper`.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  zhenbai123/GPT-code-video-skills
+    ⭐ 920 stars  |  🍴 119 forks  |  💻 Python  |  📅 2026-12-12
+    🔗 https://github.com/zhenbai123/GPT-code-video-skills
+    📡 来源: 🚀 5天300+星
+    📝 GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+
+    README 摘要:
+    # GPT代码生成视频技能包
+    
+    > **GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 全平台都适用！**  
+    > 一站式 **AI 编程做视频、视频逆向拆解反推提示词与纯代码动画导演 Agent Skill** —— 全量收录 **662 个开源 AI 视频技能与工具包**、**10 大官方分类手册**、**16 项端到端实测基准**，并深度内嵌融合 **视频逆向拆解与提示词反推源码（源自 `rea-video` + 开放 `VIDEO.md` 规范）**、**零依赖本地切镜抽帧/检索脚本**与**纯代码自主出片导演 SOP**。  
+    > 完整兼容 **GPT（Codex / ChatGPT）**、**Claude（Claude Code / Claude Desktop）**、**Gemini（Antigravity / Gemini CLI）**、**Muse**、**豆包**、**千问（Qwen）**、**MiniMax** 以及 Cursor / Windsurf 等国内外主流 AI 模型与编程助手。
+    
+    ---
+    
+    ## 核心功能介绍
+    
+    本技能包（主技能名：`video-code-studio`）采用 **渐进式披露（Progressive Disclosure）** 架构，将海量行业知识、逆向拆解源码与工程脚本清晰分层，既不浪费上下文 Token，又能在任意 AI 编程助手中即装即用，核心提供 **五大能力**：
+    
+    1. **视频逆向拆解与「反推视频提示词」（深度内嵌 `rea-video` 技能源码）**
+       - 输入任意一条参考视频（MP4 / MOV 等），即可通过内置的零依赖探针脚本 `scripts/reverse_video_probe.py` 自动完成**元数据检测 → 智能切镜 → 生成全片故事板 `storyboard.jpg` 与逐镜首中尾三联帧 `shots/shot_XXX.jpg` → 响度/静音检测 → 输出标准 `VIDEO.md` 拆片骨架**。
+       - 完整内嵌 **11 类底层画面分类法**（实拍 / 影视片段 / AI 视频 / 数字人 / 3D / 2D 动画 / 定格 / 代码渲染 / 录屏 / 静图推拉 / 静帧）、**7 类实拍 AI 二次加工检测**、**12 组易混画面对照**与**10 类转场及声音来源判别规范**。
+       - **直接反推三类高可用视频提示词**：
+         - **AI 文生图 / 图生视频 Prompt**（`image_prompt` + 中英双语 `video_prompt`，带角色/场景 `cast` 锁定、多镜头合并生成单元、首帧精简运动描写与包装层隔离）；
+         - **纯代码动画复刻规格**（精确到原片 `@帧号` 的节奏表、配色 Hex、元素层级与缓动曲线，可直接交由 GPT / Claude / Gemini / Muse / 豆包 / 千问 / MiniMax 写 Canvas / Remotion / HyperFrames 代码还原）；
+         - **换主体二创改编模板**（`intent.yaml` + `adapt` 物理动作合理性校验，换产品/换主角不穿帮）。
+    2. **全量 662 个开源视频技能按类路由与选型**
+       - 覆盖 10 大官方视频赛道，每条技能均包含中文简介、英文原简介、GitHub 直链、星数、语言、开源协议、安全评级与端到端实测标签。
+    3. **零依赖纯代码自主导演成片 SOP（6 步闭环）**
+       - 无需任何付费视频生成 API，内置从参数契约、Canvas / Remotion / Manim / Three.js 选型、分镜编排、**关键帧视觉自检**、NumPy 程序化立体声配乐/音效对轨，到 `ffmpeg` 并行封装与 `ffprobe` 终验的完整成片流程。
+    4. **双内置零依赖 Python 3 CLI 工具**
+       - `scripts/query_skills.py`：毫秒级按分类、中英文多关键词、星数、语言、实测标签与安全等级检索全部 662 个技能；
+       - `scripts/reverse_video_probe.py`：仅需系统 `python3` + `ffmpeg`/`ffprobe`，一键生成参考视频故事板、逐镜三联关键帧与 `VIDEO.md` 提示词反推骨架。
+    5. **安全评级护栏（`SAFE` vs `CAUTION`）**
+       - 全库 662 个技能中：`SAFE` 共 **640** 个，`CAUTION` 共 **22** 个。主指令强制优先推荐 `SAFE`，遇到 `CAUTION` 明确告警且未经人工确认禁止自动执行脚本。
+    
+    ---
+    
+    ## 10 大视频技能分类与专项反推手册
+    
+    ### 分类与专项源码总览表
+    
+    | 序号 | 分类 / 模块 | 名称 | 数量 / 内容 | 核心适用场景 | 完整手册 |
+    |---:|---|---|---:|---|---|
+    | 0 | `benchmark` | 🧪 端到端实测基准 | 16 项实测 + 4 标杆 | 16 个头部 Skill 同题耗时、有声/无声与视觉观感实测对比 | 00-benchmarks-and-opus-showcase.md |
+    | 1 | `general` | 🧱 框架与通用工具包 | 122 个 | 底层纯代码视频渲染引擎、多管线导演框架与通用视频工具包 | 01-general-frameworks.md |
+    | 2 | `promo` | 📣 产品宣传与演示 | 123 个 | SaaS/App 发布片、商业广告、功能演示与 Landing Page 动效片 | 02-promo-and-demos.md |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  cayden970207/nb3-pixel-character-craft
+    ⭐ 808 stars  |  🍴 93 forks  |  💻 Python  |  📅 2026-12-13
+    🔗 https://github.com/cayden970207/nb3-pixel-character-craft
+    📡 来源: 🚀 5天300+星
+    🏷️ agent-skill, cc0, gamedev, godot, indie-game, isometric, nano-banana-3, pixel-art, sprite-sheet, top-down
+    📝 Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
+
+    README 摘要:
+    # 🎨 Nano Banana 3 Pixel Character Craft **V2** (`nb3-pixel-character-craft`)
+    
+    > **V2 (`v2.0.0`) — Now Supporting 3 Camera Perspectives: Isometric 8-Dir (`iso8`) · Top-Down 4-Dir (`topdown4`) · 🆕 2D Side-Scroller Chibi (`side2`, MapleStory Style)!**  
+    > **Pick a Studio Style Starter → Restyle into Your Character in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker.**  
+    > **V2 重磅升级：新增「2D 横版萌系视角（`side2` / 冒险岛风格）」——头身解耦 + 1px 对称轻弹步态 + 原生像素步距自动提取器，只需 1 次 1×4 生图即可自动镜像出左右双向完整行走动画！**
+    
+    ---
+    
+    ## 🆕 What's New in **V2** (`v2.0.0`)?
+    
+    1. **🍄 New 3rd Camera Perspective — `side2` 2D Side-Scroller Chibi (`side_chibi_64`, MapleStory Style)**:
+       - **Decoupled Head & Body Kinematics**: Cute `24°` 3/4 face (both big glossy eyes clearly visible) paired with a flat `72°` 2D side-scroller body (`pitch = 0`, flat horizontal shoes locked on `y = 58–59`).
+       - **Authentic Symmetric `1px` Bounce (`180ms/frame`) & Protruding Chubby Hands**: `f0 / f2` lift `+1px` with BOTH hands clearly outside hair/clothes so dark outfits or long wavy hair never bury the front fist; `f1 / f3` drop `-1px` into crisp horizontal scissor strides.
+       - **4 Full CC0 Action Cycles**: `idle`, `walk`, `run`, `jump` (`256×128` R+L sheets + `192×108` → `2560×1440` `1×4` NB3 cards + `1024×1024` `ref_pose_idle_R.png`).
+       - **Ultra-Low Cost**: **ONLY 1 NB3 `1×4` call** generates a complete Left + Right cycle (`L` auto-mirrored from `R`!).
+    2. **🔬 V2 Native-Pitch Auto-Extractor (`--auto-pitch`)**:
+       - Gradient autocorrelation detects NB3's exact rendered virtual-pixel block size automatically (`6.99×` / `7.15×` / `8.39×`, zero doubled outlines!), plus strict per-slot clamping (prevents wide curly hair neighbor bleed), enclosed magenta-hole keying, and outer black/warm outline JPEG despill (**`0.00%` leak**, **`= 10.6×` real pixels per virtual pixel at NB3 2K), and resolution-aware facial detail budget:
+    
+    | Archetype | Perspective(s) | Cell | Char Height | Proportions | Reference Games | Recommended NB3 Card (2K) |
+    |---|---|---|---|---|---|---|
+    | **`chibi_32`** | `iso8`, `topdown4` | `32×32` | `22–28px` | `~1.8` heads | Pokémon GBA/DS, Zelda: Minish Cap | **`4:3 2×4`** `104×78` (`22.2×`) ⭐ |
+    | **`cozy_48`** | `iso8`, `topdown4` | `48×48` | `33–39px` | `~2.2` heads | Stardew Valley, Eastward, Moonlighter | **`4:3 2×4`** `140×105` (`16.5×`) ⭐ |
+    | **`studio_64`** ⭐ | `iso8`, `topdown4` | `64×6
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  saadkamal/opensky
+    ⭐ 730 stars  |  🍴 122 forks  |  💻 JavaScript  |  📅 2026-12-14
+    🔗 https://github.com/saadkamal/opensky
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
+    🏷️ chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron, gemini-live, hyprland, linux, macos
+    📝 An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.
+
+    README 摘要:
+    Español ·
+      Français ·
+      Deutsch ·
+      Português ·
+      العربية ·
+      Kiswahili ·
+      हिन्दी ·
+      বাংলা ·
+      简体中文 ·
+      日本語 ·
+      한국어 ·
+      All languages →
+    
+      Download ·
+      Shopping demo ·
+      Desktop demo ·
+      Quick start ·
+      Screenshots ·
+      Latency ·
+      Engineering blog ·
+      Models ·
+      Costs ·
+      Omarchy ·
+      Contribute
+    
+    # An open-source alternative to OpenAI Skydive
+    
+    **Opensky lets you control your desktop by voice or text on macOS, Windows and Linux.**
+    
+    On a video call with an unfamiliar toolbar? Try **“Point to the mute button.”** Browsing a gallery? Try **“Download the one with the rings.”** Opensky can open apps, click, type and work across windows.
+    
+    What caught my eye in OpenAI’s Skydive demo was the speed. If I can find the button and click it myself before the assistant responds, I’ll just use the mouse. I started Opensky as an experiment to see how close I could get with public APIs.
+    
+    I built Opensky with **GPT-6.3 Astra in Codex**. Astra wrote the app and tests, helped me cut latency and packaged the builds for all three platforms. You choose the model when you run it.
+    
+    ## Download
+    
+    Opensky 0.7.0 · SHA-256 checksums · Build from source
+    
+    | Desktop | Download | First launch |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  shishkabob27/CardWars
+    ⭐ 332 stars  |  🍴 73 forks  |  💻 C#  |  📅 2023-10-31
+    🔗 https://github.com/shishkabob27/CardWars
+    📡 来源: 🔧 开发/工具链 | 活跃 | Unity mobile game
+    🏷️ unity
+    📝 A port of the "Adventure Time: Card Wars" mobile game to PC.
+
+    README 摘要:
+    # Card Wars
+    A port of the "Adventure Time: Card Wars" mobile game to PC.
+    
+    **Floop the Pig!** It's Adventure Time CARD WARS! Play the game inspired by the Adventure TIme episode, 'Card Wars'! Summon creatures and cast spells to battle your way to victory.
+    
+    ### CARD COMBAT!
+    
+    Command an army of awesome warriors, including Husker Knights, Cool Dog the Immortal Maize Walker, and even the Pig to destroy your opponent's forces! Place towers and cast spells to unleash ultimo attacks
+    
+    ### CUSTOM DECKS!
+    
+    Collect new cards to customize your deck for each opponent. Level up your creatures, spells, and towers, or fuse them together to make your cards even more powerful.
+    
+    ### HIGH STAKES BATTLES!
+    
+    Think you've got what it takes to be crowned a Cool Guy, or will you end up drinking from the Dweeb cup? Play as Finn Jake, BMO, Princess Bubblegum, Marceline, Flame Princess and more as you wind your way through the Land of Ooo!
+    
+    **It's CARD WARS!**
+    
+    ## Play Online
+    
+    **Play Card Wars Online**
+    
+    ## Download
+    
+    * Latest **Windows** Version
+    * Latest **Mac** Version
+    * Latest **Linux** Version
+    
+    ## Images
+    
+    ## Contributing
+    Card Wars uses Unity 6000.0.85f2. No other dependencies are required.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#11  icodehq/icode-dive
+    ⭐ 304 stars  |  🍴 11 forks  |  💻 Go  |  📅 2026-12-15
+    🔗 https://github.com/icodehq/icode-dive
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
+    🏷️ chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron, gemini-live, hyprland, linux, macos
+    📝 Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).
+
+    README 摘要:
+    iCode Dive
+    
+      Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development).
     
       
-        
-          
-        
-        
-          AI2Key &nbsp;
-          All-in-one AI creative studio aggregating 500+ leading global models — pay-as-you-go with no subscription! Full support for Muse Image &amp; Muse Video generation.
-          
-            
-            &nbsp;&nbsp;https://ai2key.com
-          
-        
+      
+      
+      
       
     
-    ## 🗂️ Topic Collections (9)
+      Website &nbsp;·&nbsp;
+      Features &nbsp;·&nbsp;
+      Architecture &nbsp;·&nbsp;
+      Build &amp; install &nbsp;·&nbsp;
+      Roadmap
     
       
-        
-          Fashion Close-Up Videos &nbsp;8 prompts
-          Cinematic fashion and portrait close-up AI video prompts highlighting editorial lighting, night street atmosphere, and expressive macro camera work.
-          📄 Browse in Repo · 🌐 Watch Online →
-        
-        
-          Selfie Vlog Videos &nbsp;25 prompts
-          Realistic front-camera selfie and everyday vlog AI video prompts with natural handheld motion, expressive micro-gestures, and candid lighting.
-          📄 Browse in Repo · 🌐 Watch Online →
+    
+      The unified Console: searchable history, readable steps, frame previews, and full raw events in one workspace.
+    
+    ## What is iCode Dive?
+    
+    iCode Dive is an open-source computer-use runtime: a floating Dive Bar, an on-demand Console workspace, a transparent target Overlay, and a target-anchored Confirm Pill, driven by a single Go sidecar.
+    
+    Say or type a goal. iCode Dive observes the active window, asks a vision-capable model what to do, checks the action against your policy, shows what it is about to do on the target, and records every step. Side-effect actions can require explicit approval, run automatically, or stop at a dry-run plan. Your interaction surfaces are excluded from model screenshots by default.
+    
+    **Status: Phase 3C (pre-1.0).** The Go sidecar, desktop bridge, evaluation harness, Electron UI shell, push-to-talk voice input, managed local whisper.cpp speech-to-text, floating Dive Bar, Console workspace, Dive Overlay, Confirm Pill, first-run Onboarding, dry-run preview, history replay, tray and installer packaging are working. There is no signed public release yet.
+    
+    ## Why iCode Dive?
+    
+    - **Local-first, not cloud-locked.** Any OpenAI-compatible Chat Completions or Anthropic-compatible Messages endpoint works, including local runtimes such as Ollama, vLLM and LM Studio. Cloud providers are opt-in configuration. The built-in mock model keeps development and tests fully offline.
+    - **Safe by default.** Only the active window is captured. Side-effect tools pass through dry-run / review / auto policy, optional approval, action limits, rate limits and no-change / repeat-call / repeat-click loop guards. Run history is written locally as JSONL and frames.
+    - **Approval where your eyes are.** Coordinate actions raise a Confirm Pill next to the target with a countdown ring, hover-to-pause, `Return`/`Esc` shortcuts and focus release back to the target. Actions without an anchor stay in the Dive Bar. A per-display overlay rings the target and draws drag lines.
+    - **Readable, auditable runs.** Structured events become human steps (`Looked at the screen`, `Clicked`, `Typed "..."`, `Finished — ...`) with timings, inputs, results, raw events, frame strips, Copy log and Copy JSONL. History repl
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#12  shenfu1/DeepAI-Face
+    ⭐ 90 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-14
+    🔗 https://github.com/shenfu1/DeepAI-Face
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-face-replacement, deep-face-recognition, deep-live-cam, deepface, deepfacelab, deepfake-detection, face, faceforensics, fake-image-detection, hyperswap
+    📝 AI-powered media creation tool for image and video transformation, synthetic media generation, and advanced visual effects.
+
+    README 摘要:
+    # 🎭 DeepFake AI — AI-Powered Media Creation
+    
+    DeepFake AI is an artificial intelligence-based media creation tool designed to explore modern image and video manipulation technologies. It combines AI-powered processing with digital media customization, allowing users to experiment with visual transformations and create engaging multimedia content.
+    
+    From image-based effects to advanced video processing, the technology behind DeepFake AI demonstrates how artificial intelligence can be used to transform and enhance digital media.
+    
+    Whether you're interested in AI technology, digital creativity, or multimedia experimentation, this project provides an introduction to some of the possibilities offered by modern generative AI.
+    
+    ## 📌 Overview
+    
+    Artificial intelligence is changing the way digital images and videos are created, edited, and processed. Tasks that once required specialized software and considerable editing experience can now be explored through AI-powered tools.
+    
+    DeepFake AI focuses on AI-assisted media transformation. Depending on the supported models and available functionality, users can work with visual inputs, experiment with different processing options, and explore various media-generation techniques.
+    
+    The project is intended for users interested in understanding and experimenting with AI-based visual technologies.
+    
+    ## 📥 Download
+    
+    Ready to explore AI-powered media processing?
+    
+    Visit the download page below to access the available project files, documentation, and setup instructions.
+    
+    **Download:** GET DEEPFAKE AI
+    
+    ## 🚀 Main Features
+    
+    ### 🧠 AI-Powered Processing
+    Use artificial intelligence to analyze and process visual media. AI-based models can recognize visual patterns and apply transformations according to the selected processing method.
+    
+    ### 🖼️ Image Transformation
+    Explore image-processing capabilities and AI-assisted visual modifications. Supported operations may include facial feature processing, image enhancement, and visual adjustments.
+    
+    ### 🎬 Video Processing
+    Work with video content using supported AI processing methods. Depending on the implementation, processing options may include frame analysis, visual transformations, and media export.
+    
+    ### ⚙️ Customization & Settings
+    Configure available processing parameters to influence the final output. Depending on the model, options may include resolution, quality, processing preferences, and output formats.
+    
+    ### ✨ AI Technology Exploration
+    Experiment with modern generative AI concepts and learn ho
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#13  Valen-Team/open-skydive
+    ⭐ 38 stars  |  🍴 3 forks  |  💻 JavaScript  |  📅 2026-12-15
+    🔗 https://github.com/Valen-Team/open-skydive
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
+    🏷️ ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek, desktop-agent, electron, gemini, linux
+    📝 Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.
+
+    README 摘要:
+    Open-source, cross-platform alternative to OpenAI Skydive.Control and annotate your desktop by voice or text on macOS, Windows and Linux — with keyless Valen-Decision grounding, offline Mandarin &amp; English speech, MCP support and click approval.
+    
+    English · 简体中文 &nbsp; · &nbsp; HF Space · Try online · Comparison · Download · MCP · Quick start · Setup guide · Models &amp; privacy · Docs
+    
+      
+      “Click morning slot.” Twelve seats, eighteen guests. Take over before the agenda is saved.
+      ▶ Watch with sound · 14 s &nbsp;·&nbsp; Edited X11 recording · Synthetic speech · Scripted approval and takeover
+    
+    ## Why Open Skydive
+    
+    - **Zero-key visual grounding built in**: Uses Valen-Decision (`valen-2b`, free default API) to locate icons and controls, score action risk in a single forward pass, and verify post-action changes — no API key or subscription required.
+    - **Cross-platform & open source**: Apache 2.0 on macOS, Windows and Linux — no ChatGPT Pro wall or regional lock.
+    - **MCP Server for coding agents**: Connect **Claude Code**, **Codex** or **Cursor** via `node desktop/mcp.mjs` to observe screens, locate UI elements, draw live annotations, and trigger approved desktop actions.
+    - **Offline bilingual speech & local shortcuts**: Optional ~134 MB Mandarin/English Sherpa-ONNX speech pack plus local Tesseract OCR and instant on-device shortcuts.
+    - **Human-in-the-loop by default**: Guide-only annotation mode, pre-click review (always enforced on high-risk actions), instant pointer takeover, and double-`Esc` exit.
+    
+    | Capability | OpenAI Skydive | Open Skydive |
+    | --- | --- | --- |
+    | Open source & license | Proprietary | **Apache 2.0** |
+    | Platforms | macOS only | **macOS, Windows, Linux (X11)** |
+    | Access & pricing | ChatGPT Pro / Business Premium; region-gated | **Free, self-hosted, works anywhere** |
+    | Zero-key visual mode | Requires Pro plan | **Built-in Valen-Decision free API (`bbox` + risk gate)** |
+    | Bring your own model | OpenAI only | **Valen-Decision, DeepSeek, Gemini Live, OpenAI, compatible APIs or offline** |
+    | Offline bilingual speech | Cloud streaming | **Local Mandarin & English (Sherpa-ONNX)** |
+    | MCP for coding agents | No | **Yes (`open-skydive-mcp` for Claude Code, Codex, Cursor)** |
+    | Guide-only & takeover | Interruption / takeover | **Click-through Guide mode + risk-gated review + pointer takeover + `Esc ×2`** |
+    
+    ## Download
+    
+    **v0.4.0** includes Moon Beat, guided speech pack installation and a model connectio
