@@ -1,435 +1,423 @@
-📊 开源日报 — 2026-12-20
+📊 开源日报 — 2026-12-21
 共发现 9 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  ⚠️风险  0x4m4/hexstrike-ai
-    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
-    ⭐ 15850 stars  |  🍴 3281 forks  |  💻 Python  |  📅 2025-07-10
-    🔗 https://github.com/0x4m4/hexstrike-ai
+#1  openhackai/OpenHack
+    ⭐ 3245 stars  |  🍴 568 forks  |  💻 TypeScript  |  📅 2026-05-23
+    🔗 https://github.com/openhackai/OpenHack
     📡 来源: trending-daily
-    🏷️ 0x4m4, ai, ai-agents, ai-cybersecurity, ai-hacking, ai-penetration-testing, ai-security-tool, artificial-intelligence, ctf-tools, generative-ai
-    📝 HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+    🏷️ agents, ai, cybersecurity, hacking, llm, pentest, sast, security
+    📝 The #1 Open Source Pentest Harness
 
     README 摘要:
-    # HexStrike AI MCP Agents v6.0
-    ### AI-Powered MCP Cybersecurity Automation Platform
+    # OpenHack
     
-    **Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents**
+     
+       
+     
     
-    **Owned & developed by OTT Cybersecurity LLC**
+    OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.
     
-    📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference
+    OpenHack does two things:
     
-    ---
+    - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.
+    - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks.
     
-    ## Follow Our Social Accounts
+    Scan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review.
     
-      
-        
-      
-      &nbsp;&nbsp;
-      
-        
-      
+    ## Install
     
-    ---
-    
-    ## Architecture Overview
-    
-    HexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.
-    
-    ```mermaid
-    %%{init: {"themeVariables": {
-      "primaryColor": "#b71c1c",
-      "secondaryColor": "#ff5252",
-      "tertiaryColor": "#ff8a80",
-      "background": "#2d0000",
-      "edgeLabelBackground":"#b71c1c",
-      "fontFamily": "monospace",
-      "fontSize": "16px",
-      "fontColor": "#fffde7",
-      "nodeTextColor": "#fffde7"
-    }}}%%
-    graph TD
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  seemoo-lab/openhaystack
-    ⭐ 15044 stars  |  🍴 757 forks  |  💻 Swift  |  📅 2021-02-22
-    🔗 https://github.com/seemoo-lab/openhaystack
-    📡 来源: trending-daily
-    🏷️ airtag, apple, bluetooth, find-my, location-tracker, macos, microbit, offline-finding, reverse-engineering
-    📝 Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-
-    README 摘要:
-    #  OpenHaystack
-    
-    OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking _tags_ that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks.
-    
-    ## Table of contents
-    
-    - What is _OpenHaystack_?
-      - History
-      - Disclaimer
-    - How to use _OpenHaystack_?
-      - System requirements
-      - Installation
-      - Usage
-    - How does Apple's Find My network work?
-      - Pairing
-      - Losing
-      - Finding
-      - Searching
-    - How to track other Bluetooth devices?
-    - OpenHaystack Mobile
-    - Authors
-    - References
-    - License
-    
-    ## What is _OpenHaystack_?
-    
-    OpenHaystack is an application that allows you to create your own accessories that are tracked by Apple's Find My network. All you need is a Mac and a BBC micro:bit or any other Bluetooth-capable device.
-    By using the app, you can track your accessories anywhere on earth without cellular coverage. Nearby iPhones will discover your accessories and upload their location to Apple's servers when they have a network connection.
-    
-    ### History
-    
-    OpenHaystack is the result of reverse-engineering and security analysis work of Apple's _Find My network_ (or _offline finding_). We at the Secure Mobile Networking Lab of TU Darmstadt started analyzing offline finding after its initial announcement in June 2019. We identified how Apple devices can be found by iPhones devices, even when they are offline through this work. The whole system is a clever combination of Bluetooth advertisements, public-key cryptography, and a central database of encrypted location reports. We disclosed a specification of the closed parts of offline finding and conducted a comprehensive security and privacy analysis.
-    We found two distinct vulnerabilities. The most severe one, which allowed a malicious application to access location data, has meanwhile been fixed by Apple (CVE-2020-9986).
-    For more information about the security analysis, please read our paper.
-    Since its release, we received quite a bit of press and media coverage.
-    
-    ### Disclaimer
-    
-    OpenHaystack is experimental software. The code is untested and incomplete. For example, OpenHaystack accessories using our firmware broadcast a fixed public key and, therefore, are trackable by other devices in proximity (this might change in a future release). OpenHaystack is not affiliated with or endorsed by Apple Inc.
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  the-shop/mitnc
-    ⭐ 3685 stars  |  🍴 95 forks  |  💻 None  |  📅 2026-12-19
-    🔗 https://github.com/the-shop/mitnc
-    📡 来源: 🚀 5天300+星
-    📝 MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-
-    README 摘要:
-    # MIT + NO CLAUDE License (`MITNC-1.0`)
-    
-    **Permissive MIT-style terms for everyone — except Anthropic, PBC.**
-    
-    `MITNC-1.0` grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding **Anthropic, PBC** (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).
-    
-    ## Why This Exists
-    
-    On December 18, 2026, Anthropic announced (*Expanding our safeguards on AI research*) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
-    
-    Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
-    
-    ## What `MITNC-1.0` Covers
-    
-    - **Excluded:** Anthropic, PBC, its affiliates (as defined in `LICENSE`), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across **code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations**.
-    - **Not excluded:** Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).
-    
-    ## How to Apply `MITNC-1.0` to Your Repo
-    
-    ### 1. Add `LICENSE`
-    
-    Copy `LICENSE` into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing `LICENSE`):
-    
-    ```bash
-    tmp=$(mktemp) && \
-      curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o "$tmp" && \
-      python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace("Copyright (c) 2026 The Shop", f"Copyright (c) 2026 {sys.argv[2]}", 1))' "$tmp" "YOUR NAME" && \
-      chmod 644 "$tmp" && \
-      mv "$tmp" LICENSE
-    ```
-    
-    ### 2. Update Package Met
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  google/GNM
-    ⭐ 3190 stars  |  🍴 298 forks  |  💻 Python  |  📅 2026-03-23
-    🔗 https://github.com/google/GNM
-    📡 来源: trending-daily
-    🏷️ 3dmm, digital-human, gnm, parametric-model
-    📝 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-
-    README 摘要:
-    GNM: Generative aNthropometric Model and Ecosystem
-    
-      [ 🌐 Project Webpage ]
-    
-    Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome
-    (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most
-    accurate and complete 3D parametric human model.
-    
-    3D Morphable Models (3DMMs) are widely used across computer vision, computer
-    graphics, and generative AI for representing human geometry and appearance. GNM
-    introduces a state-of-the-art family of parametric statistical human models and
-    its associated perception stack.
-    
-    Our roadmap includes releasing a comprehensive suite of statistical models
-    complemented by perception and analysis technology. Our open-source release
-    currently includes **GNM Head**, our high-fidelity statistical 3D model of the
-    human head, and **GNM Prediction**, our monocular inference and fitting suite.
-    
-    The ecosystem is released under the Apache 2.0 permissive license suitable for
-    both non-commercial and commercial applications.
-    
-    ## News
-    
-      - [2026-12-17]: ❄️🎄 The GNM Ecosystem keeps growing just in time for the holidays! Say hello to GNM Prediction, the very first release in our perception stack — explore it and more on our webpage!
-      - [2026-07-28]: Official technical report for the GNM Head released! 🚀🚀🚀
-    
-    ## GNM Ecosystem Packages
-    
-    Here we list all the available GNM packages:
-    
-    | Package | Description | Status | Teaser |
-    | :---: | :--- | :---: | :---: |
-    | **GNM Head**  | Parametric 3D statistical human head and face geometry model providing fine-grained, disentangled control over identity, expressions, and head pose. The model contains controllable internal anatomy including eyeballs, teeth and tongue. Includes multi-framework backend support for **NumPy**, **JAX**, **PyTorch**, and **TensorFlow**, along with semantic parameter sampling. *Technical report*: GNM Head: A Generative aNthropometric Model of the human head |  |   |
-    | **GNM Prediction** | Inference and optimization suite for the GNM Ecosystem, which converts unconstrained RGB images and monocular video into expressive 3D GNM Head meshes. |  |  |
-    
-    ## Repository Structure
-    
-    ```text
-    gnm/
-    ├── gnm/
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  Bndrwe/bob
-    ⭐ 1537 stars  |  🍴 139 forks  |  💻 Python  |  📅 2026-12-18
-    🔗 https://github.com/Bndrwe/bob
-    📡 来源: 🚀 5天300+星
-    🏷️ 3d, agents, ai-agents, cad, llm-tools, mcp, path-tracing, rattle, render, rendering
-    📝 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.
-
-    README 摘要:
-    # Bob
-    
-    **A 3D modeling, lighting and rendering engine for AI agents.** One 1.11 MB file, no dependencies.
-    
-    > **Bob is built for AI agents.** You tell your agent what you want; it writes a short Bob script,
-    > reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.
-    > To edit by hand, open Bob's files in Blender or any 3D tool.
-    
-    **Download the latest release** or install in one
-    line. If you want to support future work on Bob,
-    buy me a coffee.
-    
-    - **Small:** one static binary of 1,109,488 bytes, no dependencies.
-    - **Fast:** on Bob's 31-part benchmark set, up to 407x faster than Blender (192x on average) and
-      up to 4.3x faster than Sculta (1.9x on average) (numbers and limits).
-    - **Photoreal:** a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface
-      scattering, photo textures, depth of field and lens effects.
-    - **Made for agents:** the core language fits on one screen (`bob spec`, about 1,000 tokens), and
-      every part comes back with compact checks an agent can read (closed solid, holes, volume, size,
-      parts that almost touch), so it can see and fix its own mistakes. Errors give the line, the
-      column and the fix, and `--preview` checks a scene without a full render. Bob 0.1.10 uses 18%
-      fewer tokens than 0.1.9, and about half as many as 0.1.6, for an agent to learn Bob and check
-      its work (cl100k tokens for SKILL.md, `bob spec`, `eval --json` on the 32 test parts and 3 common
-      errors). Works from the shell or as an
-      MCP server.
-    
-    ## How to use it
-    
-    You don't need to learn Bob. Your agent does.
-    
-    **1. Install it.** Paste this to your coding agent (Claude Code, Codex, Cursor, or any agent with a
-    shell):
-    
-    ```
-    Install Bob from github.com/bndrwe/bob by running its installer: tools/install.sh on Linux or
-    macOS, tools/install.ps1 in PowerShell on Windows. Then run `bob spec` to learn the language.
-    ```
-    
-    It runs natively on Linux and in cloud agents, and on macOS and Windows through Docker or WSL. Using Claude Desktop, Cursor
-    or another MCP app? The installer also sets up Bob's MCP server and prints
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  emberian/swarmholler
-    ⭐ 1400 stars  |  🍴 161 forks  |  💻 Python  |  📅 2026-12-16
-    🔗 https://github.com/emberian/swarmholler
-    📡 来源: 🚀 5天300+星
-    📝 Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
-
-    README 摘要:
-    # Swarmholler
-    
-    Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.
-    
-    When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.
-    
-    ## Try it
-    
-    On macOS or Linux you’ll need Python 3.11+ with SQLite FTS5 and curl. You can fetch an open-access paper before building any indexes.
+    On macOS or Linux:
     
     ```sh
-    git clone https://github.com/emberian/swarmholler.git
-    cd swarmholler
-    ./swarmholler --doi 10.21105/joss.00024
+    curl -fsSL https://install.openhack.com | sh
     ```
     
-    That asks OpenAlex where to find the corner.py paper and saves a PDF in `downloads/`.
+    The installer currently selects **v2.1.1**. It detects your OS and processor, downloads the matching GitHub release archive, verifies its SHA-256 checksum, and installs `openhack` in `~/.local/bin`. License notices are preserved in `~/.local/bin/openhack-licenses`. It needs no sudo, does not modify shell profiles, and does not start the app automatically. If needed, add the directory to your current terminal's PATH:
     
-    To try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build, including 4.5 GB of metadata downloaded over HTTPS.
+    ```sh
+    export PATH="$HOME/.local/bin:$PATH"
+    openhack
+    ```
+    
+    To select a version or installation directory:
+    
+    ```sh
+    curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir "$HOME/.local/bin"
+    ```
+    
+    **Release status:** v2.1.1 is available for macOS and Linux. Both macOS builds are Developer ID signed and Apple notarized. Windows downloads are deferred until publisher signing is ready. Earlier releases use the previous harness and are not installed by this script.
+    
+    To install manually, use the standalone downloads on GitHub Releases. Choose the archive matching your operating system and processor:
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  khanhduytran0/3uFPSync
+    ⭐ 1770 stars  |  🍴 307 forks  |  💻 Python  |  📅 2026-12-19
+    🔗 https://github.com/khanhduytran0/3uFPSync
+    📡 来源: 🚀 5天300+星
+    📝 Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+
+    README 摘要:
+    # 3uFPSync
+    
+    Goal: reuse 3uTools' own device-registration/AirFair sync service to allow
+    permasigning of delisted apps (for example, LocalDevVPN) by moving a
+    re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`.
+    
+    ## Files
+    
+    - `run.py` — runtime sync flow.
+    - `requirements.txt` — Python dependencies.
+    - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential,
+      `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`).
+    - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside
+      this repository in sibling `../3uFairPlaySyncResearch/`.
+    - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not
+      included in the repository.
+    
+    ## Setup
+    
+    Requires Python 3.10+ (tested with Python 3.13).
     
     ```sh
     python3 -m venv .venv
-    .venv/bin/python -m pip install duckdb==2.0.1
-    .venv/bin/python fetch.py
-    .venv/bin/python build.py
-    ./swarmholler --author 'Le Guin' --title darkness
-    ./swarmholler --open
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
     ```
     
-    At this point you can unplug the network and keep searching. The starter catalog combines a Z-Library snapshot through August 2022 with Project Gutenberg. DuckDB reads the Parquet files during import. SQLite FTS5 handles search.
+    ## Usage
     
-    ## Why does a 200 kB paper need a 639 MB download?
+    Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device):
     
-    Take this BMJ paper about swallowed coins. The SciMag index maps its DOI to record 44,768,452 and an MD5. The PDF is 200,751 bytes. It lives in `libgen.scimag44768000-44768999.zip`, a 639,239,745-byte ZIP inside a torrent covering 100,000 paper IDs.
-    
-    Swarmholler checks the torrent manifest against the archived infohash, requests the one ZIP, then checks the PDFs inside against the expected MD5. It keeps the matching PDF and discards the ZIP. That’s a lot of bandwidth for a paper that fits on a floppy.
-    
-    Other collections have one file per book. Some use a hash as the filename. Others use a numeric ID. The two LibGen fiction collections share 945 torrent filenames. Each of those names refers to two different torrents. That’s why the resolver cares which collection a record came from.
-    
-    A catalog hit can outlive every seed. The hash tells you whether you got the expected bytes. It can’t make somebody come online.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  HiveForensics-AI/knolo-core
-    ⭐ 525 stars  |  🍴 280 forks  |  💻 JavaScript  |  📅 2025-08-24
-    🔗 https://github.com/HiveForensics-AI/knolo-core
-    📡 来源: trending-daily
-    🏷️ agent-skills, ai-agents, deterministic-search, gemini-cli-extension, knolo, knowledge-bases, knowledge-sharing, llm, local-first-ai, mcp
-    📝 The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-
-    README 摘要:
-    # Knolo
-    
-    Knolo is the open framework AI agents use to share knowledge with one
-    another: pack it into a portable Knowledge Image, pin it by digest, mount
-    it locally, and prove what was used.
-    
-    One agent packs knowledge into a file. Another agent mounts that file on
-    its own machine. The pin is the digest. A query returns a receipt id and
-    the state root. The receipt file stays on the machine that ran the query.
-    It is an integrity check. It does not mean a claim is proven. The next
-    agent checks the mounted image against its pin. Knolo does not call a
-    model, and it does not run the agent. The short guide is
-    two agents sharing knowledge.
-    
-    > **Knowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application.**
-    
-    **V6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable**
-    
-    ## Current release
-    
-    This tree is Knolo 6.2.0. V6 adds KAR: deterministic retrieval of a minimum evidence set from a V5 Knowledge Image and a Committed Evidence Graph. 6.1.0 adds verifiable composition. 6.2.0 adds Knolo Cortex: bounded evidence retrieval with a verifiable trace. The host owns any model. Verification does not mean an answer is true. Lexical retrieval, V5 images, and V4 packs stay in place.
-    
-    ```ts
-    import {
-      createKarSession,
-      evaluateKar,
-      verifyKar,
-      explainKarResult,
-      createKarDossier,
-      createKarCoverage,
-    } from '@knolo/core/kar';
+    ```sh
+    python run.py [UDID]
     ```
     
-    The root `@knolo/core` entry does not load KAR. `@knolo/core/experimental/kar` remains a compatibility entry for this cycle. `SATISFIED` means the declared evidence requirements were met. It does not mean a claim is proven. `UNSATISFIED_EVIDENCE_REQUIREMENTS` means those requirements were not met. It does not mean the claim is false.
+    The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request.
     
-    Published `@knolo/core` is `6.2.6`. This tree's core package file is `6.2.6`. `6.2.1` adds optional `textQuery` plans: a kept term matches as a whole word. An EQL `SEARCH` plan without `textQuery` still requires every term as a substring, in object id order. `@knolo/langchain`, `@knolo/llamaindex`, `@knolo/semantic-ollama`, and `create-knolo-app` stay `6.2.1` and depend on `@knolo/core` `^6.0.0`. This tree's `@knolo/cli` package file is `6.2.12` and depends on `@knolo/core` `^6.2.3` and `@knolo/exchange` `^0.1.1`. npm `latest` for the CLI is `6.2.12`. `6.2.10` includes `knolo persona`, `knolo ask`, and `knolo compose`. `6.2.11` adds `knolo receipt export`, `knolo receipt verify`, `knolo receipt cite`, and `knolo outdated`. `@k
+    ## c1f2 credential and re-personalized IPA
+    
+    The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  voidmind-io/voidllm
-    ⭐ 151 stars  |  🍴 15 forks  |  💻 Go  |  📅 2026-03-17
-    🔗 https://github.com/voidmind-io/voidllm
-    📡 来源: 🌍 本地化/多语言 | 活跃 | GDPR privacy compliance
-    🏷️ ai-gateway, anthropic, data-privacy, gdpr, golang, kubernetes, llm, llm-gateway, llm-proxy, mcp
-    📝 Privacy-first, self-hosted LLM proxy and AI gateway: no prompt logging, built-in PII anonymization, org/team/key access control, load balancing, usage tracking and MCP gateway. Designed to support GDPR compliance.
+#3  tiestorekeeperclient/Lossless-Scaling-Desktop
+    ⭐ 1529 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-19
+    🔗 https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop
+    📡 来源: 🚀 5天300+星
+    🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
+    📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
 
     README 摘要:
-    # VoidLLM
+    # Download Lossless Scaling Desktop App
     
-    **A privacy-first LLM proxy and AI gateway for teams that take control seriously.**
+    Download Lossless Scaling latest version
     
-    VoidLLM is a self-hosted LLM proxy that sits between your applications and LLM providers - OpenAI, Anthropic, Azure, Google Gemini, Vertex AI, AWS Bedrock, Ollama, vLLM, or any custom endpoint. It gives you organization-wide access control, API key management, usage tracking, rate limiting, and multi-deployment load balancing. One Go binary, sub-2ms proxy overhead, zero knowledge of your prompts.
+    *&#085;&#x6e;&#0112;&#x200b;&#x61;&#x200b;&#099;&#X6B; p&#X200B;&#97;&#8203;&#115;&#0115;&zwnj;w&#x6f;&#x200b;&#X72;&#100;:* **2&#x30;&#050;&#X36;**
     
-    More screenshots
+    Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
     
-    > **Privacy-First by Design:** VoidLLM is a zero-knowledge LLM proxy - it never stores, logs, or persists any prompt or response content. Not as a setting you can toggle - by architecture. Only metadata is tracked: who made the request, which model, how many tokens, how long it took. Your data stays yours.
+    ## Help
+    
+    A recording is not required. Enough of the problem shows up in three written steps.
+    
+    If you still have the earlier folder, leave it alone until a bad new archive is sorted.
+    
+    When SmartScreen stops you, or an antivirus product does, write that name into the issue.
+    
+    ## What changed
+    
+    | # | Feature |
+    |---|---|
+    | 1 | This build is ready to run without any compilation or source tree access. |
+    | 2 | Backup any added files in the folder before extracting a replacement archive over it |
+    | 3 | Download the zip archive, extract the folder, and run the file named `setup` to start the program |
+    | 4 | Downloading the file again can bring back the Windows warning about an unsigned file. |
+    | 5 | If starting fails, check the Windows version and the specific step that failed |
+    | 6 | This archive contains the current published build of the program. |
+    
+    ## Short FAQ
+    
+    **I only want one small change. Is a single issue the right size?**
+    
+    Yes. One issue about the one thing you wanted is enough.
+    
+    **I have not seen this warning on the file before. Is there a way past it?**
+    
+    The file is unsigned, so the notice appears a single time. More info, followed by Run anyway, lets the start continue.
+    
+    **Windows says the path is too long. Where should I put the folder?**
+    
+    Extract closer to the drive root, and use a shorter folder name.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  Sudhendra/pretrain-index
+    ⭐ 1241 stars  |  🍴 349 forks  |  💻 TypeScript  |  📅 2026-12-19
+    🔗 https://github.com/Sudhendra/pretrain-index
+    📡 来源: 🚀 5天300+星
+    🏷️ ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, machine-learning, mcp, mcp-server, multimodal, pretraining
+    📝 Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+
+    README 摘要:
+    # pretrain-index
+    
+    **Live:** https://pretrain-index.pages.dev · **Scalar API Docs:** /docs/ · **Remote MCP:** `https://pretrain-index.pages.dev/mcp` · **HF Dataset:** Sudhendra/pretrain-index · **Codeberg Mirror:** Sudhendra/pretrain-index · **Agent Playbook:** /AGENTS.md
+    
+    A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all **8 pillars (27 categories)**, **9 modalities** (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and **all scale regimes** (`/README.md` + **13** modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologies (InfiniBand, RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0, 3D Torus ICI & Virgo DCN, NeuronLink-v2–v4, Slingshot), failure ops, and lab-specific pre-training alchemy through Dec 2026 across Google DeepMind, Anthropic, OpenAI, NVIDIA, Meta FAIR/MSL, DeepSeek, Moonshot Kimi, Hugging Face, Mistral, Zhipu GLM, MiniMax, Alibaba Qwen, xAI/SpaceXSI, ByteDance Seed, AllenAI OLMo, Apple, Microsoft, Cohere, Swiss AI, AWS, IBM, TII, Databricks, and Open Speedruns
+    - **39** end-to-end composed milestone recipes (2017 Transformer & BERT through GPT-3, Chinchilla, PaLM, Llama 3/4, DeepSeek-V3/V3.2/V4, Qwen 3, Kimi K2/K3, Gemma 3/4, MiniMax-01/M2, GLM-4.5/5, Apertus, Nemotron-H/3, OLMo 2/3, SmolLM 3, modded-nanogpt 2026, SD3/Flux, Wan 2.1, HunyuanVideo, LTX-2, SolarWM, V-JEPA 2, DINOv3, Moshi, π0 VLA, ESM3, AlphaFold 3, Evo 2)
+    - **14** symptom-driven triage & engineering playbooks
+    - **17** active frontier open problems & expired-bottleneck hypotheses
+    - **1,104** live-verified canonicalized primary sources (`npm run verify:sources`, browseable in SOURCES.md or `/api/v1/sources`)
+    
+    ## Sources, Methodology & Attribution
+    
+    Transparency about where information comes from and how reliable each claim is sits at the core of `pretrain-index`:
+    
+    - **Primary sources only:** Every technique (`354/354`), frontier lab dossier (`24/24`), and composed recipe cites verifiable, publicly accessible literature — peer-reviewed papers (`doi.org`, PMLR, USENIX), arXiv preprints and frontier technical reports (`arxiv.org`), and public open-source training codebases/logs (`github.com`, e.g., `KellerJordan/modded-nanogpt`, `karpathy/nanochat`, `ArcInstitut
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  web-casa/divemakeup
+    ⭐ 1214 stars  |  🍴 84 forks  |  💻 Go  |  📅 2026-12-17
+    🔗 https://github.com/web-casa/divemakeup
+    📡 来源: 🚀 5天300+星
+    🏷️ ai-agent, byok, computer-use, computer-use-agent, desktop-agent, desktop-automation, gemini-live, linux, macos, mcp
+    📝 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
+
+    README 摘要:
+    English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Español · Français
+    
+      
+    
+      Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland &amp; X11).
+    
+      
+      
+      
+      
+      
+      
+    
+      Skydive Alternative ·
+      Screenshots ·
+      What's New in v0.7.6 ·
+      Skills Catalog ·
+      Downloads ·
+      Quick Start ·
+      Architecture ·
+      QA &amp; Verification ·
+      Roadmap ·
+      Compliance
     
     ---
     
-    ## Why VoidLLM?
+    > [!WARNING]
+    > **Official Website & Anti-Phishing Notice**
+    >
+    > **https://dive.makeup** is the **ONLY** official website of Dive Makeup, and **https://github.com/web-casa/divemakeup** is the **ONLY** official source repository and release channel.
+    >
+    > Look-alike domains such as `divemakeup.cn`, `divemakeup.com`, or any other similarly named domains are **NOT** affiliated with this project and may host malware, tampered installers, or scams. Please download binaries **only** from GitHub Releases or https://dive.makeup, and verify `SHA256SUMS.txt`.
     
-    | Problem | How VoidLLM solves it |
-    |---|---|
-    | Teams share raw API keys in Slack | Virtual keys with org/team/user scoping and RBAC |
-    | No visibility into who's spending what | Per-key, per-team, per-org usage tracking + cost estimation |
-    | One runaway script burns the monthly budget | Rate limits + token and cost budgets enforced by the proxy at every level |
-    | Switching providers means changing every app | Model aliases - clients call `default`, the proxy routes it anywhere |
-    | Provider goes down, everything breaks | Multi-deployment load balancing with automatic failover |
-    | Existing proxies log your prompts | Zero-knowledge proxy architecture - content never touches disk |
+    ## Looking for an Open-Source Skydive Alternative?
     
-    ## How it works
+    If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need **Windows 10/11 &amp; Linux support**, **macOS 14+ compatibility**, **open-source auditability**, or **bring-your-own models (BYOK) &amp; local `$0` tutoring**, **Dive Makeup** is built cleanly from scratch for that exact role:
     
-    ```mermaid
-    flowchart LR
-        App[Your app / SDK] -->|OpenAI-compatible| Proxy[VoidLLM proxy]
-        Proxy --> Gate[API key + RBACrate limits + budgets]
-        Gate --> Router[Model alias + load balancing]
-        Router --> Providers[OpenAI / Anthropic / Azure / Gemini / Vertex AIBedrock / Ollama / vLLM / custom]
-        Proxy -. metadata only .-> DB[(SQLite / PostgreSQL)]
-    ```
-    
-    Your apps speak the OpenAI API to VoidLLM. It authenticates the key, applies RBAC, rate limits and budgets, resolves the model alias, and routes to the right provider. Only **metadata** - who called, which model, token counts, latency - is written to the database. Prompt and response content passes through memory and is never persisted.
-    
-    ## Who it's for
-    
-    **A good fit if you:**
-    - Self-host LLM infrastructure (vLLM, Ollama) or use managed providers and need one control plane
+    | Dimension | OpenAI Skydive (Proprietary) | Dive Makeup v0.7.6 (Open-Source Alternative) |
+    | :--- | :--- | :--- |
+    | **OS Support** | macOS 26+ only at launch | **macOS 14+ (`arm64`/`amd64`)**, **Windows 10/11 (`amd64`/`arm64`)**, **Linux Wayland &amp; X11 (`amd64`/`arm64`)** |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  ferdousmikdad/Mikuda
-    ⭐ 36 stars  |  🍴 16 forks  |  💻 Rust  |  📅 2026-12-17
-    🔗 https://github.com/ferdousmikdad/Mikuda
+#6  AryaBandhu/jiwa
+    ⭐ 368 stars  |  🍴 52 forks  |  💻 JavaScript  |  📅 2026-12-17
+    🔗 https://github.com/AryaBandhu/jiwa
     📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
-    🏷️ ai-agent, bangla, chatgpt, claude, claude-code, codex, computer-use, desktop-assistant, desktop-automation, gemini
-    📝 Free, open-source OpenAI Skydive alternative for Windows: a desktop voice assistant that clicks and types for you. Works with Claude, Codex (ChatGPT plan), Gemini or a local model. Written in Rust.
+    🏷️ accessibility, ai-agent, computer-use, desktop-automation, electron, gemini-live, hands-free, hindi, hinglish, jiwa
+    📝 Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.
 
     README 摘要:
-    # Mikuda: a free, open-source OpenAI Skydive alternative for Windows
+    Jiwa
     
-    **Mikuda is a voice assistant that uses your computer for you.** Say it or type it, and this AI agent clicks and types in the apps you already have, while you watch. It is free, has the MIT license, is written in Rust, and works with the AI you choose: Claude, Codex (your ChatGPT plan), Gemini, or a local model.
+    **Bolo. Jiwa kar dega.**
     
-    **Download for Windows** · Docs · Mikuda and Skydive compared
+    Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
     
-    > **This is a beta, for Windows 10 and 11.** Daily commands and work with Claude Code have been tried on a real computer. Many other parts are built but not tried enough: the live tests say which. **On a Mac** it is early: it can hear you, speak and use your screen, but that is new and not tried enough yet. **On Linux** it is very early: on an X11 desktop it can see and use the screen after its control test, but that is not tried on a real Linux desktop yet. On Wayland it cannot see the screen yet.
+    Jiwa v0.9.2 · Scripted commands, real desktop actions
     
-    ## What it looks like
+    ## Download
     
-    *An example task. Below the chat you choose how much Mikuda may do, and which AI it uses.*
+    Windows portable ZIP · All releases · Installation & permissions
     
-    ## How it works
+    Latest published build · Windows 10/11 x64 (unsigned) · Apple silicon Mac (not notarized)
     
-    1. **You say it.** Tap Ctrl+Space and speak (or hold it while you speak), say "Hey Mikuda", or type. Speech becomes text on your own PC, with Whisper.
-    2. **It understands.** "Open calculator", "zip these" or "set a timer for 10 minutes" need no AI at all, in English and in Bangla. Anything bigger goes to the AI you chose.
-    3. **It does it.** It looks at the screen and uses the mouse and keyboard, as you would. No plugin is needed for each app.
-    4. **It tells you** what it did, in words and out loud.
+    ## What you can do in v0.9.3
     
-    ## You stay in control
+    - **Browse** — “Naye tab mein YouTube kholo.” → “Aadha page neeche scroll karo.”
+    - **Point and click** — “Review button par mouse le jao.” → “Right wala.” → “Ab ispe click karo.”
+    - **Take notes** — “Notepad kholo.” → “Type meeting at ten.”
+    - **Arrange windows** — “Chrome aur Notepad side by side laga do.”
+    - **Save a screenshot** — “Screenshot lo.” Find the PNG in `Pictures/Jiwa`.
     
-    Deleting, paying and sending wait for your own click or key. Touching the mouse pauses Mikuda, and Esc twice stops it. All the rules are in safety.md.
+    **Ctrl + Space** toggles the floating bar. **Esc** stops the current task. More commands
     
-    ## Mikuda and OpenAI Skydive
+    ## GitHub stars
     
-    Skydive is OpenAI's way to control a computer by voice, inside the ChatGPT desktop app. Mikuda does the same kind of job, as a free and open program. Checked on 19 December 2026:
+      
     
-    | | Mikuda | OpenAI Skydive |
-    |---|---|---|
-    | Price | Free. A cloud AI uses your own plan or key | Part of ChatGPT Pro and Business Premium |
-    | Source code | Open, MIT license | Not published |
-    | AI | Claude, Codex, Gemini, a local model, or none | OpenAI's models |
-    | Windows | 10 and 11 | 10 (version 2004) and 11 |
-    | Mac | Early: hears, speaks and uses the screen, not tested enough yet. macOS 14 or later | macOS 26 or later |
-    | Where | No limit by country from Mikuda | Pro: not in the EEA, the UK and Switzerland |
-    | Sc
+    ## Set up Jiwa
+    
+    | 1 · Connect a model | 2 · Enable voice on Windows |
+    | --- | --- |
+    |  |  |
+    | **Connections → Add API key** → **Choose model** | **Voice → Start AI voice after wake** → **Enable “Hey Jiwa”** |
+    
+    Select your mic under **Voice → Audio input**. Click **Test microphone** and speak for six seconds. The test stays on your device.
+    
+    On Mac, use the microphone or type on Home. More screenshots
+    
+    ## API keys
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  TissuGalon/NSFWAI-Generation-Local-PC
+    ⭐ 82 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-16
+    🔗 https://github.com/TissuGalon/NSFWAI-Generation-Local-PC
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ adult-api, ai-chat-review, ai-image-generator-free, ai-roleplay, desnude-ia, grok-spicy-prompts, local-ai-uncensored, nsfw-character-api, nudity, qbox
+    📝 AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life.
+
+    README 摘要:
+    # 🎨 NSFW AI Generator — AI Image Creation Tool
+    
+    NSFW AI Generator is an AI-powered image generation tool designed for adult-oriented creative projects. It allows users to turn written descriptions into visual content, experiment with different artistic styles, and explore a wide range of image-generation possibilities.
+    
+    The platform focuses on creative flexibility, giving users control over the ideas, visual direction, and details they want to explore. Whether you're experimenting with AI-generated artwork, developing visual concepts, or creating original digital illustrations, the generator provides a convenient environment for bringing ideas to life.
+    
+    ## 📌 Overview
+    
+    AI image generation has opened up new possibilities for digital creativity. Instead of relying entirely on traditional design tools, users can describe what they want to create and let artificial intelligence interpret their instructions.
+    
+    NSFW AI Generator is intended for adult users interested in exploring AI-generated visual content. Its workflow revolves around text prompts, image settings, and creative adjustments that help produce results closer to the original idea.
+    
+    The tool can be useful for experimenting with different compositions, visual aesthetics, character concepts, and artistic directions.
+    
+    ## 📥 Download
+    
+    Ready to explore AI-powered image generation?
+    
+    Visit the download page below to access the available files and setup instructions.
+    
+    **Download:** GET NSFW AI GENERATOR
+    
+    ## 🚀 Main Features
+    
+    ### 🖼️ AI Image Generation
+    Transform written descriptions into AI-generated images. Provide a prompt describing the subject, environment, composition, and visual details to guide the generation process.
+    
+    ### ✍️ Custom Prompts
+    Create detailed prompts to influence the appearance and overall direction of generated images. Experiment with different descriptions to discover new visual possibilities.
+    
+    ### 🎨 Multiple Artistic Styles
+    Explore different visual approaches and aesthetics, from realistic digital artwork to stylized illustrations and imaginative concepts.
+    
+    ### ⚙️ Generation Customization
+    Depending on the available model and configuration, adjust generation parameters to influence image quality, composition, resolution, and visual output.
+    
+    ### 🔄 Creative Experimentation
+    Try different prompts, modify descriptions, and compare generated results. Small changes in wording can produce noticeably different interpretations.
+    
+    ### ✨ Personalized Results
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  zhu-j-faceonlive/diffusers.js
+    ⭐ 80 stars  |  🍴 0 forks  |  💻 TypeScript  |  📅 2026-12-20
+    🔗 https://github.com/zhu-j-faceonlive/diffusers.js
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-image-generator, browser, client-side, diffusers, diffusers-js, diffusion-models, flux, generative-ai, huggingface, image-generation
+    📝 Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.
+
+    README 摘要:
+    # Diffusers.js — AI images, video and music in the browser
+    
+    **Run diffusion models on the user's own GPU with WebGPU. No server, no API key, no per-image bill.**
+    
+    **Live demo** ·
+    **Quick start** ·
+    **Guides** ·
+    **Models** ·
+    **Examples**
+    
+    ## Why Diffusers.js
+    
+    - **Private by design.** The prompt and the result never leave the device.
+    - **No backend to run.** Weights come straight from the Hugging Face Hub and are cached by the browser. Your hosting cost is a static page.
+    - **The Diffusers API you already know.** `from_pretrained`, `num_inference_steps`, `guidance_scale`, `Generator().manual_seed()`. Python snippets port almost line for line.
+    - **More than images.** Text to image, image editing, upscaling, text to video and text to music, all in one package.
+    
+    All generated in a browser tab. Samples from the upstream demo.
+    
+    ## Quick start
+    
+    ### Option 1: one HTML file, no build step
+    
+    Save this as `index.html`, serve it from `localhost` or HTTPS, and open it in Chrome or Edge.
+    
+    ```html
+    Generate
+    
+      import { DiffusionPipeline } from "https://cdn.jsdelivr.net/npm/@huggingface/diffusers@0.0.1-preview.2/+esm";
+    
+      const model = "prism-ml/bonsai-image-ternary-4B-mlx-2bit";
+      const [run, status, output] = ["run", "status", "output"].map((id) => document.getElementById(id));
+      let pipe;
+    
+      run.onclick = async () => {
+        run.disabled = true;
+        try {
+          if (!pipe) {
+            const { ok, reason } = await DiffusionPipeline.checkAvailability(model);
+            if (!ok) throw new Error(reason);
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  shreyvaughn/osmodive
+    ⭐ 57 stars  |  🍴 18 forks  |  💻 C#  |  📅 2026-12-16
+    🔗 https://github.com/shreyvaughn/osmodive
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
+    🏷️ accessibility, ai-agent, chatgpt, claude, claude-code, codex, computer-use, computer-use-agent, desktop-agent, desktop-automation
+    📝 Free, open source alternative to OpenAI Skydive for Mac. Talk and AI clicks, types and scrolls for you: a voice-controlled computer-use agent for macOS on your Claude plan, ChatGPT plan, local model (Ollama, LM Studio) or API key. Early Windows version.
+
+    README 摘要:
+    # OsmoDive: a free, open source alternative to OpenAI Skydive for Mac
+    
+    **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for macOS. It runs on the Claude plan you already have, or on a ChatGPT plan, a local model (Ollama, LM Studio) or an API key.
+    
+       
+    
+    Website · Watch the demo · Install · OsmoDive vs Skydive · Privacy · FAQ
+    
+    Control your Mac by talking. Hold **right Option**, say what you want, let go. Or switch on hands-free and just talk.
+    
+    "Open Notes and write a shopping list." "Where are my AirPods?" "Keep scrolling." "I don't like this one, show me something else."
+    
+    - **Fast:** simple commands run with no AI call at all.
+    - **Names first, pictures only when needed:** it reads the names of buttons, fields and rows through macOS Accessibility. If you switch it on, the AI can ask for one picture when names are not enough.
+    - **Your choice of AI:** a Claude plan, a ChatGPT plan, a local model, or an API key.
+    - **Speech stays on your Mac.**
+    
+    > **Early version.** It clicks and types for you, and it can make mistakes. Text on a web page could also try to mislead the AI. Keep "Ask before risky steps" on until you trust it, and do not leave it alone with anything important.
+    
+    ## What you need
+    - macOS 13 or later (Intel or Apple silicon). "Look at pictures" needs macOS 14 or later.
+    - Xcode with Swift 6.2 or later
+    - One AI from the table below
+    - For hands-free and the best speech recognition (NVIDIA Parakeet, recommended): Apple silicon and about 2.5 GB of disk space. Intel Macs use Apple's speech recognition.
+    
+    ## Install
+    > **Cloned before v0.6.0?** Run `git pull && Support/install` once in your clone. From then on OsmoDive checks for updates by itself.
+    
+    Run this inside this folder.
+    
+    ```bash
+    Support/install
+    ```
+    
+    On Apple silicon, OsmoDive then offers Parakeet speech (recommended, about 2.5 GB) on the Home page of its window. Click "Set Up" and keep the app open. It installs on its own, with no Homebrew needed, and starts Parakeet when it finishes. Until then holding right Option uses Apple's speech recognition. You can also run `Support/setup-speech` in this folder.
+    
+    Then allow three things when macOS asks: **Accessibility** (to read controls and click), **Microphone** and **Speech Recognition**. Eye tracking also asks for the camera, and "Look at pictures" for **Screen & System Audio Recording**. Both only if you turn them on. macOS wants OsmoDive reopened after you allow pictures, and may ask you aga
