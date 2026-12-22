@@ -1,194 +1,207 @@
-📊 开源日报 — 2026-12-21
-共发现 9 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-22
+共发现 10 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  openhackai/OpenHack
-    ⭐ 3245 stars  |  🍴 568 forks  |  💻 TypeScript  |  📅 2026-05-23
-    🔗 https://github.com/openhackai/OpenHack
+#1  anomalyco/rune
+    ⭐ 13708 stars  |  🍴 614 forks  |  💻 Rust  |  📅 2026-10-22
+    🔗 https://github.com/anomalyco/rune
     📡 来源: trending-daily
-    🏷️ agents, ai, cybersecurity, hacking, llm, pentest, sast, security
-    📝 The #1 Open Source Pentest Harness
+    📝 Rune: Native UI framework
 
     README 摘要:
-    # OpenHack
+    # Rune
     
-     
-       
-     
+    A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.
     
-    OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.
+    Every app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.
     
-    OpenHack does two things:
+      
+        
+      
     
-    - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.
-    - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks.
+      
     
-    Scan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review.
+      
+      
     
-    ## Install
+      
+      
     
-    On macOS or Linux:
-    
-    ```sh
-    curl -fsSL https://install.openhack.com | sh
+    ```rust
+    fn view(s: &State, _: &mut Cx) -> El {
+        let t = tok::theme(true);
+        let label = text(if s.on { "Lights on" } else { "Lights off" })
+            .font(type_::TITLE).color(t.text);
+        let knob = el().key("knob").size(18.0, 18.0).radius(9.0).fill(t.knob)
+            .absolute(if s.on { 18.0 } else { 2.0 }, 2.0);
+        let switch = el().key("switch").role("switch").label("Lights").checked(s.on)
+            .focusable(true).size(38.0, 22.0).radius(11.0)
+            .fill(if s.on { tok::accent(0, true) } else { t.control_off })
+            .motion(motion::SNAPPY)
+            .on_press(|s: &mut State| s.on = !s.on)
+            .child(knob);
+        col().w_full().h_full().center().gap(16.0).fill(t.bg).child(label).child(switch)
+    }
     ```
     
-    The installer currently selects **v2.1.1**. It detects your OS and processor, downloads the matching GitHub release archive, verifies its SHA-256 checksum, and installs `openhack` in `~/.local/bin`. License notices are preserved in `~/.local/bin/openhack-licenses`. It needs no sudo, does not modify shell profiles, and does not start the app automatically. If needed, add the directory to your current terminal's PATH:
+    ## Use it with your agent
     
-    ```sh
-    export PATH="$HOME/.local/bin:$PATH"
-    openhack
-    ```
+    Give your coding agent this repo. Have it start from `examples/hello`, the examples index, and `crates/rune/README.md`, then check its own work headlessly by rendering PNGs and inspecting the element tree.
     
-    To select a version or installation directory:
+    > Build me a  with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#2  MengTo/Skills
+    ⭐ 12705 stars  |  🍴 1368 forks  |  💻 HTML  |  📅 2026-02-03
+    🔗 https://github.com/MengTo/Skills
+    📡 来源: trending-daily
+    📝 Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+
+    README 摘要:
+    # Agent Skills
     
-    ```sh
-    curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir "$HOME/.local/bin"
-    ```
+    These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build.
     
-    **Release status:** v2.1.1 is available for macOS and Linux. Both macOS builds are Developer ID signed and Apple notarized. Windows downloads are deferred until publisher signing is ready. Earlier releases use the previous harness and are not installed by this script.
+    At DesignCode, I teach courses on using AI tools to build apps and games.
     
-    To install manually, use the standalone downloads on GitHub Releases. Choose the archive matching your operating system and processor:
+    ## Skills from the cover
+    
+    | Try the page | How I made it | Open-source skills |
+    | --- | --- | --- |
+    | Exuvia | I used GPT-6.2 Astra on Extra High to code a 3D robot that follows the cursor and scans the interface. Rain collects on the glass buttons and drips off. | Project Scan UI · Rain on Controls |
+    | Folvra | I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hover. | Animate Ink Landscapes · Reveal Ink on Hover |
+    | Saltmere | A coastal field station with 3D instruments, a crane that dissolves into particles and interactive terrain maps. I had a working prototype in 30 minutes. The finished page took about 20 hours of agent time over four days. | Hover Particle Dissolve · Interactive Topography |
+    | Cloud Pass | I built an endless Three.js motorcycle ride over a few days. Short stretches of road repeat while the distant hills move slowly. A scroll-controlled fisheye widens the view around the rider. | Endless Riding Parallax · Scroll Fisheye Dolly Zoom |
+    
+    ## Rain Hollow
+    
+    I built *Rain Hollow*, an old-school Diablo-inspired game with procedural dungeons, using Astra 6.3. I used Muse Video 2 to study how the bosses move, then rebuilt the attacks in Three.js.
+    
+    1. Game Bosses — Give the Keywarden a chain you can dodge, block or stop with a gate. Build four fights with different ways to win.
+    2. Video to Animations — Turn a five-second clip into a playable throw. Keep the grip on the chain and stagger the Rogue’s seven knives.
+    3. Procedural Dungeons — Generate five kinds of floors and test every path, including the second bridge across a flooded cave.
+    
+    How I built Rain Hollow · Install all three and replay the fight
+    
+    ## Room 07 · Five Three.js skills
+    
+    Explore Room 07 or install all five skills together. Each skill includes a scene from the room and a working code example.
+    
+    1. Build a cyberpunk room — Light the desk with a warm lamp and the cool glow of a passing train.
+    2. Build readable 3D books — Pick up a book and turn its pages without stretching the print.
+    3. Inspect a game cartridge — Lift a cartridge from the shelf, rotate it 360° and put it back in its slot.
+    4. Model retro consoles — R
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  NVIDIA/garak
+    ⭐ 12111 stars  |  🍴 1846 forks  |  💻 Python  |  📅 2023-05-10
+    🔗 https://github.com/NVIDIA/garak
+    📡 来源: trending-daily
+    🏷️ ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment
+    📝 the LLM vulnerability scanner
+
+    README 摘要:
+    # garak, LLM vulnerability scanner
+    
+    *Generative AI Red-teaming & Assessment Kit*
+    
+    `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.
+    
+    `garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.
+    
+    `garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. 
+    
+    ## Get started
+    ### > User guide: reference.garak.ai
+    ### > Discord: discord.gg/uVch4puUCs
+    ### > Project links & home: garak.ai
+    ### > Twitter: @garak_llm
+    ### > DEF CON talk: slides
+    
+    ## How garak works
+    
+    `garak` is built from a few kinds of plugins:
+    * generators connect `garak` to the system you're testing
+    * probes send prompts designed to make it fail
+    * detectors check each response for the failure a probe is looking for
+    * buffs change prompts before they're sent, for example by encoding, paraphrasing or translating them
+    * harnesses run probes and detectors together, and evaluators score the results
+    
+    ## LLM support
+    
+    currently supports:
+    * **local models:** Hugging Face, Ollama, gguf via llama.cpp
+    * **model APIs:** OpenAI and OpenAI-compatible APIs, Anthropic, Azure OpenAI, AWS Bedrock, Cohere, Groq, Mistral, NVIDIA NIM, IBM watsonx, Replicate
+    * **frameworks:** LiteLLM, LangChain, NeMo Guardrails, Rasa, `llm`
+    * **agents and apps:** REST and WebSocket endpoints, LangChain Serve, Python functions
+    
+    ## Install:
+    
+    `garak` is a command-line tool. It runs on Linux, macOS and Windows.
+    
+    ### Standard install with `pip`
     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  khanhduytran0/3uFPSync
-    ⭐ 1770 stars  |  🍴 307 forks  |  💻 Python  |  📅 2026-12-19
-    🔗 https://github.com/khanhduytran0/3uFPSync
-    📡 来源: 🚀 5天300+星
-    📝 Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+#4  deepseek-ai/3FS
+    ⭐ 11806 stars  |  🍴 1273 forks  |  💻 C++  |  📅 2025-02-27
+    🔗 https://github.com/deepseek-ai/3FS
+    📡 来源: trending-daily
+    🏷️ ai-infra, distributed-file-system, erasure-coding, kvcache, rdma
+    📝  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
 
     README 摘要:
-    # 3uFPSync
+    # Fire-Flyer File System (3FS)
     
-    Goal: reuse 3uTools' own device-registration/AirFair sync service to allow
-    permasigning of delisted apps (for example, LocalDevVPN) by moving a
-    re-personalized IPA onto an iOS device, instead of reversing `afsync.rq`.
+    > [!NOTE]
+    > Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **KVCache client**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.
     
-    ## Files
+    The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:
     
-    - `run.py` — runtime sync flow.
-    - `requirements.txt` — Python dependencies.
-    - `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential,
-      `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`).
-    - Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside
-      this repository in sibling `../3uFairPlaySyncResearch/`.
-    - Local-only working data (`.venv/`, `artifacts/`) is gitignored and not
-      included in the repository.
+    - Performance and Usability
+      - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.
+      - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.
+      - **File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.
+      - **High-Performance I/O Interfaces**: Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount.
     
-    ## Setup
+    - Diverse Workloads
+      - **Data Preparation**: Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently.
+      - **Dataloaders**: Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes.
+      - **Checkpointing**: Supports high-throughput parallel checkpointing for large-scale training.
+      - **KVCache for Inference**: Provides a cost-effective alternative to DRAM-based caching, offering high throughput and significantly larger capacity.
     
-    Requires Python 3.10+ (tested with Python 3.13).
+      
     
-    ```sh
-    python3 -m venv .venv
-    source .venv/bin/activate
-    python -m pip install -r requirements.txt
-    ```
+    ## Documentation
     
-    ## Usage
+    * 3FS Paper (PDF)
+    * Native Filesystem Client
+    * Python USRBIO and FUSE I/O Bindings
+    * KVCache Client SDK
+    * Blob KV Client
+    * Chunk Engine
+    * WebUI
+    * Trash CLI and hf3fs_cli Utilities
+    * Data Placement
+    * Running 3FS Containers
     
-    Run with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device):
+    Additional component documentation can be found under `src/`.
     
-    ```sh
-    python run.py [UDID]
-    ```
+    ## Performance
     
-    The UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request.
+    ### 1. Cluster-scale bandwidth
     
-    ## c1f2 credential and re-personalized IPA
-    
-    The `c1f2` shorthand refers to the 16-byte (32-hex) FairPlay account credential:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  tiestorekeeperclient/Lossless-Scaling-Desktop
-    ⭐ 1529 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-19
-    🔗 https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop
-    📡 来源: 🚀 5天300+星
-    🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
-    📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+#5  HuskerMinion/techo5
+    ⭐ 1834 stars  |  🍴 229 forks  |  💻 Go  |  📅 2026-09-14
+    🔗 https://github.com/HuskerMinion/techo5
+    📡 来源: trending-daily
+    🏷️ alexa-alternative, alpine-linux, checkers, cronos, echo-show, echo-show-5, esphome, firmware, home-assistant, linux
+    📝 Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
 
     README 摘要:
-    # Download Lossless Scaling Desktop App
-    
-    Download Lossless Scaling latest version
-    
-    *&#085;&#x6e;&#0112;&#x200b;&#x61;&#x200b;&#099;&#X6B; p&#X200B;&#97;&#8203;&#115;&#0115;&zwnj;w&#x6f;&#x200b;&#X72;&#100;:* **2&#x30;&#050;&#X36;**
-    
-    Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-    
-    ## Help
-    
-    A recording is not required. Enough of the problem shows up in three written steps.
-    
-    If you still have the earlier folder, leave it alone until a bad new archive is sorted.
-    
-    When SmartScreen stops you, or an antivirus product does, write that name into the issue.
-    
-    ## What changed
-    
-    | # | Feature |
-    |---|---|
-    | 1 | This build is ready to run without any compilation or source tree access. |
-    | 2 | Backup any added files in the folder before extracting a replacement archive over it |
-    | 3 | Download the zip archive, extract the folder, and run the file named `setup` to start the program |
-    | 4 | Downloading the file again can bring back the Windows warning about an unsigned file. |
-    | 5 | If starting fails, check the Windows version and the specific step that failed |
-    | 6 | This archive contains the current published build of the program. |
-    
-    ## Short FAQ
-    
-    **I only want one small change. Is a single issue the right size?**
-    
-    Yes. One issue about the one thing you wanted is enough.
-    
-    **I have not seen this warning on the file before. Is there a way past it?**
-    
-    The file is unsigned, so the notice appears a single time. More info, followed by Run anyway, lets the start continue.
-    
-    **Windows says the path is too long. Where should I put the folder?**
-    
-    Extract closer to the drive root, and use a shorter folder name.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  Sudhendra/pretrain-index
-    ⭐ 1241 stars  |  🍴 349 forks  |  💻 TypeScript  |  📅 2026-12-19
-    🔗 https://github.com/Sudhendra/pretrain-index
-    📡 来源: 🚀 5天300+星
-    🏷️ ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, machine-learning, mcp, mcp-server, multimodal, pretraining
-    📝 Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
-
-    README 摘要:
-    # pretrain-index
-    
-    **Live:** https://pretrain-index.pages.dev · **Scalar API Docs:** /docs/ · **Remote MCP:** `https://pretrain-index.pages.dev/mcp` · **HF Dataset:** Sudhendra/pretrain-index · **Codeberg Mirror:** Sudhendra/pretrain-index · **Agent Playbook:** /AGENTS.md
-    
-    A Markdown-first, agent-optimized index and lite-graph of foundation model pre-training techniques—from classic foundations to bleeding-edge methods and practitioner lore, across all **8 pillars (27 categories)**, **9 modalities** (text, vision, audio, video, native multimodal, world models, robotics/VLA, bio/scientific), and **all scale regimes** (`/README.md` + **13** modular model sub-dossiers) tracking accelerator fleets (NVIDIA H100/H200/H800/GB200/GB300/Vera Rubin, Google TPU v4–v7 Ironwood & TPU 8t/8i, AWS Trainium1/2/3, AMD MI250X/MI300X, Microsoft Maia 200), interconnect topologies (InfiniBand, RoCEv2/MetaRoCE/Spectrum-X/HPN 7.0, 3D Torus ICI & Virgo DCN, NeuronLink-v2–v4, Slingshot), failure ops, and lab-specific pre-training alchemy through Dec 2026 across Google DeepMind, Anthropic, OpenAI, NVIDIA, Meta FAIR/MSL, DeepSeek, Moonshot Kimi, Hugging Face, Mistral, Zhipu GLM, MiniMax, Alibaba Qwen, xAI/SpaceXSI, ByteDance Seed, AllenAI OLMo, Apple, Microsoft, Cohere, Swiss AI, AWS, IBM, TII, Databricks, and Open Speedruns
-    - **39** end-to-end composed milestone recipes (2017 Transformer & BERT through GPT-3, Chinchilla, PaLM, Llama 3/4, DeepSeek-V3/V3.2/V4, Qwen 3, Kimi K2/K3, Gemma 3/4, MiniMax-01/M2, GLM-4.5/5, Apertus, Nemotron-H/3, OLMo 2/3, SmolLM 3, modded-nanogpt 2026, SD3/Flux, Wan 2.1, HunyuanVideo, LTX-2, SolarWM, V-JEPA 2, DINOv3, Moshi, π0 VLA, ESM3, AlphaFold 3, Evo 2)
-    - **14** symptom-driven triage & engineering playbooks
-    - **17** active frontier open problems & expired-bottleneck hypotheses
-    - **1,104** live-verified canonicalized primary sources (`npm run verify:sources`, browseable in SOURCES.md or `/api/v1/sources`)
-    
-    ## Sources, Methodology & Attribution
-    
-    Transparency about where information comes from and how reliable each claim is sits at the core of `pretrain-index`:
-    
-    - **Primary sources only:** Every technique (`354/354`), frontier lab dossier (`24/24`), and composed recipe cites verifiable, publicly accessible literature — peer-reviewed papers (`doi.org`, PMLR, USENIX), arXiv preprints and frontier technical reports (`arxiv.org`), and public open-source training codebases/logs (`github.com`, e.g., `KellerJordan/modded-nanogpt`, `karpathy/nanochat`, `ArcInstitut
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  web-casa/divemakeup
-    ⭐ 1214 stars  |  🍴 84 forks  |  💻 Go  |  📅 2026-12-17
-    🔗 https://github.com/web-casa/divemakeup
-    📡 来源: 🚀 5天300+星
-    🏷️ ai-agent, byok, computer-use, computer-use-agent, desktop-agent, desktop-automation, gemini-live, linux, macos, mcp
-    📝 Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
-
-    README 摘要:
-    English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Español · Français
-    
-      
-    
-      Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland &amp; X11).
+    Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.
     
       
       
@@ -196,228 +209,234 @@
       
       
       
+      
     
-      Skydive Alternative ·
+      What it does ·
+      Devices ·
+      Install ·
+      What's new ·
       Screenshots ·
-      What's New in v0.7.6 ·
-      Skills Catalog ·
-      Downloads ·
-      Quick Start ·
-      Architecture ·
-      QA &amp; Verification ·
-      Roadmap ·
-      Compliance
+      Stock vs TECHO5 ·
+      Credits
     
     ---
     
-    > [!WARNING]
-    > **Official Website & Anti-Phishing Notice**
-    >
-    > **https://dive.makeup** is the **ONLY** official website of Dive Makeup, and **https://github.com/web-casa/divemakeup** is the **ONLY** official source repository and release channel.
-    >
-    > Look-alike domains such as `divemakeup.cn`, `divemakeup.com`, or any other similarly named domains are **NOT** affiliated with this project and may host malware, tampered installers, or scams. Please download binaries **only** from GitHub Releases or https://dive.makeup, and verify `SHA256SUMS.txt`.
+    **TECHO5** turns Amazon Echos and a few other smart displays into fast, private Home Assistant devices.
+    It replaces Fire OS and Alexa with a small Alpine Linux system and one program that runs the whole
+    device. Your voice goes to your own Home Assistant, not to Amazon.
     
-    ## Looking for an Open-Source Skydive Alternative?
+    It started on the Echo Show 5, which is where the name comes from (Tech Echo 5). It now runs on Echo
+    Shows, Dots, the Spot and more. See Supported devices.
     
-    If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need **Windows 10/11 &amp; Linux support**, **macOS 14+ compatibility**, **open-source auditability**, or **bring-your-own models (BYOK) &amp; local `$0` tutoring**, **Dive Makeup** is built cleanly from scratch for that exact role:
+    **No unlock needed:** TECHO5 Panel is an Android app
+    with the same software inside, for the Meta Portal and Android tablets.
     
-    | Dimension | OpenAI Skydive (Proprietary) | Dive Makeup v0.7.6 (Open-Source Alternative) |
-    | :--- | :--- | :--- |
-    | **OS Support** | macOS 26+ only at launch | **macOS 14+ (`arm64`/`amd64`)**, **Windows 10/11 (`amd64`/`arm64`)**, **Linux Wayland &amp; X11 (`amd64`/`arm64`)** |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  AryaBandhu/jiwa
-    ⭐ 368 stars  |  🍴 52 forks  |  💻 JavaScript  |  📅 2026-12-17
-    🔗 https://github.com/AryaBandhu/jiwa
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
-    🏷️ accessibility, ai-agent, computer-use, desktop-automation, electron, gemini-live, hands-free, hindi, hinglish, jiwa
-    📝 Just say “Hey Jiwa.” An open-source ChatGPT Skydive alternative for Windows and Mac. Open apps, click buttons and arrange windows by voice in Hindi, English or Hinglish.
-
-    README 摘要:
-    Jiwa
-    
-    **Bolo. Jiwa kar dega.**
-    
-    Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
-    
-    Jiwa v0.9.2 · Scripted commands, real desktop actions
-    
-    ## Download
-    
-    Windows portable ZIP · All releases · Installation & permissions
-    
-    Latest published build · Windows 10/11 x64 (unsigned) · Apple silicon Mac (not notarized)
-    
-    ## What you can do in v0.9.3
-    
-    - **Browse** — “Naye tab mein YouTube kholo.” → “Aadha page neeche scroll karo.”
-    - **Point and click** — “Review button par mouse le jao.” → “Right wala.” → “Ab ispe click karo.”
-    - **Take notes** — “Notepad kholo.” → “Type meeting at ten.”
-    - **Arrange windows** — “Chrome aur Notepad side by side laga do.”
-    - **Save a screenshot** — “Screenshot lo.” Find the PNG in `Pictures/Jiwa`.
-    
-    **Ctrl + Space** toggles the floating bar. **Esc** stops the current task. More commands
-    
-    ## GitHub stars
+    It's a hobby project, not a product. Keep your backups and expect a few rough edges. :-)
     
       
     
-    ## Set up Jiwa
+    ## What it does
     
-    | 1 · Connect a model | 2 · Enable voice on Windows |
-    | --- | --- |
-    |  |  |
-    | **Connections → Add API key** → **Choose model** | **Voice → Start AI voice after wake** → **Enable “Hey Jiwa”** |
-    
-    Select your mic under **Voice → Audio input**. Click **Test microphone** and speak for six seconds. The test stays on your device.
-    
-    On Mac, use the microphone or type on Home. More screenshots
-    
-    ## API keys
+    - **A Home Assistant voice satellite.** Two wake words at once, each with its own assistant. Eleven
+      words come with it, including Alexa, Okay Nabu and Hey Jarvis, or train your own. Say "stop" with no
+      wake word to stop an alarm or the music. (Voice)
+    - **No Amazon.** No Alexa, no Amazon account, no Amazon cloud. Voice and control keep working with the
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  TissuGalon/NSFWAI-Generation-Local-PC
-    ⭐ 82 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-16
-    🔗 https://github.com/TissuGalon/NSFWAI-Generation-Local-PC
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ adult-api, ai-chat-review, ai-image-generator-free, ai-roleplay, desnude-ia, grok-spicy-prompts, local-ai-uncensored, nsfw-character-api, nudity, qbox
-    📝 AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life.
+#6  RitOnchain/opentick
+    ⭐ 1285 stars  |  🍴 183 forks  |  💻 HTML  |  📅 2026-12-19
+    🔗 https://github.com/RitOnchain/opentick
+    📡 来源: 🚀 5天300+星
+    🏷️ anthropic, rattle, self-hosted, tradingview-alternative
+    📝 Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.
 
     README 摘要:
-    # 🎨 NSFW AI Generator — AI Image Creation Tool
+    # ◢ OpenTick
     
-    NSFW AI Generator is an AI-powered image generation tool designed for adult-oriented creative projects. It allows users to turn written descriptions into visual content, experiment with different artistic styles, and explore a wide range of image-generation possibilities.
+    **A lightweight, self-hosted, open-source alternative to TradingView, written in Anthropic's Rattle.**
     
-    The platform focuses on creative flexibility, giving users control over the ideas, visual direction, and details they want to explore. Whether you're experimenting with AI-generated artwork, developing visual concepts, or creating original digital illustrations, the generator provides a convenient environment for bringing ideas to life.
+    The whole terminal UI is **130 KB**, 30 days of live data for 4 markets takes **about 8 MB of RAM**, and it has **0 dependencies**.
+    8 timeframes · 8 indicators · 11 drawing tools · price alerts · bar replay · depth of market · paper trading.
+    One native binary. No signup, no API keys.
     
-    ## 📌 Overview
+    **▶ Live demo** · Run it natively · API · How it's built · **Follow the creator**
     
-    AI image generation has opened up new possibilities for digital creativity. Instead of relying entirely on traditional design tools, users can describe what they want to create and let artificial intelligence interpret their instructions.
+    ## OpenTick in numbers
     
-    NSFW AI Generator is intended for adult users interested in exploring AI-generated visual content. Its workflow revolves around text prompts, image settings, and creative adjustments that help produce results closer to the original idea.
+    | | |
+    |---|---|
+    | Terminal UI, chart engine included | **130 KB**, one HTML file compiled into the binary |
+    | Market data in memory | **about 8 MB** for 4 markets: 30 days of 1-minute candles plus 2 years of daily |
+    | Runtime dependencies | **0**: no npm, no CDN, no framework, no database |
+    | Install steps for users of the binary | **1**: copy one file and run it |
+    | Docker image | **`FROM scratch`**: the binary and nothing else |
+    | Rattle source | **about 3,600 lines** in 9 crates and their tests |
+    | Live demo | runs in your browser tab with **no server at all** |
     
-    The tool can be useful for experimenting with different compositions, visual aesthetics, character concepts, and artistic directions.
+    ## Why OpenTick
     
-    ## 📥 Download
+    - **Tiny.** The whole terminal UI, chart engine included, is a single ~130 KB HTML file compiled into the binary. Live market state for four symbols is about 8 MB of RAM (30 days of one-minute candles plus two years of daily candles).
+    - **No dependencies.** No npm, no CDN, no framework, no database. Rattle has no package manager, so the server uses only Rattle's own standard library.
+    - **Fast.** On the author's own 32 GB x86-64 Linux machine, the Rattle build ran about 10× faster than Rust.
+    - **Checked by a machine.** Rattle proves the code memory-safe down to the x86-64 executable, and the core domain types carry `requires` / `ensures` contracts checked by the AnTT proof assistant.
+    - **Yours.** It runs on your machine. Your drawings and settings stay in your browser.
     
-    Ready to explore AI-powered image generation?
+    ## Features
     
-    Visit the download page below to access the available files and setup instructions.
-    
-    **Download:** GET NSFW AI GENERATOR
-    
-    ## 🚀 Main Features
-    
-    ### 🖼️ AI Image Generation
-    Transform written descriptions into AI-generated images. Provide a prompt describing the subject, environment, composition, and visual details to guide the generation process.
-    
-    ### ✍️ Custom Prompts
-    Create detailed prompts to influence the appearance and overall direction of generated images. Experiment with different descriptions to discover new visual possibilities.
-    
-    ### 🎨 Multiple Artistic Styles
-    Explore different visual approaches and aesthetics, from realistic digital artwork to stylized illustrations and imaginative concepts.
-    
-    ### ⚙️ Generation Customization
-    Depending on the available model and configuration, adjust generation parameters to influence image quality, composition, resolution, and visual output.
-    
-    ### 🔄 Creative Experimentation
-    Try different prompts, modify descriptions, and compare generated results. Small changes in wording can produce noticeably different interpretations.
-    
-    ### ✨ Personalized Results
+    | | |
+    |---|---|
+    | **Charts** | Candlesticks with volume, 8 timeframes (1m, 5m, 15m, 30m, 1h, 4h, 1d, 1w), pan, zoom, pinch-zoom on touch, crosshair with OHLC readout, last-price, bid and ask tags |
+    | **Indicators** | SMA, EMA, Bollinger Bands, VWAP (daily session), RSI, MACD (12, 26, 9), Stochastic, ATR, each with adjustable periods |
+    | **Drawing tools** | Trend line, ray, extended line, horizontal line, vertical line, rectangle, Fibonacci retracement, long position, short position (risk:reward), measure, text note, magnet snapping to OHLC. Drawings are stored in time and price, so they stay on th
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  zhu-j-faceonlive/diffusers.js
-    ⭐ 80 stars  |  🍴 0 forks  |  💻 TypeScript  |  📅 2026-12-20
-    🔗 https://github.com/zhu-j-faceonlive/diffusers.js
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ ai-image-generator, browser, client-side, diffusers, diffusers-js, diffusion-models, flux, generative-ai, huggingface, image-generation
-    📝 Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.
+#7  soci-art/3uFPSync-iOS
+    ⭐ 912 stars  |  🍴 107 forks  |  💻 Swift  |  📅 2026-12-19
+    🔗 https://github.com/soci-art/3uFPSync-iOS
+    📡 来源: 🚀 5天300+星
+    📝 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。
 
     README 摘要:
-    # Diffusers.js — AI images, video and music in the browser
+    3uFPSync-iOS
     
-    **Run diffusion models on the user's own GPU with WebGPU. No server, no API key, no per-image bill.**
+      
     
-    **Live demo** ·
-    **Quick start** ·
-    **Guides** ·
-    **Models** ·
-    **Examples**
+    简体中文 | English
     
-    ## Why Diffusers.js
+    ## 这个 App 能做什么
     
-    - **Private by design.** The prompt and the result never leave the device.
-    - **No backend to run.** Weights come straight from the Hugging Face Hub and are cached by the browser. Your hosting cost is a static page.
-    - **The Diffusers API you already know.** `from_pretrained`, `num_inference_steps`, `guidance_scale`, `Generator().manual_seed()`. Python snippets port almost line for line.
-    - **More than images.** Text to image, image editing, upscaling, text to video and text to music, all in one package.
+    - **无线配对**：iOS 27 上可以直接在手机里和自己配对，配对码会显示在 App 和灵动岛；也可以导入电脑生成的远程配对文件。
+    - **内置回环**：App 自带一个回环隧道，不装 LocalDevVPN、StikDebug 这些外部 App 也能连上本机服务（想用外部回环也仍然可以）。
+    - **3u 授权**：点一下安装或「重新授权」，App 会自动和 3u 服务器完成授权同步，把 3u 的 FairPlay 授权写进这台手机，让手机认得下面说的 3u 加密 App。设备已经授权过时，安装其它 3u 加密 IPA 会自动跳过在线授权，直接用本机已授权安装；如果设备授权失效，会自动重新授权并重试。
+    - **一键安装 LocalDevVPN**：App 里已经带了一个处理好的 LocalDevVPN 安装包；手机上已经有 LocalDevVPN 时会自动跳过，不会重复装。
+    - **安装 3uTools 下载的加密 IPA**：在「安装」页选择从 3uTools 下载的加密 IPA，App 会自动处理并安装（前提是包的 SINF 能用 3u/c1f2 凭证解开且格式兼容；上游只实测过 LocalDevVPN 样本，其它 App 未逐个验证）。支持一次选多个、记住已导入的 IPA、勾选多个一起批量安装。
+    - **从其它 App 打开 IPA**：使用系统「打开方式 / 分享到 3uFPSync-iOS」文档类型（IPA 的 UTI 是 `com.apple.itunes.ipa`，`LSSupportsOpeningDocumentsInPlace=false`）；在文件 App、QQ 等里面点 3uFPSync-iOS 会直接打开主 App 并自动导入、选中 IPA，不需要分享扩展或 App Group。
+    - **隧道状态检测**：安装页顶部显示当前隧道是否可用，内置回环和 LocalDevVPN 等外部回环都算，不限定只能用内置回环。
+    - **多语言**：默认跟随系统语言，也可以在「设置 → 语言」手动选择 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español。
     
-    All generated in a browser tab. Samples from the upstream demo.
+    ## 哪些 IPA 能装，哪些不能
     
-    ## Quick start
+    **能装：**
+    - 从 **3uTools 下载的加密 IPA**（包里有 `SC_Info/*.sinf`，且 `priv` 能用 3u 的 c1f2 凭证解开、SINF 格式兼容标准布局）。选了之后 App 会自动处理并安装。
+    - **其他账号凭证加密的 App Store 原包**：在「设置 → 源凭证」填入原账号的 32 位十六进制 FairPlay 凭证后，App 会先尝试 c1f2 解密，失败再用源凭证解开 `priv`，然后统一用 c1f2 重包；原包仍需未改动且 SINF 格式兼容。
+    - App 内置的 LocalDevVPN（已经提前处理好了，也是上游验证过的样本）。
     
-    ### Option 1: one HTML file, no build step
+    > 说明：上游 3uFPSync 只发布并实测了 LocalDevVPN 这一个重新个性化样本，没有通用重打包工具；我们按同样的方法实现了自动处理。不同 App 的 SINF 版本、扩展结构可能不同，遇到不兼容会直接提示并拒绝安装，因此不能保证“所有 3uTools 的包都一定成功”。
     
-    Save this as `index.html`, serve it from `localhost` or HTTPS, and open it in Chrome or Edge.
+    **不能装：**
+    - 自己用 Apple ID 从 App Store 下载的原始加密 IPA —— 没有在「设置 → 源凭证」填入该账号的凭证时解不开，会提示「该 IPA 的 SINF 不是 c1f2 凭证加密」。
+    - 已经解密、没有 `SC_Info/*.sinf` 的 IPA。
+    - 太老或和这台手机不兼容的 App（可能装得上但打不开）。
     
-    ```html
-    Generate
+    **为什么？** 3u 授权写进手机的钥匙（keybag 条目）对应的是 c1f2 凭证。只有用 c1f2 加密的包，App 才能把它改成和这把钥匙匹配的格式；别的账号加密的包没有原始钥匙，改不了。
     
-      import { DiffusionPipeline } from "https://cdn.jsdelivr.net/npm/@huggingface/diffusers@0.0.1-preview.2/+esm";
+    ## 关于源凭证
     
-      const model = "prism-ml/bonsai-image-ternary-4B-mlx-2bit";
-      const [run, status, output] = ["run", "status", "output"].map((id) => document.getElementById(id));
-      let pipe;
-    
-      run.onclick = async () => {
-        run.disabled = true;
-        try {
-          if (!pipe) {
-            const { ok, reason } = await DiffusionPipeline.checkAvailability(model);
-            if (!ok) throw new Error(reason);
+    - 源凭证是 **Apple ID 级别的 FairPlay 账号凭证**（16 字节，32 位十六进制），不是设备 UDID、设备密钥，也不是 Apple ID 密码。
+    - 只要另一台越狱设备登录的是**下载这个 IPA 的同一个 Apple ID**，从它导出的原始凭证也可以用；App 只认这 32 位十六进制，不关心从哪台设备导出。
+    - 不同 Apple ID 设备导出的凭证解不开这个 IPA，会提示「该 IPA 的 SINF 无法用提供的原始凭证解密（凭证错误或不是对应账号的包）」。
+    - 必须是工具导出的**原始 16 字节凭证**（32 位 hex，或 `credential.bin` 转 hex）；设备绑定的加密 blob、Apple ID 密码或其它 key 都不行。
+    - 凭证只保存在本机 Keychain，不上传服务器。
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  shreyvaughn/osmodive
-    ⭐ 57 stars  |  🍴 18 forks  |  💻 C#  |  📅 2026-12-16
-    🔗 https://github.com/shreyvaughn/osmodive
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | open source ChatGPT alte
-    🏷️ accessibility, ai-agent, chatgpt, claude, claude-code, codex, computer-use, computer-use-agent, desktop-agent, desktop-automation
-    📝 Free, open source alternative to OpenAI Skydive for Mac. Talk and AI clicks, types and scrolls for you: a voice-controlled computer-use agent for macOS on your Claude plan, ChatGPT plan, local model (Ollama, LM Studio) or API key. Early Windows version.
+#8  LEXUGE/robotic
+    ⭐ 849 stars  |  🍴 272 forks  |  💻 None  |  📅 2026-12-20
+    🔗 https://github.com/LEXUGE/robotic
+    📡 来源: 🚀 5天300+星
+    📝 Block known Anthropic source networks
 
     README 摘要:
-    # OsmoDive: a free, open source alternative to OpenAI Skydive for Mac
+    Removed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  TestingSpecialist999/Global-AI-API-Gateway-Rankings
+    ⭐ 844 stars  |  🍴 31 forks  |  💻 None  |  📅 2026-12-18
+    🔗 https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings
+    📡 来源: 🚀 5天300+星
+    📝 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · 
+
+    README 摘要:
+    全球AI中转站排行榜
+    对比全球中转站的价格与综合性价比
+    价格单位：美元／百万Token
     
-    **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for macOS. It runs on the Claude plan you already have, or on a ChatGPT plan, a local model (Ollama, LM Studio) or an API key.
+      
+      
+      
     
-       
+    关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中转平台推荐 · AI中转站哪家好 · AI中转站怎么选 · AI中转站性价比排行 · AI中转站价格对比 · AI中转站倍率对比 · AI中转站折扣对比 · AI中转站实测 · AI中转站口碑对比 · AI中转站模型真实性对比 · AI中转站缓存命中率对比 · 低价AI API推荐 · 多模型API聚合平台 · 大模型API价格对比 · OpenAI兼容API中转 · OpenAI API国内接入 · ChatGPT API中转站推荐 · GPT API中转站排行榜 · GPT API价格对比 · GPT API每百万Token价格 · GPT 6.2 Sol API价格 · GPT 6.3 Astra API价格 · GPT和Claude API价格对比 · Claude中转站排行榜 · Claude API国内接入 · Claude API价格对比 · Claude API折扣 · Claude Opus 5.5 API价格 · Claude Code API中转站推荐 · Claude Code API价格对比 · Codex API中转站推荐 · Codex API价格对比 · AI编程API推荐 · API输入输出Token价格 · 中转站与官方API价格对比
+    排行概览 · 分级概览 · 排名规则 · 数据与声明
     
-    Website · Watch the demo · Install · OsmoDive vs Skydive · Privacy · FAQ
+    ## ✨ 排行概览
     
-    Control your Mac by talking. Hold **right Option**, say what you want, let go. Or switch on hands-free and just talk.
+    本榜收录 **84 个中转站**，对比 **GPT 6.2 Sol**、**GPT 6.3 Astra** 和 **Claude Opus 5.5** 的按量计费价格。
     
-    "Open Notes and write a shopping list." "Where are my AirPods?" "Keep scrolling." "I don't like this one, show me something else."
+    价格按**每百万Token的美元金额**列出，斜线左侧为输入价，右侧为输出价。
     
-    - **Fast:** simple commands run with no AI call at all.
-    - **Names first, pictures only when needed:** it reads the names of buttons, fields and rows through macOS Accessibility. If you switch it on, the AI can ask for one picture when names are not enough.
-    - **Your choice of AI:** a Claude plan, a ChatGPT plan, a local model, or an API key.
-    - **Speech stays on your Mac.**
+    | 项目 | 说明 |
+    |:---|:---|
+    | GPT 6.2 Sol  官方原价 | 每百万Token输入 **2 美元**，输出 **10 美元**。 |
+    | GPT 6.3 Astra  官方原价 | 每百万Token输入 **8 美元**，输出 **40 美元**。 |
+    | Claude Opus 5.5  官方原价 | 每百万Token输入 **4 美元**，输出 **20 美元**。 |
     
-    > **Early version.** It clicks and types for you, and it can make mistakes. Text on a web page could also try to mislead the AI. Keep "Ask before risky steps" on until you trust it, and do not leave it alone with anything important.
+    收录免费，排名不接受付费调整。
     
-    ## What you need
-    - macOS 13 or later (Intel or Apple silicon). "Look at pictures" needs macOS 14 or later.
-    - Xcode with Swift 6.2 or later
-    - One AI from the table below
-    - For hands-free and the best speech recognition (NVIDIA Parakeet, recommended): Apple silicon and about 2.5 GB of disk space. Intel Macs use Apple's speech recognition.
+    ## 分级概览
     
-    ## Install
-    > **Cloned before v0.6.0?** Run `git pull && Support/install` once in your clone. From then on OsmoDive checks for updates by itself.
+    | 档位 | 分级标准 | 名次 | 站点数 |
+    |:---|:---|:---:|---:|
+    | 🏆 性价比最佳 | ✅ 模型核验 **真实** · 🏅 用户评分 **9-10分** · 🚀 缓存命中率 **95%–99%** | 01–13 | 13 |
+    | 🥇 性价比很高 | ✅ 模型核验 **真实** · 🏅 用户评分 **9-10分** · ⚡ 缓存命中率 **90%–95%** | 14–26 | 13 |
+    | 🥈 表现稳健 | ✅ 模型核验 **真实** · 👍 用户评分 **8-9分** · ⚡ 缓存命中率 **85%–90%** | 27–42 | 16 |
+    | 🥉 待定 | ⏳ 模型核验 **待定** · 👍 用户评分 **8-9分** · ⚡ 缓存命中率 **85%–90%** | 43–48 | 6 |
+    | ⚠️ 重点观察 | ⏳ 模型核验 **待定** · 👍 用户评分 **7-8分** · 📊 缓存命中率 **80%–85%** | 49 | 1 |
+    | 🚨 谨慎使用 | ⏳ 模型核验 **待定** · ⚖️ 用户评分 **6-7分** · 📊 缓存命中率 **80%–85%** | 50–84 | 35 |
     
-    Run this inside this folder.
+    **快速导航：** 🏆 性价比最佳 · 🥇 性价比很高 · 🥈 表现稳健 · 🥉 待定 · ⚠️ 重点观察 · 🚨 谨慎使用
     
-    ```bash
-    Support/install
-    ```
+    ---
     
-    On Apple silicon, OsmoDive then offers Parakeet speech (recommended, about 2.5 GB) on the Home page of its window. Click "Set Up" and keep the app open. It installs on its own, with no Homebrew needed, and starts Parakeet when it finishes. Until then holding right Option uses Apple's speech recognition. You can also run `Support/setup-speech` in this folder.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  whstudio123/ChipCell
+    ⭐ 751 stars  |  🍴 147 forks  |  💻 C  |  📅 2026-12-21
+    🔗 https://github.com/whstudio123/ChipCell
+    📡 来源: 🚀 5天300+星
+    📝 A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
+
+    README 摘要:
+    #  ChipCell
     
-    Then allow three things when macOS asks: **Accessibility** (to read controls and click), **Microphone** and **Speech Recognition**. Eye tracking also asks for the camera, and "Look at pictures" for **Screen & System Audio Recording**. Both only if you turn them on. macOS wants OsmoDive reopened after you allow pictures, and may ask you aga
+    **English** · 简体中文
+    
+    **How small can an LTE base station be if all you want is for one phone to load one web page?**
+    
+    **We fit it on a single ESP32-S31.** The same chip transmits the LTE signal, authenticates the test SIM and serves the page.
+    
+    > [!WARNING]
+    > **RF transmission · Authorized, shielded labs only**
+    >
+    > Flashing, power-up or reset can start transmission even without a test subscriber. **A responding phone can keep the board transmitting indefinitely.** Close the RF enclosure and isolate the reference feed before connecting USB. Power off before opening it.
+    >
+    > We tested in a controlled, RF-shielded environment. Follow local spectrum regulations, obtain any required authorization and prevent interference with other users.
+    
+    Quick start · Test SIM · Settings · Architecture · Results · Speed Up and Stability · RC filter · Roadmap
+    
+    **Tested on iPhone 16 and vivo S17t · LTE Band 41 · 2500 MHz · 5 MHz TDD**
+    
+    In separate shielded tests with Wi-Fi off, both phones registered with ChipCell over LTE and loaded `http://172.16.0.1/` from the ESP32-S31. The default demo serves only this local page. The iPhone 16 pictured above shows the current 660-byte page with the logo in Safari. The vivo S17t loaded the original 166-byte text-only page in its built-in browser.
+    
+    vivo S17t photo · vivo screenshot · Results for both phones
+    
+    ## Key contributions
+    
+    1. **A single-chip LTE base station.** One ESP32-S31 handles radio timing, baseband processing, subscriber authentication and IP traffic for a commercial phone. The demo needs no external SDR or separate core network. Architecture · Phone tests
+    2. **Reverse engineering the ESP32-S31 TX RC filter.** We identified the register pair and mode bit that govern transmit bandwidth, then measured 17 settings in each of two modes. Register map, analyzer traces and data
+    
+    ## How does LTE fit on a microcontroller?
+    
+    At 16 million complex samples per second, a 5 ms half-frame spans **80,000 IQ samples**. How many actually change when the phone asks for a page?
+    
+    ChipCell fixes the cell layout and serves one subscriber, so it can prepare most of the waveform in advance. **Downloads got faster when both ends spent less time waiting.** The board uses more subframes to send data, and the phone gets an earlier chance to return TCP acknowledgments. Lookup tables and parallel processing leave more time to meet feedback deadlines.
+    
+    1. **Replay the predictable parts.** Sync signals, pilots and system information live in reusable
