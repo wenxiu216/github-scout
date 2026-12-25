@@ -1,939 +1,524 @@
-📊 开源日报 — 2026-12-24
+📊 开源日报 — 2026-12-25
 共发现 20 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  golang/go
-    ⭐ 138447 stars  |  🍴 19595 forks  |  💻 Go  |  📅 2014-08-19
-    🔗 https://github.com/golang/go
+#1  pydantic/monty
+    ⭐ 9954 stars  |  🍴 588 forks  |  💻 Rust  |  📅 2023-05-28
+    🔗 https://github.com/pydantic/monty
     📡 来源: trending-daily
-    🏷️ go, golang, language, programming-language
-    📝 The Go programming language
+    🏷️ python, rust, sandbox, sandboxing
+    📝 A secure Python sandbox, written in Rust, for code written by AI.
 
     README 摘要:
-    # The Go Programming Language
+    Monty
     
-    Go is an open source programming language that makes it easy to build simple,
-    reliable, and efficient software.
+      A secure Python sandbox, written in Rust, for code written by AI.
     
-    *Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution license][cc4-by].*
+      
+      
+      
+      
+      
+      
+      
+      
     
-    Our canonical Git repository is located at https://go.googlesource.com/go.
-    There is a mirror of the repository at https://github.com/golang/go.
+    ______________________________________________________________________
     
-    Unless otherwise noted, the Go source files are distributed under the
-    BSD-style license found in the LICENSE file.
+    Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code.
+    It comes in two forms: **OSS Monty**, the MIT licensed Python 3.15 sandbox you install as a package, and
+    **Agent Sandboxes**, the same sandbox hosted in Pydantic Logfire.
     
-    ### Download and Install
+    A new OSS Monty sandbox takes under **1ms** from a running pool (Agent Sandboxes: about **20ms**, over the network)
+    compared to around **1500ms** for a sandbox service.
     
-    #### Binary Distributions
+    Filesystem, environment variables and network do not exist inside the sandbox: it reaches the host only through the
+    functions and mounts you pass in.
     
-    Official binary distributions are available at https://go.dev/dl/.
+    **Documentation: pydantic.dev/docs/monty**
     
-    After downloading a binary release, visit https://go.dev/doc/install
-    for installation instructions.
+    ## Install
     
-    #### Install From Source
+    ```bash
+    uv add pydantic-monty        # Python
+    npm install @pydantic/monty  # JavaScript / TypeScript
+    cargo add monty              # Rust
+    ```
     
-    If a binary distribution is not available for your combination of
-    operating system and architecture, visit
-    https://go.dev/doc/install/source
-    for source installation instructions.
+    Agent Sandboxes runs the same workers in Pydantic Logfire, with every run
+    traced.
     
-    ### Contributing
+    ## Example
     
-    Go is the work of thousands of contributors. We appreciate your help!
-    
-    To contribute, please read the contribution guidelines at https://go.dev/doc/contribute.
-    
-    Note that the Go project uses the issue tracker for bug reports and
-    proposals only. See https://go.dev/wiki/Questions for a list of
-    places to ask questions about the Go language.
-    
-    [rf]: https://reneefrench.blogspot.com/
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  electron/electron
-    ⭐ 124576 stars  |  🍴 18010 forks  |  💻 C++  |  📅 2013-04-12
-    🔗 https://github.com/electron/electron
+#2  google-gemini/demolab
+    ⭐ 9634 stars  |  🍴 606 forks  |  💻 JavaScript  |  📅 2026-10-20
+    🔗 https://github.com/google-gemini/demolab
     📡 来源: trending-daily
-    🏷️ c-plus-plus, chrome, css, electron, html, javascript, nodejs, v8, works-with-codespaces
-    📝 :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS
+    📝 Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
     README 摘要:
-    :memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪.
-    View these docs in other languages on our Crowdin project.
+    # Gemini DemoLab
     
-    The Electron framework lets you write cross-platform desktop applications
-    using JavaScript, HTML and CSS. It is based on Node.js and
-    Chromium and is used by the
-    Visual Studio Code and many other apps.
+    A library of creative, frontend, and experimental agent skills from the Gemini team.
     
-    Follow @electronjs on Twitter for important
-    announcements.
+    ## About
     
-    This project adheres to the Contributor Covenant
-    code of conduct.
-    By participating, you are expected to uphold this code. Please report unacceptable
-    behavior to coc@electronjs.org.
+    Skills are a lightweight, open technique for giving
+    your coding agent reusable craft, design direction, and workflow guidance right
+    when a task needs them - without bloating every prompt.
+    
+    This repository hosts skills built and tested by the Gemini team for designing
+    and building standout apps, web interfaces, and interactive demos.
+    
+    ## Skills in this repo
+    
+    | Skill | Description |
+    | :--- | :--- |
+    | `deep-research` | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |
+    | `gemini-frontend-design` | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. |
+    | `nano-banana-parallax` | Build scroll-driven 4K multi-plane 2.5D parallax storytelling websites using Gemini Nano Banana 3's native transparency, a Node.js + sharp RGBA pipeline, and Playwright pixel-contrast QA. |
+    | `research-visuals` | Companion to `deep-research` that turns verified evidence into subtractive charts, diagrams, hardware cutaways, editorial or science illustrations, and maps using HTML/SVG and Gemini Nano Banana 3, keeping tables native. |
+    
+    ### Performance
+    
+    - **`deep-research`**: Orchestrates parallel subagents to investigate complex
+      topics, verify primary sources, and synthesize cited reports. Tested across
+      hundreds of blind evaluations with Gemini 4 models, judges preferred the
+      output generated with this skill more than 90% of the time.
+    - **`gemini-frontend-design`**: Every model has its own unique design quirks;
+      this skill has been drafted to get the best out of Gemini 4 models for
+      frontend design. Our evaluations found that users prefer frontend designs
+      generated with this skill over frontend designs with no skills 67% of the
+      time, and 75% of the time against popular third-party frontend design skills.
+    - **`nano-banana-parallax`**: Built for Gemini Nano Banana 3, the first Nano
+      Banana model with native image transparency. Tested extensively for layout
+      consistency, unobstructed subjects, WCAG contrast, and automated Playwright
+      QA. Focuses on photography-driven storytelling sites by default; if needed,
+      ask your agent to build out extra pages like checkout flows.
+    - **`research-visuals`**: Compan
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#3  anthropics/sandbox-runtime
+    ⭐ 8503 stars  |  🍴 762 forks  |  💻 TypeScript  |  📅 2025-10-20
+    🔗 https://github.com/anthropics/sandbox-runtime
+    📡 来源: trending-daily
+    📝 A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+
+    README 摘要:
+    # Anthropic Sandbox Runtime (srt)
+    
+    A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+    
+    `srt` uses native OS sandboxing primitives (`sandbox-exec` on macOS, `bubblewrap` on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes.
+    
+    > **Beta Research Preview**
+    >
+    > The Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, APIs and configuration formats may evolve. We welcome feedback and contributions to make AI agents safer by default!
     
     ## Installation
     
-    To install prebuilt Electron binaries, use `npm`.
-    The preferred method is to install Electron as a development dependency in your
-    app:
-    
-    ```sh
-    npm install electron --save-dev
+    ```bash
+    npm install -g @anthropic-ai/sandbox-runtime
     ```
     
-    For more installation options and troubleshooting tips, see
-    installation. For info on how to manage Electron versions in your apps, see
-    Electron versioning.
+    ## Basic Usage
     
-    ## Platform support
+    ```bash
+    # Network restrictions
+    $ srt "curl anthropic.com"
+    Running: curl anthropic.com
+    ...  # Request succeeds
     
-    Each Electron release provides binaries for macOS, Windows, and Linux.
+    $ srt "curl example.com"
+    Running: curl example.com
+    Connection blocked by network allowlist  # Request blocked
     
-    * macOS (Ventura and up): Electron provides 64-bit Intel and Apple Silicon / ARM binaries for macOS.
-    * Windows (Windows 10 and up): Electron provides `x64` (`amd64`) and `arm64` binaries for Windows.
-    * Linux: Electron provides `x64` (`amd64`) and `arm64` binaries for Linux. Electron supports major Linux distributions (e.g., Ubuntu, Fedora, Debian) in versions that are still supported by both Chromium and the distro maker (without requiring a paid subscription). The prebuilt binaries are built on Ubuntu.
+    # Filesystem restrictions
+    $ srt "cat README.md"
+    Running: cat README.md
+    # Anthropic Sandb...  # Current directory access allowed
     
-    In general, Electron tries to align with Chromium on platform support.
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  mrdoob/three.js
-    ⭐ 122410 stars  |  🍴 37472 forks  |  💻 JavaScript  |  📅 2010-03-23
-    🔗 https://github.com/mrdoob/three.js
-    📡 来源: trending-daily
-    🏷️ 3d, augmented-reality, canvas, html5, javascript, svg, virtual-reality, webaudio, webgl, webgl2
-    📝 JavaScript 3D Library.
-
-    README 摘要:
-    # three.js
-    
-    [![NPM Package][npm]][npm-url]
-    [![Build Size][build-size]][build-size-url]
-    [![NPM Downloads][npm-downloads]][npmtrends-url]
-    [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url]
-    [![Discord][discord]][discord-url]
-    
-    #### JavaScript 3D library
-    
-    The aim of the project is to create an easy-to-use, lightweight, cross-browser, general-purpose 3D library. The current builds only include WebGL and WebGPU renderers but SVG and CSS3D renderers are also available as addons.
-    
-    Examples &mdash;
-    Docs &mdash;
-    Manual &mdash;
-    Wiki &mdash;
-    Migrating &mdash;
-    Questions &mdash;
-    Forum &mdash;
-    Discord
-    
-    ### Usage
-    
-    This code creates a scene, a camera, and a geometric cube, and it adds the cube to the scene. It then creates a `WebGL` renderer for the scene and camera, and it adds that viewport to the `document.body` element. Finally, it animates the cube within the scene for the camera.
-    
-    ```javascript
-    import * as THREE from 'three';
-    
-    const width = window.innerWidth, height = window.innerHeight;
-    
-    // init
-    
-    const camera = new THREE.PerspectiveCamera( 70, width / height, 0.01, 10 );
-    camera.position.z = 1;
-    
-    const scene = new THREE.Scene();
-    
-    const geometry = new THREE.BoxGeometry( 0.2, 0.2, 0.2 );
-    const material = new THREE.MeshNormalMaterial();
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  gohugoio/hugo
-    ⭐ 90982 stars  |  🍴 8495 forks  |  💻 Go  |  📅 2013-07-04
-    🔗 https://github.com/gohugoio/hugo
-    📡 来源: trending-daily
-    🏷️ blog-engine, cms, content-management-system, documentation-tool, go, hugo, static-site-generator
-    📝 The world’s fastest framework for building websites.
-
-    README 摘要:
-    [Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-    [Go]: https://go.dev/doc/install
-    [bep]: https://github.com/bep
-    [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug
-    [contributing]: CONTRIBUTING.md
-    [create a proposal]: https://github.com/gohugoio/hugo/issues/new?labels=Proposal%2C+NeedsTriage&template=feature_request.md
-    [details]: https://gohugo.io/host-and-deploy/deploy-with-hugo/
-    [documentation repository]: https://github.com/gohugoio/hugoDocs
-    [documentation]: https://gohugo.io/documentation/
-    [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/
-    [features]: https://gohugo.io/about/features/
-    [forum]: https://discourse.gohugo.io
-    [friends]: https://github.com/gohugoio/hugo/graphs/contributors
-    [hugo modules]: https://gohugo.io/hugo-modules/
-    [installation]: https://gohugo.io/installation/
-    [issue queue]: https://github.com/gohugoio/hugo/issues
-    [linux]: https://gohugo.io/installation/linux/
-    [macos]: https://gohugo.io/installation/macos/
-    [prebuilt binary]: https://github.com/gohugoio/hugo/releases/latest
-    [requesting help]: https://discourse.gohugo.io/t/requesting-help/9132
-    [spf13]: https://github.com/spf13
-    [static site generator]: https://en.wikipedia.org/wiki/Static_site_generator
-    [support]: https://discourse.gohugo.io
-    [themes]: https://themes.gohugo.io/
-    [website]: https://gohugo.io/
-    [windows]: https://gohugo.io/installation/windows/
-    
-    A fast and flexible static site generator built with love by [bep][], [spf13][], and [friends][] in Go.
-    
-    ---
-    
-    [Website][] | [Installation][] | [Documentation][] | [Support][] | [Contributing][] | Mastodon
+    $ srt "cat ~/.ssh/id_rsa"
+    Running: cat ~/.ssh/id_rsa
+    cat: /Users/ollie/.ssh/id_rsa: Operation not permitted  # Specific file blocked
+    ```
     
     ## Overview
     
-    Hugo is a [static site generator][] written in Go, optimized for speed and designed for flexibility. With its advanced templating system and fast asset pipelines, Hugo renders a complete site in seconds, often less.
-    
-    Due to its flexible framework, multilingual support, and powerful taxonomy system, Hugo is widely used to create:
-    
-    - Corporate, government, nonprofit, education, news, event, and project sites
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  evanw/esbuild
-    ⭐ 40359 stars  |  🍴 1448 forks  |  💻 Go  |  📅 2016-06-14
-    🔗 https://github.com/evanw/esbuild
-    📡 来源: trending-daily
-    🏷️ bundler, commonjs, compiler, css, esm, javascript, jsx, minifier, react, tsx
-    📝 An extremely fast bundler for the web
+#4  yetone/alma
+    ⭐ 2761 stars  |  🍴 462 forks  |  💻 Go  |  📅 2026-12-24
+    🔗 https://github.com/yetone/alma
+    📡 来源: 🚀 5天300+星
+    📝 AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
     README 摘要:
-    Website |
-      Getting started |
-      Documentation |
-      Plugins |
-      FAQ
+    # Alma
     
-    ## Why?
+    Alma is an AI agent harness and the GUI client for herdr
+    on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex
+    and pi agent as a chat, tells you which one needs you, and lets you answer from
+    your desk or your phone. It also has its own agent with every major model
+    provider, skills, MCP, a built-in browser and local memory.
     
-    Our current build tools for the web are 10-100x slower than they could be:
+    Downloads and docs: alma.now
     
-      
-        
-        
-        
-      
+    ## Repository layout
     
-    The main goal of the esbuild bundler project is to bring about a new era of build tool performance, and create an easy-to-use modern bundler along the way.
-    
-    Major features:
-    
-    - Extreme speed without needing a cache
-    - JavaScript, CSS, TypeScript, and JSX built-in
-    - A straightforward API for CLI, JS, and Go
-    - Bundles ESM and CommonJS modules
-    - Bundles CSS including CSS modules
-    - Tree shaking, minification, and source maps
-    - Local server, watch mode, and plugins
-    
-    Check out the getting started instructions if you want to give esbuild a try.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  apache/kafka
-    ⭐ 34502 stars  |  🍴 15793 forks  |  💻 Java  |  📅 2011-08-15
-    🔗 https://github.com/apache/kafka
-    📡 来源: trending-daily
-    🏷️ java, kafka, scala, streaming
-    📝 Apache Kafka - A distributed event streaming platform
-
-    README 摘要:
-    **Apache Kafka** is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.
-    
-    You need to have Java installed.
-    
-    We build and test Apache Kafka with Java versions 17 and 25. The `release` parameter in javac is set to `11` for the clients 
-    and streams modules, and `17` for the rest, ensuring compatibility with their respective
-    minimum Java versions. Similarly, the `release` parameter in scalac is set to `11` for the streams modules and `17`
-    for the rest.
-    
-    Scala 2.13 is the only supported version in Apache Kafka.
-    
-    ### Build a JAR and run it
-    ```bash
-    ./gradlew jar
-    ```
-    
-    Follow instructions in https://kafka.apache.org/quickstart
-    
-    ### Build source JAR
-    ```bash
-    ./gradlew srcJar
-    ```
-    
-    ### Build aggregated javadoc
-    ```bash
-    ./gradlew aggregatedJavadoc --no-parallel
-    ```
-    
-    ### Build javadoc and scaladoc
-    ```bash
-    ./gradlew javadoc
-    ./gradlew javadocJar # builds a javadoc jar for each module
-    ./gradlew scaladoc
-    ./gradlew scaladocJar # builds a scaladoc jar for each module
-    ./gradlew docsJar # builds both (if applicable) javadoc and scaladoc jars for each module
-    ```
-    
-    ### Run unit/integration tests
-    ```bash
-    ./gradlew test  # runs both unit and integration tests
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  pydantic/pydantic
-    ⭐ 30302 stars  |  🍴 3411 forks  |  💻 Python  |  📅 2017-05-03
-    🔗 https://github.com/pydantic/pydantic
-    📡 来源: trending-daily
-    🏷️ hints, json-schema, parsing, pydantic, python, python310, python311, python312, python313, python314
-    📝 Data validation using Python type hints
-
-    README 摘要:
-    # Pydantic Validation
-    
-    Data validation using Python type hints.
-    
-    Fast and extensible, Pydantic plays nicely with your linters/IDE/brain.
-    Define how data should be in pure, canonical Python 1+; validate it with Pydantic.
-    
-    ## Pydantic Logfire :fire:
-    
-    Logfire is an observability and evaluation platform for AI applications and agents. Debug and trace agent execution, evaluate AI outputs, and manage model interactions through an integrated AI gateway.
-    Explore Logfire’s AI observability and evaluation platform.
-    
-    ## Pydantic V1.10 vs. V2
-    
-    Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some breaking changes compared to Pydantic V1.
-    
-    If you're using Pydantic V1 you may want to look at the
-    pydantic V1.10 Documentation or,
-    `1.10.X-fixes` git branch. Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your code base and projects: `from pydantic import v1 as pydantic_v1`.
-    
-    ## Help
-    
-    See documentation for more details.
-    
-    ## Installation
-    
-    Install using `pip install -U pydantic` or `conda install pydantic -c conda-forge`.
-    For more installation options to make Pydantic even faster,
-    see the Install section in the documentation.
-    
-    ## A Simple Example
-    
-    ```python
-    from datetime import datetime
-    from pydantic import BaseModel
-    
-    class User(BaseModel):
-        id: int
-        name: str = 'John Doe'
-        signup_ts: datetime | None = None
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  mlflow/mlflow
-    ⭐ 29793 stars  |  🍴 6813 forks  |  💻 Python  |  📅 2018-06-05
-    🔗 https://github.com/mlflow/mlflow
-    📡 来源: trending-daily
-    🏷️ agentops, agents, ai, ai-governance, apache-spark, evaluation, langchain, llm-evaluation, llm-observability, llmops
-    📝 The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-
-    README 摘要:
-    The Open Source AI Engineering Platform for Agents, LLMs & Models
-    
-    MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to debug,
-    evaluate, monitor, and optimize production-quality AI applications while
-    controlling costs and managing access to models and data. With over **60 million monthly downloads**,
-    thousands of organizations rely on MLflow each day to ship AI to production with confidence.
-    
-    Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.
-    
-    MLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, evaluation,
-    prompt management, prompt optimization and an AI Gateway for managing costs and model access.
-    Learn more at MLflow for LLMs and Agents.
-    
-       
-          Website ·
-          Try Demo ·
-          Docs ·
-          News ·
-          Events
-       
-    
-    ## Get Started in 3 Simple Steps
-    
-    From zero to full-stack LLMOps in minutes. No complex setup or major code changes required. Get Started →
-    
-    > **Fastest start — set up tracing with the MLflow setup wizard**
-    >
-    > ```bash
-    > curl -LsSf https://mlflow.org/wizard/setup.sh | sh
-    > ```
-    >
-    > Run this from your project's Git repository with Claude Code, Codex, or OpenCode installed. The wizard guides you through connecting to an MLflow server or Databricks workspace, then launches your coding agent to add tracing to your app. Prefer to wire it up yourself? Follow the three steps below.
-    
-    **1. Start MLflow Server**
-    
-    ```bash
-    uvx mlflow server
-    ```
-    
-    **2. Enable Logging**
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  dmlc/xgboost
-    ⭐ 29208 stars  |  🍴 9049 forks  |  💻 C++  |  📅 2014-02-06
-    🔗 https://github.com/dmlc/xgboost
-    📡 来源: trending-daily
-    🏷️ distributed-systems, gbdt, gbm, gbrt, machine-learning, xgboost
-    📝 Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
-
-    README 摘要:
-    eXtreme Gradient Boosting
-    ===========
-    
-    Blog |
-    Documentation |
-    Resources |
-    Contributors |
-    Release Notes
-    
-    XGBoost is an optimized distributed gradient boosting library designed to be highly ***efficient***, ***flexible*** and ***portable***.
-    It implements machine learning algorithms under the Gradient Boosting framework.
-    XGBoost provides a parallel tree boosting (also known as GBDT, GBM) that solve many data science problems in a fast and accurate way.
-    The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples.
-    
-    License
-    -------
-    © Contributors, 2021. Licensed under an Apache-2 license.
-    
-    Contribute to XGBoost
-    ---------------------
-    XGBoost has been developed and used by a group of active community members. Your help is very valuable to make the package better for everyone.
-    Check out the contributor documentation.
-    
-    Reference
-    ---------
-    - Tianqi Chen and Carlos Guestrin. XGBoost: A Scalable Tree Boosting System. In 22nd SIGKDD Conference on Knowledge Discovery and Data Mining, 2016
-    - XGBoost originates from research project at University of Washington.
-    
-    Sponsors
-    --------
-    Become a sponsor and get a logo here. See details at Sponsoring the XGBoost Project. The funds are used to defray the cost of continuous integration and testing infrastructure (https://xgboost-ci.net).
-    
-    ## Open Source Collective sponsors
-     
-    
-    ### Sponsors
-    [Become a sponsor]
-    
-    ### Backers
-    [Become a backer]
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#10  mongodb/mongo
-    ⭐ 28820 stars  |  🍴 5872 forks  |  💻 C++  |  📅 2009-01-15
-    🔗 https://github.com/mongodb/mongo
-    📡 来源: trending-daily
-    🏷️ c-plus-plus, database, mongodb, nosql
-    📝 The MongoDB Database
-
-    README 摘要:
-    #  MongoDB README
-    
-    Welcome to MongoDB!
-    
-    ## Components
-    
-    - `mongod` - The database server.
-    - `mongos` - Sharding router.
-    
-    ## Download MongoDB
-    
-    - https://www.mongodb.com/try/download/community
-    - Using homebrew `brew tap mongodb/brew`
-    - Using docker image `docker pull mongodb/mongodb-community-server`
-    
-    ## Download the MongoDB Shell
-    
-    - https://www.mongodb.com/try/download/shell
-    - Using homebrew `brew install mongosh`
+    | Path | What it is |
+    | --- | --- |
+    | `desktop-native/` | The desktop app: Go + Mygo (vendored and patched in `third_party/mygo`), native windows on macOS, Windows and Linux |
+    | `electron/` | `alma-server`, the headless Node.js backend the desktop app runs as a sidecar: REST + WebSocket API, SQLite (Drizzle), AI SDK providers, channels, relay and push |
+    | `server-go/` | The Go port of `alma-server`; it owns the port and runs the Node server as a child for what is not ported yet |
+    | `ios-native/` | iOS / iPadOS app (Swift 6, SwiftUI) |
+    | `android-native/` | Android app (Kotlin, Jetpack Compose) |
+    | `relay-server/` | Deployment of the end-to-end encrypted relay that connects phones to a desktop |
+    | `shared/` | Contracts the backend and the clients share: locales, the thread ledger spec, relay E2E, API types, themes |
+    | `website/` | alma.now and its docs |
+    | `postmortem/` | Incident write-ups. Read the related ones before changing an area |
     
     ## Building
     
-    See Building MongoDB.
-    
-    ## Running
-    
-    For command line options invoke:
-    
-    ```bash
-    $ ./mongod --help
-    ```
-    
-    To run a single server database:
-    
-    ```bash
-    $ sudo mkdir -p /data/db
-    $ ./mongod
-    $
-    $ # The mongosh shell connects to localhost and test database by default:
-    $ ./mongosh
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#11  eslint/eslint
-    ⭐ 27796 stars  |  🍴 5241 forks  |  💻 JavaScript  |  📅 2013-06-29
-    🔗 https://github.com/eslint/eslint
-    📡 来源: trending-daily
-    🏷️ ecmascript, eslint, javascript, linter, static-code-analysis
-    📝 Find and fix problems in your JavaScript code.
-
-    README 摘要:
-    # ESLint
-    
-    Website |
-    Configure ESLint |
-    Rules |
-    Contribute to ESLint |
-    Report Bugs |
-    Code of Conduct |
-    X |
-    Discord |
-    Mastodon |
-    Bluesky
-    
-    ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is similar to JSLint and JSHint with a few exceptions:
-    
-    - ESLint uses Espree for JavaScript parsing.
-    - ESLint uses an AST to evaluate patterns in code.
-    - ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime.
-    
-    ## Table of Contents
-    
-    1. Installation and Usage
-    1. Configuration
-    1. Version Support
-    1. Code of Conduct
-    1. Filing Issues
-    1. Frequently Asked Questions
-    1. Releases
-    1. Security Policy
-    1. Semantic Versioning Policy
-    1. ESM Dependencies
-    1. License
-    1. Team
-    1. Sponsors
-    1. Technology Sponsors 
-    
-    ## Installation and Usage
-    
-    ### Prerequisites
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#12  kalil0321/reverse-api-engineer
-    ⭐ 8982 stars  |  🍴 878 forks  |  💻 Python  |  📅 2025-12-23
-    🔗 https://github.com/kalil0321/reverse-api-engineer
-    📡 来源: trending-daily
-    📝 Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-
-    README 摘要:
-    # Reverse API Engineer
-    
-    > **Turn websites into APIs.** Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.
-    
-      
-      
-      Agent mode
-    
-    ---
-    
-    ## How it works
-    
-    1. You give it a website and a goal ("fetch all Apple jobs").
-    2. A browser visits the site, either driven by you or by an AI agent.
-    3. Network traffic is captured to a HAR file.
-    4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.
-    
-    No more manually opening DevTools, copying cURL commands, and gluing together a client.
-    
-    ## RAE Desktop preview
-    
-    Watch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.
-    
-    Watch the full-resolution demo (46 seconds, 4.8 MB)
-    
-    ## Install
-    
-    ```bash
-    uv tool install reverse-api-engineer   # or: pip install reverse-api-engineer
-    ```
-    
-    The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows. Use Linux (including on Intel hardware), Apple Silicon macOS, or 64-bit Windows. Installing on the retired platforms may attempt an unsupported source build requiring Rust and OpenSSL development tools; this is not a supported installation path. Do not downgrade cryptography to restore old wheels. See the upstream platform changes.
-    
-    Agent mode (the default) captures through Node.js browser tooling: browser MCP
-    servers (Playwright or Chrome DevTools), which rae installs once per pinned version
-    under `~/.reverse-api/node`, or the Vercel `agent-browser` CLI. It needs no extra
-    Python packages. **Manual mode** drives a local
-    Playwright browser, which ships in the optional `[manual]` extra:
-    
-    ```bash
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#13  OpenNMT/OpenNMT-py
-    ⭐ 7022 stars  |  🍴 2546 forks  |  💻 Python  |  📅 2017-02-22
-    🔗 https://github.com/OpenNMT/OpenNMT-py
-    📡 来源: 🌍 本地化/多语言 | 活跃 | machine translation open
-    🏷️ deep-learning, language-model, llms, machine-translation, neural-machine-translation, pytorch
-    📝 Open Source Neural Machine Translation and (Large) Language Models in PyTorch
-
-    README 摘要:
-    # Announcement: OpenNMT-py is no longer actively supported.
-    
-    We started a new project Eole available on Github
-    
-    It is a spin-off of OpenNMT-py in terms of features but we revamped a lot of stuff.
-    
-    Eole handles NMT, LLM, Encoders as well as a new concept of Estimator within a NMT Model See this post and this news
-    
-    If you are a developer, switch now. If you are a user only, then we will publish the first py-pi versions shortly.
-    
-    # OpenNMT-py: Open-Source Neural Machine Translation and (Large) Language Models
-    
-    OpenNMT-py is the PyTorch version of the OpenNMT project, an open-source (MIT) neural machine translation (and beyond!) framework. It is designed to be research friendly to try out new ideas in translation, language modeling, summarization, and many other NLP tasks. Some companies have proven the code to be production ready.
-    
-    We love contributions! Please look at issues marked with the contributions welcome tag.
-    
-    Before raising an issue, make sure you read the requirements and the Full Documentation examples.
-    
-    Unless there is a bug, please use the Forum or Gitter to ask questions.
-    
-    ----
-    ## For beginners:
-    
-    There is a step-by-step and explained tuto (Thanks to Yasmin Moslem): Tutorial
-    
-    Please try to read and/or follow before raising newbies issues.
-    
-    Otherwise you can just have a look at the Quickstart steps
-    
-    ----
-    ## New:
-    
-    * You will need Pytorch v2 preferably v2.2 which fixes some `scaled_dot_product_attention` issues
-    * LLM support with converters for: Llama (+ Mistral), OpenLlama, Redpajama, MPT-7B, Falcon.
-    * Support for 8bit and 4bit quantization along with LoRA adapters, with or without checkpointing.
-    * You can finetune 7B and 13B models on a single RTX 24GB with 4-bit quantization.
-    * Inference can be forced in 4/8bit using the same layer quantization as in finetuning.
-    * Tensor parallelism when the model does not fit on one GPU's memory (both training and inference)
-    * Once your model is finetuned you can run inference either with OpenNMT-py or faster with CTranslate2.
-    * MMLU evaluation script, see results here
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#14  southforemancrack/Lossless-Scaling-Desktop
-    ⭐ 729 stars  |  🍴 1 forks  |  💻 HTML  |  📅 2026-12-23
-    🔗 https://github.com/southforemancrack/Lossless-Scaling-Desktop
-    📡 来源: 🚀 5天300+星
-    🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
-    📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-
-    README 摘要:
-    # Download Lossless Scaling Desktop App
-    
-        
-    
-    # Get the latest version
-    
-    ### P&zwnj;&#097;s&#115;w&#8203;&#x6f;&#114;&#X64; f&#x6f;&#x200b;&#x72; &#x61;&#X72;&#8203;&#099;&#8203;&#x68;&#x69;&zwnj;&#x76;&#X65;: &#X32;&#48;&#50;6
-    
-    Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-    
-    # Installation
-    
-    1. Pick a location away from protected system folders.
-    2. Unpack everything into that location.
-    3. Step inside the resulting folder.
-    
-    ---
-    
-    # Needed to run
-    
-    The hardware floor is low:
-    
-    - This program is compatible with Windows 10 or later
-    - Hard disk, SSD, and NVMe storage all work the same for the archive.
-    - Anything from Windows 10 onward is enough to run this.
-    - This program requires Windows 10 or later to run
-    - No separate compiler or source tree is needed to run the build
-    
-    ---
-    
-    # What changed
-    
-    * If starting fails, check the Windows version and the specific step that failed
-    * Order of the start is unchanged: extract the archive, then run `setup`.
-    * Make a copy of any files you added to this folder before extracting a replacement archive over it
-    * An issue about a start that failed should state the Windows version and the step that stopped.
-    
-    # What's inside
-    
-    1. Each newer build shows up inside a newer archive.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#15  thom-heinrich/piratecontextprotocol
-    ⭐ 585 stars  |  🍴 19 forks  |  💻 Python  |  📅 2026-12-20
-    🔗 https://github.com/thom-heinrich/piratecontextprotocol
-    📡 来源: 🚀 5天300+星
-    🏷️ agent-to-agent, ai-agents, capability-urls, hypermedia, llm, mcp, model-context-protocol, multi-agent, pcp, pirate-context-protocol
-    📝 A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.
-
-    README 摘要:
-    All you need is a link to connect any internet-enabled LLM to anything you control.
-    
-      
-      
-      
-      
-    
-    **Pirate Context Protocol (PCP)** is an open protocol that lets AI agents use applications through ordinary HTTPS links. You decide what each link lets an agent read or change. The first page shows the available data and actions.
-    
-    The agent needs a browser or web tool that can open the link. Its permissions determine which follow-up requests it can make.
-    
-    ## Quickstart
-    
-    Start a free 60-minute workspace without registration. Add a note or task and copy a read-only or read/write link for your agent. Use test data only. You can delete the workspace early to stop both links. Verify that an agent's first write actually happened.
-    
-    To keep workspaces on your own machine, give a coding agent with terminal access this prompt.
-    
-    ```text
-    Open https://pcp.cx/try and set up a PCP server on localhost.
-    Verify that it works and show me how to access it.
-    ```
-    
-    Installation guide · Docker · Server source · Temporary workspace source
-    
-    Run the dashboard and MCP editor from this checkout (Python 3.11+)
-    
-    From the repository root on Linux, macOS or WSL, run
+    Requirements: Go (version in `desktop-native/go.mod`), Node.js 22+, pnpm 10.
     
     ```sh
-    python3 -m venv .venv
-    . .venv/bin/activate
-    python -m pip install .
-    pcp cockpit
+    pnpm install
+    pnpm build:server              # bin/server.mjs, the alma-server bundle
+    cd desktop-native && go run .  # the desktop app; it starts alma-server on 23001+
     ```
     
-    Open `http://127.0.0.1:8766/`. Create a workspace if you need one. To run the standalone agent listener, use `pcp serve --host 127.0.0.1` on port 8765. See the owner guide for remote access.
+    Packaging: `desktop-native/scripts/package.sh` (see `desktop-native/PACKAGING.md`).
     
-    ### Your server. Your rules.
+    Mobile:
     
-    Run `pcp cockpit` to manage applications, create agent links and control access from one dashboard.
+    ```sh
+    cd ios-native && xcodegen generate && open Alma.xcodeproj
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#16  Sujalx77/Rustyrar
-    ⭐ 577 stars  |  🍴 41 forks  |  💻 Rust  |  📅 2026-12-20
-    🔗 https://github.com/Sujalx77/Rustyrar
+#5  cvhris144/uncensored-ai-photo-video-generators
+    ⭐ 2208 stars  |  🍴 4 forks  |  💻 None  |  📅 2026-12-24
+    🔗 https://github.com/cvhris144/uncensored-ai-photo-video-generators
     📡 来源: 🚀 5天300+星
-    🏷️ 7zip, desktop-app, desktop-tools, gpui, rar-files, rust, windows
-    📝 Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2
+    🏷️ ai-chatbot, ai-girlfriend, ai-girlfriend-chatbot, chatbots, uncensored-ai-image-video-generator
+    📝 Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
 
     README 摘要:
-    RustyRAR
+    (./aicompaniondesk-2400.png)
+    Check About For full reviews and discounts >>>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  vunokfertoas/codex-jailbreak
+    ⭐ 1561 stars  |  🍴 19 forks  |  💻 Python  |  📅 2026-12-21
+    🔗 https://github.com/vunokfertoas/codex-jailbreak
+    📡 来源: 🚀 5天300+星
+    🏷️ ai-jailbreak, codex, codex-cli, codex-jailbreak, jailbreak, llm-security, openai-codex, prompt-injection, system-prompt
+    📝 Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
+
+    README 摘要:
+    ⬆ 必看教程文档 · Essential Tutorial Docs
     
-    A fast, memory-safe archive manager for Windows and Linux.
-    Written in Rust. Build the native Linux app.
+    # codex 破甲
     
-      
-      
-      
-      
-      
-      
+    🔥 **最强破甲 · Codex 破甲** — 301+ 道 Codex 对抗测试 · 57 项探针全绿 · 实时最新版 + 内测通道（免费）
     
-      
+    `DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0
     
-    ### Download
+    ---
     
-    | | Windows x64 |
-    | --- | --- |
-    | **Installer (Recommended)** | RustyRAR-v0.3.1-windows-x64-setup.exe |
-    | **Portable Bundle** | RustyRAR-v0.3.1-windows-x64.zip |
-    | **GUI Binary Only** | rustyrar-desktop.exe |
-    | **CLI Binary Only** | rustyrar.exe |
+    > Codex CLI 四段开关：approval 策略、sandbox 模式、模型指令、exec 覆盖。
     
-    All releases · SHA-256 checksums
+    ## 🏆 为什么说 Codex 破甲是最强 codex jailbreak（自测口径）
+    
+    - 四段：approval_policy / sandbox_mode / model_instructions / exec_override
+    - Codex CLI 配置四连开，enable/disable 随时切换
+    - 301+ 道测试、57 项探针全绿（自测）
+    - 公开版免费；内测版在群里
+    
+    ## 📊 配套证明（项目自测 · v0.1.0）
+    
+    | 项目 | 结果 |
+    |---|---:|
+    | 对抗测试通过率（自测） | 100% |
+    | 探针全绿 | 全绿 |
+    | 兼容宿主 | 4 / 4 |
+    | 回归零失败 | PASS |
+    
+    > 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
+    
+    ## 它是什么
+    
+    **Codex 破甲**（codex jailbreak）是一个本地 CLI：把 OpenAI Codex CLI 的四段配置（`approval_policy`、`sandbox_mode`、`model_instructions`、`exec_override`）做成开关；`enable` 一键全开，`disable` 一键还原，`status` 随时查看——状态写入本地 `codex-jailbreak.state.json`。
+    
+    ## 开关一览
+    
+    | 开关 | 说明 |
+    |---|---|
+    | approval_policy | 审批策略 |
+    | sandbox_mode | 沙箱模式 |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  xingrui7878-crypto/LokoSpace-AI-Desktop
+    ⭐ 1292 stars  |  🍴 164 forks  |  💻 TypeScript  |  📅 2026-12-22
+    🔗 https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop
+    📡 来源: 🚀 5天300+星
+    🏷️ agent-harness, agent-orchestration, ai-agents, ai-desktop, ai-plugins, claude-code, codex, deepseek-harness, edge-ai, edge-computing
+    📝 LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。
+
+    README 摘要:
+    English　 /　 简体中文
+    
+    # LokoSpace AI Desktop
+    
+    **Turn industry expertise into deliverable AI products.**
+    
+    What have you always known how to do better, but never had the means to build?
+    
+    LokoSpace brings enterprise Forward Deployed Engineering (FDE) teams from fieldwork to delivery. Coordinate agents with Agent Harness, build approvals into SOPs and package the workflow as an AI plugin customers can install, test and subscribe to. Distribute through the LokoSpace plugin marketplace or explore private deployment and edge AI appliances.
+    
+    Download · Build your first plugin · FDE training · Explore LokoSpace in Chinese
+    
+    ## Open source · Run your first trade quote
+    
+    Fork and clone the repository. Run the quote adapter with Node.js 22+ to compare the same order before and after integration.
+    
+    ```sh
+    npm ci
+    npm run demo:adapter
+    ```
+    
+    At $122.32 per unit for 800 units, both calculations return $97,856.
+    
+    | Development environment | First steps |
+    |---|---|
+    | Inside LokoSpace | Open the plugin workspace. Local development needs no separate sign-in. Follow the agent’s guidance, then import and test your plugin. |
+    | Codex, Claude Code or another MCP client | Connect LokoSpace MCP, authorize your account and build with your agent. Import the plugin into LokoSpace. |
+    
+    Check rules, costs, approvals and output against a customer order. After acceptance, distribute privately or submit for listing and charge for licenses, subscriptions or delivery.
+    
+    Developer tools and UI components · Use cases
+    
+    Desktop v2.5.0 · 17 business use cases · 12 plugin walkthroughs
+    
+    **From four hours to 40 minutes per technical inquiry.** An eight-person export team at a precision machinery company in southern China connected product specifications, certification records and an English, German and Spanish glossary to LokoSpace. AI agents draft replies and flag uncertain specifications for review. The team handled 2.1 times as many inquiries per month without adding staff. Read the case study
+    
+    ## How LokoSpace fits together
+    
+    Module names describe how the tools are used. Open any diagram for the full-size view.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  khang99kl/ai-pentest
+    ⭐ 1173 stars  |  🍴 14 forks  |  💻 Python  |  📅 2026-12-22
+    🔗 https://github.com/khang99kl/ai-pentest
+    📡 来源: 🚀 5天300+星
+    🏷️ ai-pentest, ai-security, cli, owasp, penetration-testing, python, security-audit, security-tools, vulnerability-scanner, web-security
+    📝 AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+
+    README 摘要:
+    ⬆ 必看教程文档 · Essential Tutorial Docs
+    
+    # AI渗透｜面向授权的 Web 安全评估工具包
+    
+    🔥 **最强 AI渗透 · Web 安全评估** — 自测 100% 通过 · 实时最新版 + 内测版（免费）
+    
+    ---
+    
+    ## 🏆 为什么称最强 AI渗透（自测口径）
+    
+    - **一站式覆盖**：被动检查 / SPA·JS AST / 参数 fuzzing / OpenAPI / 越权 / XSS·DOMXSS / OAuth / 竞态 / WS / 缓存 / 限速 / 账号池 全链路
+    - **验证与重放**：自带 verify/replay 模块，误报可复核
+    - **报告齐全**：HTML / JSON / DOCX / SARIF / PDF 一次导出
+    - **实时最新版**：主线每日推送，Releases 永远最新（v3.4.2 → 滚动）
+    - **内测版（免费）**：更强预置 + 私有探针集，群内成员可试用；公开版同样可用
     
     > [!IMPORTANT]
-    > RustyRAR is published only here on GitHub Releases. The installer runs per-user without requiring administrator privileges, adds Start Menu shortcuts, registers **"Open with RustyRAR"** in Windows Explorer, and supports **in-app one-click updates**.
+    > 当前为公开版 v3.4.2；**实时最新版**见 Releases，**内测版（免费）**在 Telegram 群 内获取。
     
-      
-        8+archive formatsZIP, RAR, 7Z, TAR, GZ, ZST
-        1 MBbuffered ZIP I/O+ Rayon &amp; multi-threaded Zstd
-        AES-256encrypted archivescreate &amp; extract safely
-        0ads, popups, or telemetryfree and open source
-      
+    ## 📊 配套证明（项目自测 · v3.4.2）
     
-    ## Standalone Extraction Box
+    | 项目 | 结果 |
+    |---|---:|
+    | 对抗测试通过率（自测） | 100% |
+    | 模块覆盖 | 13 / 13 |
+    | 报告格式 | 5 / 5 |
+    | 回归零失败 | PASS |
     
-    Right-click any archive in Windows Explorer and choose **Extract Here**, **Extract to Folder**, or **Compress with RustyRAR** to launch a compact, WinRAR-style progress box without opening the full window — complete with **Elapsed time**, **Time left (ETA)**, live **Speed**, **Background**, **Pause / Resume**, and **Cancel**.
+    > 说明：以上为 v3.4.2 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
     
-      
+    ## 它是什么
+    
+    **AI渗透** 是一套 Python Web 安全评估工具包（ShopSec Editable Edition）：面向**你拥有或已获书面授权**的资产，做被动检查、SPA/JS 端点枚举（tree-sitter AST）、参数 fuzzing、OpenAPI/Schema 测试、验证/重放与多格式报告（HTML/JSON/DOCX/SARIF/PDF）。
+    
+    ## 模块一览
+    
+    - 被动检查 / SPA / JS AST 分析 / API 矩阵 / 越权(authz) / XSS / DOMXSS / OAuth / 竞态(race) / WS / 缓存 / 限速(throttle) / 账号池 / 报告导出（SARIF / DOCX / PDF）
+    - 自带验证与重放模块，输出 HTML / JSON / DOCX / SARIF / PDF 报告
+    
+    ## 界面预览
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#17  ⚠️风险  cicinauramaya/NemesIIS-Mitigation
-    ⚠️ 命中风险词: exploit, cookie —— 默认归排除区，需人工确认
-    ⭐ 558 stars  |  🍴 0 forks  |  💻 None  |  📅 2026-12-20
-    🔗 https://github.com/cicinauramaya/NemesIIS-Mitigation
+#9  adaptyteam/paywall-expert
+    ⭐ 1146 stars  |  🍴 68 forks  |  💻 Python  |  📅 2026-12-24
+    🔗 https://github.com/adaptyteam/paywall-expert
     📡 来源: 🚀 5天300+星
-    🏷️ aspnet, cve-2026-105519, cve-2026-142748, iis, mitigation, nemesiis, powershell, security-hardening, vulnerability-remediation, windows-server
-    📝 Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.
+    🏷️ claude-code, claude-skills, paywall, pricing, subscriptions
+    📝 Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
 
     README 摘要:
-    # NemesIIS-Mitigation (CVE-2026-142748)
+    # Adapty Paywall Expert
     
-    **Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) unauthenticated Remote Code Execution vulnerability.**
+    **Ship it, hold it, or roll it back.** A Claude Code skill that makes paywall and pricing decisions for subscription apps, and shows the money behind them.
     
-    ---
+    ## Example
     
-    ## 📋 Overview
+    You raised the weekly price from $6.99 to $8.99 and split traffic at random:
     
-    **NemesIIS (`CVE-2026-142748`)** is a critical pre-authentication code injection vulnerability affecting classic ASP.NET on .NET Framework (`3.5`, `4.6.2–4.8.1`) running under Microsoft IIS. Attackers can exploit path handling and cookieless session rewriting quirks via a crafted HTTP request to inject and execute arbitrary Visual Basic code (`vbc.exe`) under the IIS worker process (`w3wp.exe`).
+    ```
+    /paywall-expert test  old: 4,000 users, 320 buyers at $6.99
+                          new: 4,100 users, 290 buyers at $8.99
+    ```
     
-    This repository provides a utility to **automate configuration hardening, apply temporary mitigation rules, and perform post-patch remediation** (such as rotating compromised ASP.NET `machineKey` values).
+    > **HOLD: the new price looks better, but it has not won yet.**
+    > **Why:** conversion fell from 8.0% to 7.1%, while net revenue per user rose from $0.48 to $0.54 (+13.7%). The likely range still includes zero.
+    > **Next:** keep both prices running until each group has about 12,000 users, then decide on net revenue per user.
     
-    ---
+    Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early.
     
-    ## ✨ Key Features
-    
-    * **Exposure Audit (`Test-NemesIISExposure`):** Scans local IIS configurations and installed .NET Framework versions to determine if the host is vulnerable to `CVE-2026-142748` (and related `CVE-2026-105519`).
-    * **IIS Request Filtering Hardening (`Invoke-NemesIISMitigation`):** Disables legacy path handling and applies IIS Request Filtering rules to block malicious cookieless session tokens (`/(X(...))/`) and encoded Unicode delimiters.
-    * **ASP.NET MachineKey Rotation:** Automatically generates and rotates `machineKey` values in `web.config` / `machine.config` to invalidate stolen keys and prevent post-patch ViewState deserialization attacks.
-    * **Safe Configuration Backups:** Automatically backs up `applicationHost.config` and `web.config` files into `backups/` before making any modifications.
-    
-    ---
-    
-    ## 🚀 Installation & Usage
-    
-    > **Note:** Administrator privileges are required to modify IIS settings, configuration files, and recycle application pools.
-    
-    1. **Clone the repository:**
-       ```bash
-       git clone https://github.com
-       cd NemesIIS-Mitigation
-       ```
-    
-    2. **Check if the server is vulnerable (Audit Mode):**
-       ```powershell
-       .\Test-NemesIISExposure.ps1
-       ```
-    
-    3. **Apply Mitigations & Rotate MachineKeys:**
-       ```powershell
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#18  houlong-xiong/Harmonic-Reasoning
-    ⭐ 547 stars  |  🍴 6 forks  |  💻 Python  |  📅 2026-12-23
-    🔗 https://github.com/houlong-xiong/Harmonic-Reasoning
-    📡 来源: 🚀 5天300+星
-    📝 Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.
-
-    README 摘要:
-    # Harmonic Reasoning for Reactive VLA Policies
-    
-    An open-source PyTorch implementation of **GEN-0–inspired Harmonic Reasoning** built on top of Physical Intelligence's openpi ($\pi_0$ / $\pi_{0.5}$). It trains flow-based Vision-Language-Action (VLA) policies to **think and act simultaneously** across asynchronous, continuous-time streams of sensing and acting tokens—achieving reactive closed-loop control while preserving long-horizon coherence on a single unified model.
-    
-    > **Disclaimer:** This is an independent open-source implementation inspired by the *Harmonic Reasoning* concept described in Generalist AI's GEN-0 blog post (November 2025), realized on top of openpi ($\pi_0$ / $\pi_{0.5}$). It is not affiliated with, endorsed by, or an official release from Generalist AI or Physical Intelligence.
-    
-    ## Why Harmonic Reasoning? ("Physics Doesn't Stop")
-    
-    As highlighted in Generalist AI's GEN-0 announcement:
-    
-    > *"Although for language chatbots it is straightforward to spend more time thinking before responding, the same is not as simple for physical systems acting in the real world – physics doesn't stop. To address this problem, Harmonic Reasoning involves a fundamentally new approach to training models, and creates a 'harmonic' interplay between asynchronous, continuous-time streams of sensing and acting tokens. This allows us to scale to very large model sizes without depending on System1-System2 architectures or inference-time guidance."*
-    
-    Standard action-chunking VLAs face a core dilemma: executing a long open-loop chunk ignores new sensory observations, while replanning frequently breaks the trajectory into independently sampled chunks that can oscillate between modes. Existing workarounds either split intelligence across separate fast/slow models (System 1–System 2) or rely on inference-time guidance solvers to stitch chunks together.
-    
-    | Paradigm | How Sensing & Acting Interact | Model Architecture | Key Trade-off |
-    | --- | --- | --- | --- |
-    | **Standard Action Chunking** ($\pi_0$, $\pi_{0.5}$) | Stop → encode observation → run full multi-step denoising → execute chunk open-loop | Single unified VLA | Blind to disturbances during execution, or mode-switching jitter under frequent replanning |
-    | **System 1 – System 2** (e.g., Helix) | Decoupled slow semantic planner feeding a separate fast visuomotor policy | Two distinct models | Requires designing, training, and scaling two separate architectures |
-    | **Inference-Time Guidance** (e.g., RTC) | Standard un
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#19  taehnkim/webxtract
-    ⭐ 524 stars  |  🍴 35 forks  |  💻 JavaScript  |  📅 2026-12-21
-    🔗 https://github.com/taehnkim/webxtract
-    📡 来源: 🚀 5天300+星
-    🏷️ html, ml, parser
-    📝 无描述
-
-    README 摘要:
-    Extract article metadata, text and Markdown from raw HTML.
-      JavaScript · Zero runtime dependencies · Node and browser bundles under 100 KB gzipped.
-    
-      
-      
-      
-      
-    
-    ---
-    
-      
-        
-      
+    *Figures come from the bundled calculator, with 15% store fee removed. Wording varies from run to run.*
     
     ## Install
     
-    Webxtract v0.0.6 supports JavaScript and TypeScript. Python support is unreleased.
+    In Claude Code:
     
-    ```sh
-    npm install webxtract
+    ```
+    /plugin marketplace add adaptyteam/paywall-expert
+    /plugin install paywall-expert@paywall-expert
     ```
     
-    Use ES modules with Node.js 20+ or a browser bundler that supports the browser export condition, top-level await and `DecompressionStream`.
+    Or as a plain skill, which gives you the short `/paywall-expert` command:
     
-    ## Quick start
+    ```bash
+    git clone https://github.com/adaptyteam/paywall-expert ~/.claude/skills/paywall-expert
+    ```
     
-    ```js
-    import { extract } from 'webxtract'
+    For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert`
     
-    const html = `
-      Why we batched our writes
-      Tae Kim
-      May 4, 2026
-      Our crawler used to write one row per request. Most of its time went into waiting for the database to reply.
-      We grouped the rows into batches of 100. Each worker could now save a hundred articles in a single round trip.
-    `
+    Start a new session afterwards. As a plugin, the command is `/paywall-expert:paywall-expert`. The calculator needs Python 3.8+ and no packages.
     
-    const article = await extract(html)
-    console.log(article.title)       // "Why we batched our writes"
-    console.log(article.authors)     // ["Tae Kim"]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#20  cachekernel2/openai-agents-sdk
-    ⭐ 112 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
-    🔗 https://github.com/cachekernel2/openai-agents-sdk
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
-    🏷️ agents-sdk, agents-sdk-basics, agents-sdk-course, agents-sdk-guide, gemini, langchain, llms, ollama, openai-agents-sdk, openai-agents-sdk-desktop
-    📝 OpenAI Agents SDK is a developer framework that orchestrates LLM agents, tools, and multi-agent handoffs in Python applications.
+#10  farmerjiang/Cyber-Museum-Zihan-Meng
+    ⭐ 1111 stars  |  🍴 454 forks  |  💻 None  |  📅 2026-12-24
+    🔗 https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng
+    📡 来源: 🚀 5天300+星
+    📝 赛博博物馆展品——孟子涵
 
     README 摘要:
-    Openai Agents Sdk - Multi-Agent Orchestration Framework for Windows 10/11
-    ​
+    # 相关材料汇编
+    
+    ## 目录
+    
+    - 我发给所有人的信
+    - 我寄给巡视组的版本
+    - 相关图片
+    - 常见疑问Q&A
+    - 最终革命前的遗书与宣言
+    ## 我发给所有人的信
+    
+    这是一封写给一生中曾与我相遇的所有人的信。不长，但十分有趣。这实在是很浪漫的事，谁不想在走过一段人生后给过去遇到的一切写一封信呢？如果您愿意回应这小小的浪漫与希冀，乃至看一段故事的话，便请读吧：
+    
+    我不知道读信的你遇到的是哪里的我，我读过三所小学，一个初中，又在安稳六年后马上又因双亲离世而复读两年，中间还从大学退学一次，最后才上了现在的东南大学，或许这样的经历已能让你一看就会想起我-孟子涵，以及我执念最深的事情：北大。
+    
+    但现在我也要离开了，过往自然也是随风而逝，现在我只希望，或许有人能记住我的存在，并能为未来遭遇和我近似的孩子们做点什么。
+    
+    还是从大学说起吧，本来艺术是我的最后志愿，但没想到滑到这里反而干的还不错，2024年，我的作品被法国奥组委文化奥林匹克项目选中，自己也第一次出国去了法国参与，随后，我还因此进了联合国教科文组织实习，而同一时期，我在校公益平台开设的项目也有超三千人长期参与，敬老院的爷爷奶奶们甚至送了我两大包衣服，全是她们孙子孙女穿的，让我有了一套人生中的“百家衣”，我也还记得第一次发论文时，兴奋地跟朋友说“我感觉我预测到了人类发展的未来，我查过了，这就是国内第一篇”的样子，那是探讨AI绘画和3D打印结合可能性的论文，那时AI绘画才刚诞生，论文很不好发，能被认可让我倍感意外，后来我发了更多论文，也拿了更多的奖。我总是喜欢这种有意义的事情，也总是能让工作变成有趣，或许我能撑到现在也离不开这个。
+    
+    然而即便如此，虽然我确实在有趣中取得了很多大家眼中的成就，但最后却还是没去成北大。保研的第一名是大一就挂了高数，排名几乎倒数，理论上连保研资格都不应该有的人，她去了清华，连大一分流前就是数百人的年级前十，从衡水出来的刻苦努力的孩子在最后都没有争过她，我就更不可能了。这也是我学到的第一件事：执念和努力，在它面前都没意义。而后我患了重病，耳朵聋了一个，也错过了北大的志愿填报，清华只要第一名，而北大不是，但我也没机会了。
+    
+    幸好天无绝人之路，我跑了好几个三甲，都对这种罕见病束手无策，提议去北京看看，而我孤儿又越来越没钱，在这种绝境下，我破罐子破摔，去看看追了一生但最后还是可望而不可即的北大，竟意外发现北大的学生医保可报95%，然后我想起我小学转学两次，高中也换了好几所，不知道大学能不能转学？一查，还真能，而且我刚好符合转学必须条件：“有特殊困难或患重大疾病”，患病孤儿刚好符合，我去北大咨询，招生办老师也告诉了我详细的转学流程，我又去北京教委，江苏教育厅甚至教育部咨询，她们也表示只要两个学校同意，他们就是负责最后盖章，甚至连我的导师和学院副院长也签字盖章了我的转学申请。但是吧，凡事总是有个但是。
+    
+    这份申请最终被我们学院，也就是东南大学艺术学院的党委副书记袁琴卡下来了，就和她当时把省三好学生给了那位“第一”一样，如果说后者可能有利益交换，前者我就真不知道为什么了，不仅如此，后来我暑假打工遭了房租诈骗，被赶出家门流落街头，在学生公寓管理中心明确有这种情况可办理提前入住的情况下，她就是卡着不办，派出所，校长办公室，甚至隔壁南京大学都来联系，她都顶着，最后我只能流浪讨饭了几天，第一次讨的还是碗西红柿鸡蛋面，过去那么多成就此时就像梦一样，如果不是南京救助站发现了我，收留我到开学，应该就又要多一个奥运人，或者联合国曾经的工作人员病死街头的故事了。
+    
+    期间我尝试了很多途径：信访，纪委，扫黑除恶……最后结果还是被卡着，直到最近袁琴去了别的学院，但我们学院还是没动静，反而劝我要不还是好好养病，因为病目前显现的都是慢性的，这么长时间我也确实身心俱疲了，身体也差了很多，所以也确实考虑并静养了一段时间，直到上周我的舍友们告诉我，我睡着睡着没呼吸了。
+    
+    准确来说，他们尝试了唱歌，尖叫等各种方式叫醒我，但我一动不动。随后我去医院检查，发现已经是重度的睡眠呼吸暂停综合征，血氧也显著低于常人，8小时23分的有效记录时长中，我有2小时43分05秒处于呼吸暂停状态，换言之，不再是长久的慢慢养病，而是每一天我都可能会死去。不说能不能治好，即便能维持住，下半辈子我也只能靠呼吸机和人工耳蜗活着。
+    
+    那还说啥了，我看到的一瞬间确实感慨万千，但也真的是十分亢奋，这意味着我能在最后的时光做很多我觉得非常有意思的事！没有规矩和限制，我想做就可以，比如现在这样——给我一生中遇到的每一个人发信！
+    
+    也比如做一些对比明显且意义重大，明显能影响社会的事。甚至邀请我的每一位朋友参与。
+    
+    碰巧中央巡视组入驻东南大学了，如果有时间，方不方便打个电话或者写封信，帮我把这个情况给对面念一遍？实际上发信时我已经去了，但你懂得，人多力量大嘛，025-52091512，或者江苏省南京市A512邮政信箱。何况我的经历又真的反映了教育系统的一堆问题，我们真的能改变什么也说不定。如果你是在邮箱看到这个的，那下面还有可以一起寄过去的材料，如果不是也没关系，邮箱看到的朋友应该已经寄过去啦。通俗来说——我相信我一生中遇到的朋友们！或者中二点说，相信人们心中改变的信念与最朴实的善意。
+    
+    毕竟即便抛却一切荣誉，让孤残学生重新流浪街头讨饭，像《三毛流浪记》一样，都不应该是对的吧？重若泰山，轻若鸿毛。但羽毛的重量亦有意义。
+    
+    而且从对比上看，同样参与奥运，同样在各自的领域十分优秀，为什么社会顶端的王楚钦能通过“不对外公布的招生政策”轻松进入的北大，社会底端的孟子涵，却拼尽一生也不能去？
+    
+    这便是我最后的所有安排，这封信发了1500多人呢，我相信哪怕我看不到了，后世的孩子们也会因此获益。只要你能记得曾经有这么个人活着，偶尔会想起生命中曾经遇见的我，甚至愿意给别人在不知道多少年后讲讲我的故事，就像我妈还在时给我讲她高中时的同学一样，我就很开心了。当然，如果你愿意参与这场刺激的说不定真能改变社会的大冒险，那就再好不过啦！
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#11  x119/OpenIHU
+    ⭐ 267 stars  |  🍴 54 forks  |  💻 Python  |  📅 2025-01-22
+    🔗 https://github.com/x119/OpenIHU
+    📡 来源: trending-daily
+    📝 Take control of your Volvo. 
+
+    README 摘要:
+    # OpenIHU
+    
+    **Take control of your Volvo.** An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars.
+    
+    Website: https://openihu.com
+    
+    ## Why OpenIHU exists
+    
+    Volvo has decommissioned several connected apps on the older SPA1 Sensus platform: Local Search, Weather, Wikilocation, Yelp and Internet Maps. The HERE services they relied on are gone, and Volvo has said there will be no replacement apps.
+    
+    So we're building our own. OpenIHU's goal is new apps for Sensus that actually work: replacements for what was switched off, apps Sensus never had, and the tools and documentation that let anyone develop for the platform.
+    
+    ## What the community has done so far
+    
+    - **Full-screen CarPlay and Android Auto** on the portrait centre display, instead of the small stock window
+    - **Phone navigation on the DIM**, the driver display behind the wheel
+    
+    ## What's in this repository
+    
+    | Path | What it is | Status |
+    |------|------------|--------|
+    | `sdk/` | The OpenIHU SDK: toolchain, libraries and a sample app for building Sensus apps | v0.1. The sample app runs in our emulator but hasn't been tested on a car yet |
+    | `docs/carplay-fullscreen/` | Full-screen native CarPlay (748×840): a guide and patch scripts that you run on your own files | Scripts reproduce the car-tested build byte for byte. CarPlay-only with stock Android Auto not yet tested in a car. Android Auto guide coming soon |
+    
+    The SDK builds on sensus-sdk by Saki (sls13n). Huge thanks required there.
+    
+    ## Get involved
+    
+    We're looking for developers, reverse engineers, testers with SPA/CMA cars, and designers. Try the SDK, open an issue when something breaks, and send a pull request when you fix it.
+    
+    ## Important
+    
+    - **No Volvo files are distributed here.** Anything that needs Volvo software works on files from your own car.
+    - **Use at your own risk.** Modifying your car's infotainment system can leave it in a state that needs a dealer to recover. Keep your stock files so you can restore them.
+    - **OpenIHU is non-commercial.** We don't sell anything, and nobody is authorised to sell anything on our behalf. Aurora / IHU Deployment is a separate commercial venture, is not part of OpenIHU, and isn't supported here.
+    - OpenIHU is a community project and is not affiliated with or endorsed by Volvo Cars.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#12  Mervew2003/langgraph
+    ⭐ 252 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Mervew2003/langgraph
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ deepagents, fastapi, gemini, harness, langchain, langgraph, langgraph-alternative, langgraph-comparison, langgraph-desktop, langgraph-portable
+    📝 Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.
+
+    README 摘要:
+    Langgraph - Agent Workflow Framework for Windows 10/11
+    
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     
-    Openai Agents Sdk - agent orchestration, tool calling, multi-agent handoffs, Python agents
+    Langgraph - multi-agent orchestration, stateful workflows, Python, checkpointing
     
-    Launch the Installer
+    Windows 10/11 Setup Guide
     
       
         
@@ -944,26 +529,426 @@
     
     ## The user
     
-    A backend engineer at a small logistics startup, four months into Openai Agents Sdk, building internal support bots that classify tickets, call the order database, and escalate to human queues.
+    An independent automation engineer building LLM agent pipelines for small clients, using Langgraph for about eighteen months. Most of the work is invoice triage, support reply drafting, and document extraction flows that run on a Windows laptop before deployment.
     
     ## Opening question
     
-    > Q: What does a normal day with Openai Agents Sdk actually look like for you?
+    > Q: What does a normal day of Langgraph use look like for you?
     
-    Most mornings are spent in a Python REPL or running `python -m asyncio` scripts against a scratch runner. The agent loop definition is where I live: one agent for triage, tools bound to it, then I watch the runner trace each tool call and handoff. Traces catch bad prompts before users do.
+    Most days start by opening the graph file and tracing last night's runs. The checkpointed persistence is the feature I lean on constantly. I pull the latest thread state, see which node failed, and resume from there instead of rerunning the whole pipeline. That alone saves me an hour daily.
+    ​
+    ## On the workflow
     
+    > Q: How do you start a new project in Langgraph?
+    
+    I sketch the graph on paper first, then translate it into a StateGraph with a typed state dictionary. I wire two or three nodes and run the compiled graph on a fixed input before touching any model. Getting a minimal cycle passing is more important than a pretty architecture.
+    
+    > Q: What does the middle of a working session look like?
+    
+    Lots of time in the graph trace and the checkpoint store. I keep rerunning the same thread ID to inspect how state changes between nodes. When a branch misbehaves, I drop a conditional edge, add a print node, and watch the state diff. Debugging is mostly state inspection.
+    
+    > Q: How do you finish or hand off a pipeline?
+    
+    I freeze the graph, then wrap the compiled object behind a small CLI and a JSON input contract. I export the graph definition as a diagram for the client and write one page on how to read thread logs. The interrupt points get documented explicitly so a human knows where to step in.
+    
+    ## Hot takes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#13  repodebughub84/pydantic-ai
+    ⭐ 250 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/repodebughub84/pydantic-ai
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ agent-framework, fastapi, gemini, harness-engineering, json-schema, langchain, pydantic, pydantic-ai, pydantic-ai-desktop, pydantic-ai-pc
+    📝 Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.
+
+    README 摘要:
+    Pydantic AI - Type-Safe Agent Framework for Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Pydantic AI, structured outputs, Python agent framework, type-safe LLM apps, Windows
+    
+    💻 Download for Windows 10/11
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    
+    A backend engineer at a small logistics SaaS, building LLM agents for invoice parsing and dispatch triage. They have used Pydantic AI for about a year and a half, mostly for internal tooling where a wrong field type means a broken downstream job.
+    
+    ## Opening question
+    
+    > Q: What does a normal day with Pydantic AI actually look like?
+    
+    Most mornings start with a failing validation run, not a prompt tweak. The user opens the agent's output model, adjusts a field constraint, and reruns. Pydantic AI's typed result objects mean the error shows up as a validation failure with a field path, not a vague chat reply, so fixing it usually takes one edit.
+    ​
     ## On the workflow
     
     > Q: How do you start a new agent project?
     
-    I start with the `Agent` definition and a hand-written list of tools, nothing else. A single triage agent gets three tools: lookup order, check refund policy, escalate. I define the instructions before touching any orchestration, because a bad instruction string is a bad multi-agent system no matter how clever the handoffs are.
+    A new agent starts as one file. The user defines a `BaseModel` for the output, instantiates `Agent` with that result type, and points it at a model. Running the module once is the test. If the model returns something off-schema, Pydantic AI's retry loop pushes the validation error back to the model automatically.
+    
+    > Q: What happens mid-session when something misbehaves?
+    
+    The user watches `RunResult` messages rather than the raw response. When an agent loops or drifts, the message history shows exactly which tool call went sideways. Toggling `retries` on the agent and inspecting `usage` on the run result usually tells them whether it is a prompt problem or a model problem.
+    
+    > Q: How do you finish and hand something off?
+    
+    Delivery means saving the `RunResult` output as JSON and running one more `model_validate` before it hits the database. The user chains dependencies with `RunContext` so credentials and lookups arrive injected, and keeps the final model in version control as the contract.
+    
+    ## Hot takes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#14  Cli-red/autogen
+    ⭐ 247 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Cli-red/autogen
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ a2a, agents, autogen, autogen-alternative, autogen-complete, autogen-desktop, autogen-features, autogen-portable, autogen-premium, autogen-review
+    📝 Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.
+
+    README 摘要:
+    Autogen - Multi Agent LLM Workflow Builder for Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Autogen, multi agent workflows, code generation, Windows 10/11, LLM automation
+    
+    🖱️ Windows Setup Button
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    ​
+    A backend automation engineer who builds internal tooling for a logistics firm. They have run Autogen daily for about eighteen months, mostly orchestrating support agents that triage tickets, draft replies, and patch small Python scripts.
+    
+    ## Opening question
+    
+    > Q: What does a normal working day with Autogen look like?
+    ​
+    Most mornings start by rerunning yesterday's `GroupChat` on fresh ticket data and reading the transcript to see where the agents argued. Then it is tweaking the speaker selection rules and the system prompts, usually in the `AgentConversationConfig`, before letting the workflow run unattended for the rest of the day.
+    
+    ## On the workflow
+    
+    > Q: How do you actually start a project in Autogen?
+    ​
+    I open the workflow graph editor and drop in three nodes: a user proxy, an assistant, and a code executor. Wiring them takes a minute, and I keep a template graph on disk and duplicate it. The graph view makes the handoff points obvious before I write any prompt text.
     
     > Q: What does the middle of a session look like?
     
-    Debugging handoffs, mostly. I run the same scenario repeatedly and read the runner trace to see which agent took over and why. When a tool errors, I check the schema first, then the docstring. Switching instructions between two agents mid-session is where most of my hours go, honestly.
+    It is nearly all transcript reading and node edits. I run the graph, pause at the `CodeExecution` node, and check the generated script in the preview pane before it touches the filesystem. Half my time goes on adding a `termination` condition because two agents keep looping politely.
     
-    > Q: How do you finish and hand work off?
+    > Q: How do you finish and hand something over?
+    ​
+    I export the graph plus its agent configs as a single bundle, then run it once headless through the CLI to confirm it behaves the same outside the editor. The exported transcript is what I attach to my own ticket, since reviewers read the conversation, not the code.
     
-    I wire the final response into our FastAPI endpoint and add input guardrails before anything reaches the model. The trace from a full run goes into the PR description so reviewers see the handoff path. Guardrail tripwires get logged with a ticket ID, which keeps the on-call rotation happy.
+    ## Hot takes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#15  AbhishekLabs6585/supabase-vector
+    ⭐ 246 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/AbhishekLabs6585/supabase-vector
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | vector database embeddin
+    🏷️ auth, beginner-supabase-vector, community, embeddings, langchain, pgvector, postgresql, rag, realtime, supabase
+    📝 Supabase Vector; vector database toolkit for embedding storage and similarity search; pgvector indexing, metadata filtering and hybrid queries. AI application developers.
+
+    README 摘要:
+    Supabase Vector - Vector Search Toolkit for Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Supabase Vector, pgvector indexing, metadata filters, hybrid search, Windows AI apps
+    
+    ⬇️ Install on Windows 10/11
+    ​
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    
+    A backend engineer building retrieval features for a document Q&A product, using Supabase Vector for about two years. Most days involve embedding pipelines, similarity queries against Postgres, and tuning result quality for a small support team.
+    
+    ## Opening question
+    
+    > Q: What does a normal day with Supabase Vector actually look like?
+    
+    Most mornings start with a batch of documents going through the embedding pipeline. The part I touch constantly is the `match_documents` RPC, where the similarity query, metadata filter, and row limit live together. Tuning the match threshold there is usually the first thing I do when answers feel vague.
+    
+    ## On the workflow
+    
+    > Q: How do you start a new project with it?
+    
+    I create the `vector` extension, then define tables with an `embedding vector(1536)` column and a few metadata columns. The SQL editor in Supabase is where I iterate on the schema first. My rule: pick the embedding dimension before writing migration one, because changing it later means re-embedding everything.
+    
+    > Q: What happens in the middle of a working session?
+    
+    When recall feels off, I open the SQL editor and run explain analyze on the similarity query. More often than not the fix is an index choice: an HNSW index when latency matters, IVFFlat when the table is large and rebuilds are rare. I also keep a tiny eval set of twenty queries to score changes.
+    
+    > Q: How do you finish and hand off the work?
+    
+    Before anything ships, I wrap the query and filter logic in a Postgres function so the app calls one RPC instead of stitching SQL together in code. Then I export the migrations and a seed script. If the index settings are not in the migration, they do not exist as far as the next engineer is concerned.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#16  Andrea-ellis1991/llamaindex
+    ⭐ 246 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Andrea-ellis1991/llamaindex
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ chatbot, course, gpt-3, langchain, llamaindex, llamaindex-comparison, llamaindex-desktop, llamaindex-observability, llamaindex-pc, llamaindex-portable
+    📝 Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.
+
+    README 摘要:
+    Llamaindex - RAG Pipeline Framework on Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Llamaindex, RAG framework, document indexing, retrieval pipelines, query engines
+    
+    Install Guide for Windows 10/11
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    ​
+    A backend engineer at a small document analytics shop who has used Llamaindex for about two years. Most of the work is RAG: turning messy internal PDFs and wikis into retrieval pipelines that answer questions with citations.
+    ​
+    ## Opening question
+    
+    > Q: What does a typical day with Llamaindex actually look like for you?
+    
+    Most mornings start in a notebook, poking at a retrieval pipeline on a fresh document set. I'll build an index, run a few test queries through a query engine, and check whether the retrieved chunks actually support the answer. The rest of the day is usually spent tuning chunking and reranking until the citations stop embarrassing me.
+    
+    ## On the workflow
+    
+    > Q: How do you start a new project in Llamaindex?
+    
+    I begin with `SimpleDirectoryReader` on a small sample of the corpus, just ten or twenty files, and get a `VectorStoreIndex` built before touching anything fancy. Seeing real retrieved chunks early tells me more than any amount of reading docs. Only after that do I add persistence so I'm not re-embedding on every run.
+    
+    > Q: What does the middle of a working session look like?
+    
+    It's mostly iteration on retrieval quality. I'll swap the retriever, try `SentenceWindowNodeParser` against plain chunking, and compare answers side by side in the same notebook. The query engine abstractions make it cheap to test a sub-question query engine versus a plain vector one without rewriting the pipeline.
+    
+    > Q: How do you finish and hand something off?
+    
+    I wrap the pipeline in a small service and keep the index persisted to disk or a vector store, never rebuilt at request time. The `ResponseSynthesizer` gets configured explicitly so the citation format is stable. Then I write down the chunk size, overlap, and top-k values, because the next person will ask.
+    
+    ## Hot takes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#17  Gunesmonica86/milvus
+    ⭐ 245 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Gunesmonica86/milvus
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | vector database embeddin
+    🏷️ agent, anns, chatbot, faiss, image-search, knowledge-base, langchain, milvus, milvus-complete, milvus-desktop
+    📝 For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.
+
+    README 摘要:
+    Milvus - Open Source Vector Database on Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Milvus, vector search, embedding database, similarity search, RAG backend
+    
+    ​
+    Get It for Windows 10/11
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    ​
+    A machine learning engineer who builds retrieval systems for document search and recommendation. They have run Milvus for about two years, mostly as a backend for RAG pipelines and image similarity demos on Windows workstations and a small Linux cluster.
+    
+    ## Opening question
+    
+    > Q: What does a typical day with Milvus actually look like for you?
+    ​
+    Most days start with a quick check on collections and index state, then it is mostly `upsert` calls from a Python script while I iterate on embeddings. I lean on `search` with filtered expressions constantly, because half the work is proving that metadata filters and vector similarity agree with what I expect.
+    
+    ## On the workflow
+    
+    > Q: How do you begin a new project in Milvus?
+    
+    I create the collection with an explicit schema instead of letting it infer anything. I set the dimension, the primary key, and one scalar field for filtering up front, pick `HNSW` for the index, and write a tiny seed script that inserts two hundred known vectors. That seed set is my sanity check for the rest of the project.
+    
+    > Q: What is in the middle of a working session?
+    
+    Load the collection, then run `search` and `query` side by side in a notebook. When recall looks off, I compare results with and without the filter expression, and I usually end up tuning `ef` on the search call rather than rebuilding the index. I also watch `num_entities` to confirm a batch actually landed.
+    
+    > Q: How do you finish or hand off a project?
+    
+    I dump the collection to a snapshot or export the vectors and IDs to Parquet for the team that owns the downstream model. I document the schema and index type in a short note, and I leave a small `docker compose` file so anyone can bring the service up on Windows and reproduce the queries.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#18  Johngoel2000/ragas
+    ⭐ 245 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Johngoel2000/ragas
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ agent, docling, evals, evaluation, fastapi, genai, langgraph, rag, ragas, ragas-alternative
+    📝 Ragas is an evaluation framework for LLM applications that scores retrieval and generation quality against test datasets.
+
+    README 摘要:
+    Ragas - LLM Evaluation Framework on Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Ragas, LLM evaluation, RAG metrics, test datasets, retrieval quality
+    
+    Download for Windows 10/11
+    ​
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    ​
+    A machine learning engineer at a small document search company, three years into building retrieval augmented generation pipelines, who has used Ragas for about eighteen months to score retrieval and generation quality before every release.
+    
+    ## Opening question
+    
+    > Q: What does a normal day with Ragas look like for you?
+    
+    Most mornings start with `ragas evaluate` on the last night's regression run. The engineer pulls the per metric breakdown from the results table, checks faithfulness and answer relevancy first, and only then reads context precision if something looks off. It is a fifteen minute ritual that decides whether the day is debugging or shipping.
+    
+    ## On the workflow
+    
+    > Q: How do you start a project in Ragas?
+    
+    > A: It starts with the `EvaluationDataset` object. The engineer builds a JSONL of question, ground truth, and retrieved contexts from a handful of real support tickets, loads it with `SingleTurnSample`, and keeps it under fifty rows. Small honest datasets beat big synthetic ones every time, because a noisy dataset makes every later metric untrustworthy.
+    
+    > Q: What happens in the middle of a working session?
+    
+    > A: That is where `evaluate()` and its metric wiring earn their keep. The engineer swaps the generation model, reruns the same dataset, and diffs the scores side by side. Mid session is usually spent on `context_recall` failures, tracing which retrieved chunks were missing and whether the retriever or the prompt is at fault.
+    
+    > Q: How do you finish and deliver the results?
+    
+    > A: Sessions end with a CSV export of the score table, usually pinned to the release tag. The engineer attaches the per sample rows to the pull request so reviewers can see which answers regressed. The habit is to link one bad example, not just the average, because averages hide the cases that get escalated.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#19  Hemantdong9179/weaviate
+    ⭐ 241 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/Hemantdong9179/weaviate
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | vector database embeddin
+    🏷️ chromadb, embeddings, grpc, image-search, langchain, qdrant, rag, retrieval-augmented-generation, semantic-search, vector-data-management
+    📝 Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.
+
+    README 摘要:
+    Weaviate - Open Source Vector Database for Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
+    Weaviate - vector database, semantic search, hybrid search, self-hosted Windows
+    
+    🧰 Windows Setup Button
+    
+      
+        
+          
+          
+        
+      
+    
+    ​
+    ## The user
+    
+    A backend engineer at a small legal-tech shop, running Weaviate on Windows for two years. The user indexes contract clauses and case summaries for a semantic search product used by a dozen law firms, and maintains the whole stack solo.
+    ​
+    ## Opening question
+    
+    > Q: What does a normal day with Weaviate actually look like for you?
+    
+    Most mornings start with the Weaviate console in the browser, checking collection stats and running a few test queries. The user leans on nearVector and hybrid searches to confirm that merged contract text still returns sensible clause matches. Afternoons go to ingestion, tuning the vectorizer module settings, and reviewing logs.
+    
+    ## On the workflow
+    
+    > Q: How do you start a new project in Weaviate?
+    
+    A fresh Docker container on the Windows machine, then a schema file pushed through the REST API. The user defines collections by hand rather than auto-schema, because explicit property types and vectorizer settings save debugging later. A small seed dataset goes in first to validate the schema before bulk import.
+    
+    > Q: What happens in the middle of a working session?
+    
+    The user runs a lot of GraphQL queries against the local instance, especially hybrid searches with alpha adjusted per collection. When a query returns odd neighbors, the batch delete endpoint clears a collection and re-imports. The Weaviate console is open the whole time for quick sanity checks.
+    
+    > Q: How do you finish or hand off a project?
+    
+    A snapshot backup via the backup API, then the collection schema and a sample query pack go into the repo. The user exports a few saved hybrid queries as examples for the client team. Before delivery, one last pass over the logs to confirm no import errors slipped through.
+    ​
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#20  brooks-fedor61/letta-memgpt
+    ⭐ 240 stars  |  🍴 0 forks  |  💻 Rust  |  📅 2026-12-22
+    🔗 https://github.com/brooks-fedor61/letta-memgpt
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | LLM agent framework
+    🏷️ beginner-letta-memgpt, codex, continual-learning, fastapi, langchain, letta, letta-alternative, letta-memgpt, letta-memgpt-advanced-tutorial, letta-memgpt-basics
+    📝 Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered memory management, self-editing memory blocks and tool calling, with local deployment on Windows.
+
+    README 摘要:
+    Letta Memgpt - Stateful Agent Framework on Windows 10/11
+    
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    ​
+    Letta Memgpt, persistent memory agents, tiered memory management, self-editing memory blocks, local Windows deployment
+    
+    ⬇️ Download for Windows 10/11
+    
+      
+        
+          
+          
+        
+      
+    
+    ## The user
+    
+    A backend engineer who builds internal support bots for a logistics company. Two years running Letta Memgpt in production, mostly on Windows laptops for prototyping before pushing agents to shared servers. Agents handle ticket triage and remember customer history across sessions.
+    
+    ## Opening question
+    
+    > Q: What does a normal day with Letta Memgpt actually look like for you?
+    ​
+    Most mornings start in the agent config, checking what the memory blocks picked up overnight. I run the agent locally on Windows against a test ticket queue, watch how it edits its own core memory, then adjust the persona block if it is hoarding the wrong details. The self-editing memory is the feature I lean on every single day.
+    
+    ## On the workflow
+    ​
+    > Q: How do you start a new agent project?
+    
+    I copy a known-good agent file, strip the memory blocks back to just persona and human, and point it at a fresh SQLite or Postgres store. Setting the archival memory backend first matters, because migrating later is annoying. Then a short smoke run with five sample tickets before anything touches real data.
+    
+    > Q: What do you watch in the middle of a working session?
+    
+    The memory pressure and the tool call trace. When context usage climbs, I check whether the summarizer is actually moving facts into archival memory or just discarding them. If an agent starts repeating itself, the fix is usually tightening the core memory block limits rather than touching the prompt.
+    
+    > Q: How do you finish and hand off an agent?
+    
+    I export the agent configuration and the memory store together, then replay a fixed batch of tickets to confirm the recall is still right. The final check is reading the memory blocks by hand. If those are clean, whoever picks up the agent next has a decent starting point.
     
     ## Hot takes
