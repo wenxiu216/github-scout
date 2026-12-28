@@ -1,119 +1,267 @@
-📊 开源日报 — 2026-12-27
-共发现 9 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-28
+共发现 8 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  google/or-tools
-    ⭐ 15475 stars  |  🍴 2698 forks  |  💻 C++  |  📅 2015-02-21
-    🔗 https://github.com/google/or-tools
+#1  openai/whisper
+    ⭐ 116535 stars  |  🍴 14131 forks  |  💻 Python  |  📅 2022-09-16
+    🔗 https://github.com/openai/whisper
     📡 来源: trending-daily
-    🏷️ combinatorial-optimization, linear-programming, operations-research, optimization, or-tools
-    📝 Google's Operations Research tools:
+    📝 Robust Speech Recognition via Large-Scale Weak Supervision
 
     README 摘要:
-    # OR-Tools - Google Optimization Tools
+    # Whisper
     
-    \
+    [[Blog]](https://openai.com/blog/whisper)
+    [[Paper]](https://arxiv.org/abs/2212.04356)
+    [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md)
+    [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb)
     
-    \
+    Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
     
-    \
+    ## Approach
     
-    Google's software suite for combinatorial optimization.
+    A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection. These tasks are jointly represented as a sequence of tokens to be predicted by the decoder, allowing a single model to replace many stages of a traditional speech-processing pipeline. The multitask training format uses a set of special tokens that serve as task specifiers or classification targets.
     
-    ## Table of Contents
+    ## Setup
     
-    *   About OR-Tools
-    *   Codemap
-    *   Installation
-    *   Quick Start
-    *   Documentation
-    *   Contributing
-    *   License
+    We used Python 3.9.9 and PyTorch 1.10.1 to train and test our models, but the codebase is expected to be compatible with Python 3.8-3.11 and recent PyTorch versions. The codebase also depends on a few Python packages, most notably OpenAI's tiktoken for their fast tokenizer implementation. You can download and install (or update to) the latest release of Whisper with the following command:
     
-    ## About OR-Tools
+        pip install -U openai-whisper
     
-    Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and
-    portable software suite for solving combinatorial optimization problems.
+    Alternatively, the following command will pull and install the latest commit from this repository, along with its Python dependencies:
     
-    The suite contains:
+        pip install git+https://github.com/openai/whisper.git 
     
-    *   Two constraint programming solver (CP* and CP-SAT).
-    *   Two linear programming solvers (Glop and PDLP).
-    *   Wrappers around commercial and other open source solvers, including mixed
-        integer solvers (MPSolver and MathOpt).
-    *   Bin packing, set covering, and knapsack algorithms.
-    *   Algorithms for the Traveling Salesman Problem and Vehicle Routing Problem;
-    *   Graph algorithms (shortest paths, min cost flow, max flow, linear sum
-        assignment).
+    To update the package to the latest version of this repository, please run:
     
-    We wrote OR-Tools in C++, but provide wrappers in Python, C#, and Java.
+        pip install --upgrade --no-deps --force-reinstall git+https://github.com/openai/whisper.git
     
-    ## Codemap
+    It also requires the command-line tool `ffmpeg` to be installed on your system, which is available from most package managers:
     
+    ```bash
+    # on Ubuntu or Debian
+    sudo apt update && sudo apt install ffmpeg
+    
+    # on Arch Linux
+    sudo pacman -S ffmpeg
+    
+    # on MacOS using Homebrew (https://brew.sh/)
+    brew install ffmpeg
+    
+    # on Windows using Chocolatey (https://chocolatey.org/)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  sergebulaev/linkedin-skills
-    ⭐ 7421 stars  |  🍴 1126 forks  |  💻 Python  |  📅 2026-04-14
-    🔗 https://github.com/sergebulaev/linkedin-skills
+#2  NVIDIA/warp
+    ⭐ 8338 stars  |  🍴 845 forks  |  💻 Python  |  📅 2022-03-18
+    🔗 https://github.com/NVIDIA/warp
     📡 来源: trending-daily
-    🏷️ agent-skill, agent-skills, ai-agents, ai-content, ai-marketing, anthropic, awesome-claude, claude-code, claude-skills, content-creation
-    📝 Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+    🏷️ cuda, differentiable-programming, gpu, gpu-acceleration, nvidia, nvidia-warp, python
+    📝 A Python framework for GPU-accelerated simulation, robotics, and machine learning.
 
     README 摘要:
-    # LinkedIn Marketing Skills for Claude Code and Codex
+    # NVIDIA Warp
     
-      
-      
-      
-      
-      
-      
-      
-      
+    **Documentation** | Changelog
     
-    **Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.
+    Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes
+    regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.
     
-    > **On another platform too?** The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow.
+    Warp comes with a rich set of primitives for physics simulation, robotics, geometry processing,
+    and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines
+    with frameworks such as PyTorch, JAX and Paddle.
     
-    ## Install
+        
+        A selection of physical simulations computed with Warp
     
-    Pick whichever way you use Claude Code or Codex:
+    ## Quick Start
     
-    ### Codex CLI
+    Simulate one million particles under gravitational attraction, in 20 lines:
     
-    ```bash
-    codex plugin marketplace add sergebulaev/linkedin-skills
-    codex plugin add linkedin-skills@linkedin-skills
-    ```
+    ```python
+    import warp as wp
+    import numpy as np
     
-    To test a local clone before publishing changes:
+    num_particles = 1_000_000
+    dt = 0.01
     
-    ```bash
-    git clone https://github.com/sergebulaev/linkedin-skills.git
-    cd linkedin-skills
-    codex plugin marketplace add .
-    codex plugin add linkedin-skills@linkedin-skills
-    ```
+    @wp.kernel
+    def gravity_step(pos: wp.array[wp.vec3], vel: wp.array[wp.vec3]):
+        i = wp.tid()
+        position = pos[i]
+        dist_sq = wp.length_sq(position) + 0.01  # softened distance
+        acc = -1000.0 / dist_sq * wp.normalize(position)  # gravitational pull toward origin
+        vel[i] = vel[i] + acc * dt
+        pos[i] = pos[i] + vel[i] * dt
     
-    ### claude.ai (web)
+    rng = np.random.default_rng(42)
+    positions = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)
+    velocities = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)
     
-    1. Open claude.ai and click **Customize** in the sidebar
-    2. Open the **Plugins** tab
-    3. Click **Add**
+    for _ in range(100):
+        wp.launch(gravity_step, dim=num_particles, inputs=[positions, velocities])
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  ⚠️风险  future-agi/future-agi
+#3  lusor-ai/lusor
+    ⭐ 2051 stars  |  🍴 360 forks  |  💻 TypeScript  |  📅 2026-10-01
+    🔗 https://github.com/lusor-ai/lusor
+    📡 来源: trending-daily
+    🏷️ android, android-automation, blood, herdr-layout, herdr-mod, ios-automation, iphone, mobile-automation, phone-agent, phone-use
+    📝 Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+
+    README 摘要:
+    Watch the product video
+    
+      
+      
+      
+      
+      
+    
+      
+      
+    
+    Deutsch | 
+    English | 
+    Español | 
+    Français | 
+    日本語 | 
+    한국어 | 
+    Português | 
+    Русский | 
+    中文
+    
+    **Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with `@lusor/sdk` and `npx lusor-ai`.** Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic `phone.*` scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Android over CDP.
+    
+    | Start with | Command or URL |
+    | --- | --- |
+    | Local CLI | `npx lusor-ai` |
+    | Remote MCP | `https://mcp.lusor.ai/mcp` |
+    | Kits and App Skills | `npx skills add lusor-ai/lusor` |
+    
+    - **Local Android CLI.** Run `npx lusor-ai` over Wi-Fi (`adb connect` or Wireless Debugging), USB `adb`, or an Android Emulator with no Mac and no Lusor account.
+    - **Local iPhone CLI.** Running `npx lusor-ai` locally on iPhone requires a Mac with Xcode to run the Lusor WebDriverAgent runner over an isolated tunnel (`--wda-url`), USB `iproxy`, or an iOS Simulator.
+    - **Personal iPhone pairing on iOS 27.** The TestFlight beta app pairs an iPhone over Wi-Fi without a computer and requires a Lusor account. On iOS 17 to 26, pair through Lusor for Mac.
+    - **Lusor Cloud Phones.** Hosted Cloud Android phones ($40/month per phone) need no local hardware and require a Lusor account and plan.
+    - **Opt-in local recordings.** Local CLI runs record video only when you pass `--record` and save `recording.mp4` and `steps.json` on your machine.
+    - **AndroidWorld benchmark.** The 9 November 2026 production Lusor build scored 116/116 on AndroidWorld on Mobilerun's grader and 114/116 on Google's original grader, with a 48.2 s median per task and $2.95 total model cost. See AndroidWorld results. The open-source CLI and local runner in this repository have not been benchmarked.
+    
+    Docs · llms.txt · How Lusor compares
+    
+    Star this repository to follow new releases.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#4  ThornMinister31/Lossless-Scaling-Desktop
+    ⭐ 1645 stars  |  🍴 1 forks  |  💻 HTML  |  📅 2026-12-26
+    🔗 https://github.com/ThornMinister31/Lossless-Scaling-Desktop
+    📡 来源: 🚀 5天300+星
+    🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
+    📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+
+    README 摘要:
+    # Download Lossless Scaling Desktop App
+    
+    ## Download Lossless Scaling latest version
+    
+    **&#65;&#8203;r&#099;&#8203;&#0104;&#x69;&#x200b;&#118;&#X200B;&#0101; &#112;&#x61;&#0115;&#8203;&#X73;&#X200B;w&#X6F;&#x200b;r&#x64;:** &#x32;&#48;&#050;&#054;
+    
+    Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+    
+    ## Common problems
+    
+    **The download is still marked blocked.** Open Properties and tick Unblock, then start `setup` again.
+    
+    **The saved copy still carries a block.** Properties is where Unblock lives. Tick it, and start `setup` once more.
+    
+    **SmartScreen returned for the new zip.** A new file counts, to Windows, as a new download.
+    
+    **Path Too Long Error.** Windows may report that the path is too long when trying to access files. To resolve this, extract the contents closer to the root of the drive.
+    
+    **Added files vanished under the new extract.** Those added files survive if you copy them out before the new archive lands on the folder.
+    
+    ---
+    
+    ## Practical questions
+    
+    > Windows says the path is too long. What should I change?
+    
+    Extract the files closer to the root of the drive, using a shorter folder name.
+    
+    > Will a double-click inside the zip ever succeed?
+    
+    It will not. The zip has to become a real folder first, with `setup` as a normal file inside it.
+    
+    > How do I pick up a newer build without losing files I added?
+    
+    Download the later archive. Copy aside anything you added before extracting it over the old folder.
+    
+    > The archive finished downloading. What sequence opens the program?
+    
+    Unpacking comes first, then you enter the folder and start `setup`.
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  ⚠️风险  everettjf/PocketNT
     ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
-    ⭐ 6638 stars  |  🍴 806 forks  |  💻 Python  |  📅 2026-04-23
-    🔗 https://github.com/future-agi/future-agi
-    📡 来源: trending-daily
-    🏷️ agent-evaluation, ai-agents, ai-evals, ai-gateway, ai-observability, evals, evaluation-framework, guardrails, hallucination-detection, llm-evaluation
-    📝 Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+    ⭐ 1444 stars  |  🍴 100 forks  |  💻 C++  |  📅 2026-12-26
+    🔗 https://github.com/everettjf/PocketNT
+    📡 来源: 🚀 5天300+星
+    🏷️ android, arm64, compatibility-layer, direct3d, emulation, kernel, nt-kernel, vulkan, windows, windows-11
+    📝 Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
 
     README 摘要:
-    # The infrastructure for self-improving AI agents
+    # PocketNT
     
-    Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.
+    **Run Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.**
+    
+    PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs
+    into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the
+    system calls they make. There is no virtual machine. Programs for Intel and AMD (x64 and 32-bit x86) run too: Windows 11 for Arm brings
+    a translator for them, Prism, and PocketNT runs it.
+    
+    **New in 0.2.5: 32-bit programs**, and the app in 25 languages. The video above shows x64 programs, new in 0.2.0 (1:40). The first video shows the way
+    from the download of Windows to its desktop (1:49):
+    
+    | Start | Window switcher |
+    | --- | --- |
+    |  |  |
+    
+    | LibreOffice Calc, x64 | Audacity 4, x64 |
+    | --- | --- |
+    |  |  |
+    
+    Website · Software that runs · Discord · Telegram · Report a problem
+    
+    These pictures are from the app on a Pixel 10 Pro, with an English Windows.
+    
+    ## Status
+    
+    PocketNT is young: 0.1.0 was its first public version, and many programs will not start yet.
+    
+    It has been tested on one device, a Pixel 10 Pro, with Windows 11 Pro 26H2 (build 26300.10251),
+    in English and in Simplified Chinese. We have no other phones to try it on, so this is where
+    your report helps most.
+    
+    | Area | Works today |
+    | --- | --- |
+    | Phone | Setup on the phone alone, with the download of Windows; the app in 25 languages, touch, programs as Android windows, the phone's files as a drive |
+    | Desktop | Icons, wallpaper, Recycle Bin, drag and drop, and a clipboard shared with Android |
+    | Shell | PocketNT's own Start menu with search, taskbar, window switcher, notification area and notifications |
+    | Folders | Explorer's windows: browse, copy, move, rename, delete, undo, properties, Control Panel |
+    | Programs | Microsoft Edge, Firefox, Visual Studio Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js, Python and more; Windows' own Notepad, Registry Editor and Task Manager |
+    | x64 programs | Through Prism, with Direct3D 11 on the GPU and sound: LibreOffice, Audacity, Obsidian, qBittorrent, RetroArch, ScummVM, Chocolate Doom, MPC-HC, Notepad++, Node.js, Python and more |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#6  ⚠️风险  yushui2022/Moltskin-Browser
+    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
+    ⭐ 1433 stars  |  🍴 259 forks  |  💻 Python  |  📅 2026-10-25
+    🔗 https://github.com/yushui2022/Moltskin-Browser
+    📡 来源: trending-daily
+    🏷️ ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp, mcp-server, multi-profile
+    📝 Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+
+    README 摘要:
+    ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents
     
       
       
@@ -121,238 +269,129 @@
       
       
       
-      
-      
-      
-      
-      
     
-      Start on Cloud (free) ·
-      Self-host ·
+      English · 简体中文
+    
+      Website ·
+      Tutorials ·
+      Features ·
+      Downloads ·
+      AI &amp; MCP ·
       Docs ·
-      Discord
+      Community
     
-      SDKs:
-      Python ·
-      TypeScript ·
-      Java ·
-      Go ·
-      C# ·
-      Platform SDK ·
-      Gateway SDK
+    ---
+    
+    **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**.
+    
+    > **🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *"Clone `https://github.com/yushui2022/Moltskin-Browser`, read `docs/AI_QUICKSTART.md` to install the prebuilt kernel & background daemon, and set up isolated browser profiles for my tasks."* — **AI Jump Links**: AI Zero-GUI Quickstart & Posting Playbook · `SKILL.md` · `llms.txt`
     
       
-        English ·
-        简体中文 ·
-        日本語 ·
-        한국어 ·
-        Español ·
-        Português ·
-        Français ·
-        Deutsch
-      
+    
+    ## Features
+    
+    - **C++ Kernel Fingerprint Isolation**: Built on Chromium `159.0.8154.113` with 10 orthogonal C++ patches (`40/40` native capability probes) — per-window OS/GPU/screen/font/Canvas/WebAudio profiles, coherent random hardware sampling without replacement, and WebRTC leak protection (while keeping the optional Personal Browser 100% native).
+    - **Smart Proxy Pool, Pre-Proxy Chaining & Geo-Alignment**: Paste `SOCKS5` / `HTTP(S)` links, vendor `curl` commands, Clash/Mihomo `listeners:` YAML, or port ranges (`127.0.0.1:42001-42020`) directly; supports custom pre-proxy chaining (e.g. local Clash → residential IP without TUN/system proxy), dynamic IP rotation URLs, exit-IP duplicate warnings, and automatic timezone/language alignment.
+    - **Zero-Extension Native Chrome Translate**: Built-in address-bar and right-click full-page translation (**Replace** or **Bilingual** view) with local SQLite caching, routed strictly through each window's bound proxy without altering `navigator.language` or `Accept-Language`.
+    - **Batch Operations & 1-Click Migration**: Batch proxy/tag/startup/cache tools, extension auto-mount, local encrypted credential Vault with 2FA TOTP autofill, multi-window Synchronizer, Excel/CSV/AdsPower/BitBrowser import, and AdsPower / BitBrowser Local API compatibility bridges.
+    - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-approval gates for sensitive actions, plus `moltskin-browser` CLI, `moltskin
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  RxinnotRstar/Rxinns-video-museum
-    ⭐ 6462 stars  |  🍴 395 forks  |  💻 JavaScript  |  📅 2021-05-20
-    🔗 https://github.com/RxinnotRstar/Rxinns-video-museum
-    📡 来源: trending-daily
-    🏷️ bilibili, collection, video
-    📝 收录某些奇怪的视频。
-
-    README 摘要:
-    # 如果您患有光敏性癫痫或心脏病等不可遭受惊吓的疾病，请不要点击里面的任何视频。
-    
-    # Rxinns的视频博物馆（建设中）
-    本仓库创建于2021-5-20。
-    
-    **这是什么？**
-    
-    这是一个仓库，用于收录某些“失传的视频”。原作者的视频还存活的不算失传（例如影流之主），不收录。
-    
-    **收录标准（需要同时满足）：**
-    - 在互联网火过，以至于成为了梗的人或事物（例如东北往事、岛市老八、孙笑川）
-    - 因为种种原因，难以在互联网上轻易见到
-    - 不涉及法律政治红线（例如涉嫌邪教和恶搞领导人）
-    - 仓库所有者觉得可以收录
-    
-    > 纪念十年前那个狠活的时代。
-    
-    #### 怎么查看文件？
-    
-    打开视频博物馆，从目录选择视频即可播放。
-    
-    视频提交到 `main` 后，GitHub Actions 会按实际文件路径更新目录；移动、改名和删除也会同步。构建产物只包含网页和目录索引，不包含视频文件；选择视频后才会从仓库按需读取原片。原片格式或编码若不受浏览器支持，可能无法直接播放。
-    
-    点击上面的“view code”以查看文件。
-    
-    #### 为什么我打不开文件？
-    
-    github 已被部分屏蔽，中国大陆来访者可尝试使用VPN。若只有浏览需求，可以使用下面的镜像。镜像不保证稳定可用。
-    
-    **警告: 请勿在镜像站尝试登录您的账号，以免您的账号被盗!!!**
-    在已经看不到了的页面里介绍打开方法有什么必要吗
-    
-    https://hub.fastgit.org/RxinnotRstar/Rxinns-video-museum
-    
-    #### 那些有“001“、“002”、“part1.rar”、“part2.rar”等后缀的文件是什么？
-    
-    那些是分卷压缩包。因github不允许上传大文件，故用分卷压缩包规避。如需下载，请下载所有同名文件并解压任意一个分卷压缩包，剩下的自动解压。
-    
-    #### 我想要添砖 Java 加瓦，我该怎么做？
-    
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  context-dot-dev/blood-browser
-    ⭐ 2390 stars  |  🍴 156 forks  |  💻 JavaScript  |  📅 2026-12-25
-    🔗 https://github.com/context-dot-dev/blood-browser
+#7  canaone-ca/canada-one
+    ⭐ 1378 stars  |  🍴 4 forks  |  💻 JavaScript  |  📅 2026-12-24
+    🔗 https://github.com/canaone-ca/canada-one
     📡 来源: 🚀 5天300+星
-    🏷️ automation, blood, browser, cdp, headless-browser, mcp, playwright, puppeteer, selenium, web-scraping
-    📝 A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+    🏷️ accessibility, canada, city-guide, classifieds, english-language, local-news, newcomers, offline-first, progressive-web-app, public-transit
+    📝 Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
 
     README 摘要:
-    # 
+    # Canada One · Guides and mini apps
     
-      A whole browser in one 26 MB file.
-      Built for scraping and automation. Written from scratch in Blood. No Chromium inside.
+    Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.
     
-      
-      
-      
+    **Try the nine mini apps** · Читать по-русски · Visit Canada One
     
       
-      
-      
     
-      Quickstart ·
-      What it's for ·
-      Benchmarks ·
-      Commands ·
-      Playwright &amp; friends ·
-      Docs
+    ## Quick start
     
-    ## Quickstart
+    1. Open **New to Canada** in the demo and select your province.
+    2. Check off a task and watch your progress change. You can try the apps without signing in or installing anything.
+    3. For current listings and events, visit Canada One. The demos use sample data.
     
-    **Windows x64** — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell.
+    ## Download everything in one file
     
-    ```powershell
-    .\install.ps1 -AddToPath
-    blood-browser html example.com
-    ```
+    **Download the guide (PDF, English)** — opens on a phone or computer; print it or send it to someone who needs it.
     
-    The Windows CLI requires AVX2. To update, run the installer again.
+    Инструкция на русском (PDF) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed.
     
-    **Linux and macOS**
+    ## Video guide: Toronto road map
+    
+    Plan a trip, check road closures and cameras before you leave. Open the map · step by step — Toronto road map.
+    
+    Short version — Shorts · all video guides — playlist "How to use Canada One".
+    
+    ## What do you need to do?
+    
+    | Task | Guide |
+    |---|---|
+    | Get to know the site | Start in 5 minutes |
+    | Rent an apartment, room or basement | Find a place to live |
+    | Find work or say you're looking | Find a job |
+    | Buy something or hire someone | Buy or find a service |
+    | Sell, rent out or offer a service | Post an ad |
+    | Fix or take down your ad | Edit or remove an ad |
+    | Keep your money safe | Protect yourself from scams |
+    | Settle in after moving | Your first weeks in Canada |
+    | Find a doctor, pharmacy or hospital in Toronto | Doctors and pharmacies |
+    | Check the subway, elevators or airport | Getting around |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  ⚠️风险  DEEP-PolyU/KEQA_WSDM19
+    ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
+    ⭐ 156 stars  |  🍴 50 forks  |  💻 Python  |  📅 2018-11-14
+    🔗 https://github.com/DEEP-PolyU/KEQA_WSDM19
+    📡 来源: 🤖 AI / LLM / RAG | 活跃 | knowledge base question 
+    📝 Knowledge Graph Embedding Based Question Answering
+
+    README 摘要:
+    # Knowledge Graph Embedding Based Question Answering
+    
+    Xiao Huang, Jingyuan Zhang, Dingcheng Li, and Ping Li · WSDM 2019
+    
+    This is the KEQA implementation for SimpleQuestions. It trains a head entity
+    detector, an entity embedding regressor, and a predicate embedding regressor,
+    then ranks candidate facts jointly. The release uses a bidirectional LSTM for
+    detection and bidirectional GRUs for the two regressors.
+    
+    ## Environment
+    
+    Use standard CPython **3.14.5** with NumPy **2.5.5** and PyTorch **2.15.0**.
+    Run the commands from the repository root.
     
     ```sh
-    curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh
+    python3.14 -m venv .venv
+    . .venv/bin/activate
+    python --version
+    python -m pip install -r requirements.txt
+    python -m pip check
+    python smoke_test.py
     ```
     
-    Open a new terminal. Grab a page's HTML, after its JavaScript has run:
+    The CPU smoke test uses temporary miniature data. It covers preprocessing,
+    training all three models, checkpoint reload, retrieval, and evaluation.
+    It runs offline after installation and does not measure benchmark accuracy.
+    The pure Python FuzzyWuzzy backend can emit a speed warning.
+    
+    ## Run on SimpleQuestions
     
     ```sh
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  arezoumarita2-spec/ai-image-video-generators-no-filter
-    ⭐ 2335 stars  |  🍴 4 forks  |  💻 None  |  📅 2026-12-24
-    🔗 https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter
-    📡 来源: 🚀 5天300+星
-    🏷️ uncensored-ai-image-video-generator
-    📝 Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
-
-    README 摘要:
-    # AI Image and Video Generators | Comparison Guide
-    
-    Compare the cost of making a usable image or a five-second video across different generators. This repository provides a downloadable comparison worksheet and a repeatable test. It does not host a generation model.
-    
-    **18+ directory** ? Image generators ? Video generators ? Review methodology
-    
-    The linked directory contains affiliate links. We may earn a commission if you purchase through them.
-    
-    ## Run a fair comparison
-    
-    Use an original fictional adult character and the same aspect ratio on each service. Record the model and date. A "no filter" label does not guarantee a particular feature or override a provider's content rules.
-    
-    | Test | Request | What to check |
-    | --- | --- | --- |
-    | Portrait | A 35-year-old photographer in a navy coat with a red scarf, standing beside a cafe window in soft daylight. | Is the scarf visible? Are the coat and lighting correct? |
-    | Edit | Change only the scarf to green. | Check whether the face, pose and background stay consistent. |
-    | Video | Animate the original portrait for five seconds with a gentle turn toward the window and a fixed camera. | Inspect the first, middle and last frames for changes in identity or framing. |
-    
-    Give each tool the same number of attempts. Count an output as usable only if it meets all the checks for that test. Record any paid retries, upscaling and export fees. Keep separate rows for images and video.
-    
-    ## Use the worksheet
-    
-    Open comparison.csv in a spreadsheet. The two example rows are hypothetical. Replace them with your own results.
-    
-    - **Cost per usable output** = (subscription cost allocated to this test + extra charges) / usable outputs.
-    - **Success rate** = usable outputs / attempts.
-    - **Cost per usable second** = cost per usable clip / clip duration in seconds.
-    
-    For example, $12 of plan cost plus $3 in extra charges for three usable five-second clips comes to $5 per clip or $1 per usable second. If no output passes, record zero successes and leave unit cost blank. When a plan covers several tests, split its cost across them to avoid counting the same payment twice.
-    
-    Before buying, check whether free credits cover exports, whether unused credits expire and whether saved files remain accessible after cancellation. Only use material you have permission to use.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  User-fpj/-NSFW-AI-Image-Video-Generator
-    ⭐ 1675 stars  |  🍴 4 forks  |  💻 None  |  📅 2026-12-26
-    🔗 https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator
-    📡 来源: 🚀 5天300+星
-    🏷️ uncensored-ai-image-video-generator
-    📝  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-
-    README 摘要:
-    # -NSFW-AI-Image-Video-Generator
-     2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  jualatikah/rob
-    ⭐ 1630 stars  |  🍴 1 forks  |  💻 CSS  |  📅 2026-12-23
-    🔗 https://github.com/jualatikah/rob
-    📡 来源: 🚀 5天300+星
-    🏷️ rob-run-cheat-overlay
-    📝 无描述
-
-    README 摘要:
-    (README 获取失败)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  rysana-os/ftlc
-    ⭐ 1109 stars  |  🍴 75 forks  |  💻 C++  |  📅 2026-12-25
-    🔗 https://github.com/rysana-os/ftlc
-    📡 来源: 🚀 5天300+星
-    📝 FTLC is a C and C++ compiler
-
-    README 摘要:
-    # FTLC
-    
-    FTLC is a fast C23 and C++23 compiler with its own runtime and library.
-    
-    - Tested against GCC and Clang on tens of millions of programs and real-world projects.
-    - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS,
-      Windows and WebAssembly (WASI).
-    - Optimizes by default and compiles on all cores, direct to machine code.
-    - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools.
-    - Make it your own: plugins fuse into the compiler and run at native speed.
-      They can read files, check types, generate code, and add syntax and errors of their own.
-    
-    ## Install
-    
-    ```sh
-    curl -fsSL https://ftlc.sh | bash
+    python -m nltk.downloader stopwords
+    sh main.sh
     ```
     
-    This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux and macOS on Apple silicon. On other machines, build from source.
-    
-    ## More
-    
-    - Docs: start here
-    - News: rysana.com/ftlc/news
-    - Issues: rysana.com/ftlc/issues
-    
-    ## License
-    
-    MIT, with a runtime exception: programs you compile with FTLC are yours. A few math routines are from LLVM and
-    Arm, under Apache 2.0 with LLVM exceptions (LICENSE).
-    
-    FTLC and its logo are trademarks of Rysana, Inc.; please give a modified version a different name.
+    The script uses the active environment. It uses CUDA device 0 when available
+    and otherwise runs on CPU. Set `GPU=-1` for CPU or choose another CUDA index.
+    By default the original validation intervals and early stopping control training.
+    For a short run on the full inputs, use `GPU=-1 EPOCHS=1 sh main.sh`.
+    Each run regenerates intermediate files and writes checkpoints in `preprocess/`.
