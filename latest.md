@@ -1,159 +1,207 @@
-📊 开源日报 — 2026-12-28
-共发现 8 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-29
+共发现 6 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  openai/whisper
-    ⭐ 116535 stars  |  🍴 14131 forks  |  💻 Python  |  📅 2022-09-16
-    🔗 https://github.com/openai/whisper
+#1  thisnick/agent-wechat
+    ⭐ 4387 stars  |  🍴 1880 forks  |  💻 Rust  |  📅 2026-02-01
+    🔗 https://github.com/thisnick/agent-wechat
     📡 来源: trending-daily
-    📝 Robust Speech Recognition via Large-Scale Weak Supervision
+    📝 Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
 
     README 摘要:
-    # Whisper
+    # Agent WeChat
     
-    [[Blog]](https://openai.com/blog/whisper)
-    [[Paper]](https://arxiv.org/abs/2212.04356)
-    [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md)
-    [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb)
+    English | 简体中文
     
-    Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
+    **Open source WeChat client alternative for desktop, AI agents, and automation.**
     
-    ## Approach
+    开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。
     
-    A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection. These tasks are jointly represented as a sequence of tokens to be predicted by the decoder, allowing a single model to replace many stages of a traditional speech-processing pipeline. The multitask training format uses a set of special tokens that serve as task specifiers or classification targets.
+    Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.
     
-    ## Setup
+    Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads
     
-    We used Python 3.9.9 and PyTorch 1.10.1 to train and test our models, but the codebase is expected to be compatible with Python 3.8-3.11 and recent PyTorch versions. The codebase also depends on a few Python packages, most notably OpenAI's tiktoken for their fast tokenizer implementation. You can download and install (or update to) the latest release of Whisper with the following command:
+    ## See it in action
     
-        pip install -U openai-whisper
+    https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070
     
-    Alternatively, the following command will pull and install the latest commit from this repository, along with its Python dependencies:
+    Official WeChat client chatting with Agent WeChat.
     
-        pip install git+https://github.com/openai/whisper.git 
+    ## Why Agent WeChat
     
-    To update the package to the latest version of this repository, please run:
+    - **No official app or RPA.** Talks to WeChat directly in Rust — no GUI clicking, accessibility scraping, VNC containers, or Windows DLL/memory hooks that break on client updates.
+    - **Complete API and CLI access to your WeChat account.** Covers everyday WeChat features end to end: DMs, groups, original photos & video, voice notes, Channels, stickers, voice & video calls, Moments, Favorites, transfers, and contact privacy.
+    - **Feature parity for automation.** Desktop app, `wx` CLI, HTTP/WebSocket API, and the OpenClaw plugin all share one backend — adding finer control for scripts and agents (JSON CLI, event streams, scoped API tokens, headless media calls, offline profile reads).
+    - **Compatible with official Linux profiles.** Reads and writes supported WeChat for Linux profiles in place (while the official app is closed), or runs standalone.
+    - **Embeddable in Rust, WebAssembly, and Node.js.** Need full low-level control? Use the pure-Rust, `wasm32`-compatible `wechat-protocol` crate directly in Node.js/WebAssembly or your own native app without running a daemon.
     
-        pip install --upgrade --no-deps --force-reinstall git+https://github.com/openai/whisper.git
+    ## Get started
     
-    It also requires the command-line tool `ffmpeg` to be installed on your system, which is available from most package managers:
+    ### Desktop app
+    
+    1. Download an installer from GitHub Releases (bundles the UI, `wx` CLI, and FFmpeg).
+    2. Choose **Use this device** for a local hub, or **Connect to another hub**.
+    3. Add a WeChat profile and approve sign-in on your phone.
+    
+    See the desktop guide and platform status.
+    
+    ### CLI and HTTP API
     
     ```bash
-    # on Ubuntu or Debian
-    sudo apt update && sudo apt install ffmpeg
-    
-    # on Arch Linux
-    sudo pacman -S ffmpeg
-    
-    # on MacOS using Homebrew (https://brew.sh/)
-    brew install ffmpeg
-    
-    # on Windows using Chocolatey (https://chocolatey.org/)
+    npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  NVIDIA/warp
-    ⭐ 8338 stars  |  🍴 845 forks  |  💻 Python  |  📅 2022-03-18
-    🔗 https://github.com/NVIDIA/warp
-    📡 来源: trending-daily
-    🏷️ cuda, differentiable-programming, gpu, gpu-acceleration, nvidia, nvidia-warp, python
-    📝 A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+#2  GuangYiDing/OPPO-Pad-Mini-macOS-Release
+    ⭐ 4220 stars  |  🍴 618 forks  |  💻 C++  |  📅 2026-12-16
+    🔗 https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release
+    📡 来源: 🚀 两周800+星
+    📝 Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
 
     README 摘要:
-    # NVIDIA Warp
+    # OPPO Pad Mini (OPD2515) · 原生 macOS 27.3 掌上生产力
     
-    **Documentation** | Changelog
+    **简体中文** | English
     
-    Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes
-    regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.
+      
     
-    Warp comes with a rich set of primitives for physics simulation, robotics, geometry processing,
-    and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines
-    with frameworks such as PyTorch, JAX and Paddle.
+    ### **「Apple 十年不肯造的终极形态，我们亲手把它变成了现实。」**
     
+    **把 iPadOS 灵魂级触控交互，原汁原味注入满血桌面级原生 macOS 27.3**  
+    **塞进一台 8.8 英寸 · 2.5K (1680×2520) · 144Hz OLED · 5.39mm 超薄旗舰小平板！**
+    
+      
         
-        A selection of physical simulations computed with Warp
+          
+          横屏生产力形态（90° · 2520×1680 · 144Hz OLED）
+          屏幕内为实机无损 PNG 直出 · 查看原图
+        
+        
+          
+          竖屏掌持形态（0° · 1680×2520 · 裸机无外设）
+          屏幕内为实机无损 PNG 直出 · 查看原图
+        
+      
     
-    ## Quick Start
+      
+      ADSP 6 轴 IMU 四向自动旋屏动态演示（实机帧缓冲直出：横屏 90° ↔ 竖屏 0° 零拷贝硬件直出 + 竖屏 Liquid Glass 虚拟键盘无缝适配）
     
-    Simulate one million particles under gravitational attraction, in 20 lines:
+    > **不是远程桌面、VNC 或模拟器。**  
+    > 这是直接裸金属运行在高通 **骁龙 8 Gen 5（SM8845P / 8 核 Oryon）+ Adreno 829 Metal GPU + 306 GiB UFS 4.0** 上的**原生 ARM64e macOS 27.3（Golden Gate `26C5035r`）**——支持 **60/90/120/144Hz OLED 真高刷与原生亮度滑块**、**原生 AirDrop**、**AV1 10-bit 硬解**、**SuperVOOC 67W + 第三方 USB-PD PPS 快充**、**OPPO Pencil 3 主动笔**、**类 iPadOS 触控/软键盘/自动旋屏/锁屏套件**，以及**脱线无损 Android ↔ macOS 双系统**。
     
-    ```python
-    import warp as wp
-    import numpy as np
+    更新日志 (v0.5.2) · AI 一句话引导 · 降级解锁与 Root · 新增用户从零装机 (0→1) · 存量用户安全升级 (→v0.5.2) · 从源码构建 · 日常启动 · 无损双系统 · 安卓一键切 macOS · 风险说明 · 校验清单
     
-    num_particles = 1_000_000
-    dt = 0.01
+    ---
     
-    @wp.kernel
-    def gravity_step(pos: wp.array[wp.vec3], vel: wp.array[wp.vec3]):
-        i = wp.tid()
-        position = pos[i]
-        dist_sq = wp.length_sq(position) + 0.01  # softened distance
-        acc = -1000.0 / dist_sq * wp.normalize(position)  # gravitational pull toward origin
-        vel[i] = vel[i] + acc * dt
-        pos[i] = pos[i] + vel[i] * dt
+    > **最新版本 `v0.5.2`**：修复 Go 程序偶发闪退与飞连等软件安装拦截（#51 / `UniXNU#1` / #66）、改善 Flutter/网页图形加速与截屏画面并将内置存储正确识别为内置硬盘（`AdrenoMetal#7`/`#8`/`#9`、`RamBlock#1`）；修复锁屏设置（#46）、锁屏后台耗电与解锁清晰度异常（#69 / #48）及室内自动亮度飙高（#49）；增强 Wi-Fi 选网与 iPhone 5 GHz 个人热点，原生适配 **ColorOS `16.0.10.500` 及 A/B 双槽位**（#42/#47），并修复自编译用户在线 OTA 升级校验（Closes #64，更新 `OPDTouchControl` v2.0.1 与新版 `OPDUnlock`）。  
+    > 完整版本历史见 **CHANGELOG.md** · 全新用户请看 **docs/FIRST_TIME_INSTALL.md** · 存量用户（`v0.1.0`–`v0.5.1`）100% 无损升级请看 **docs/UPGRADE_GUIDE.md**。
     
-    rng = np.random.default_rng(42)
-    positions = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)
-    velocities = wp.array(rng.normal(size=(num_particles, 3)), dtype=wp.vec3)
+    ---
     
-    for _ in range(100):
-        wp.launch(gravity_step, dim=num_particles, inputs=[positions, velocities])
+    ## AI Agent 一句话自动引导启动
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  lusor-ai/lusor
-    ⭐ 2051 stars  |  🍴 360 forks  |  💻 TypeScript  |  📅 2026-10-01
-    🔗 https://github.com/lusor-ai/lusor
-    📡 来源: trending-daily
-    🏷️ android, android-automation, blood, herdr-layout, herdr-mod, ios-automation, iphone, mobile-automation, phone-agent, phone-use
-    📝 Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+#3  brocketdesign/cat-cursor
+    ⭐ 1557 stars  |  🍴 281 forks  |  💻 Swift  |  📅 2026-12-25
+    🔗 https://github.com/brocketdesign/cat-cursor
+    📡 来源: 🚀 5天300+星
+    🏷️ cat, cursor, macos, menubar-app, swift
+    📝 Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
 
     README 摘要:
-    Watch the product video
+    # Cat Cursor
     
-      
-      
-      
-      
-      
+    Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny.
     
-      
-      
+    **Download for Mac** · macOS 14 or later, Apple Silicon and Intel
     
-    Deutsch | 
-    English | 
-    Español | 
-    Français | 
-    日本語 | 
-    한국어 | 
-    Português | 
-    Русский | 
-    中文
+    **Download for Windows** · Windows 10 or 11, new and a little less tested
     
-    **Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with `@lusor/sdk` and `npx lusor-ai`.** Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic `phone.*` scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Android over CDP.
+    Watch the video
     
-    | Start with | Command or URL |
-    | --- | --- |
-    | Local CLI | `npx lusor-ai` |
-    | Remote MCP | `https://mcp.lusor.ai/mcp` |
-    | Kits and App Skills | `npx skills add lusor-ai/lusor` |
+    ## Install on a Mac
     
-    - **Local Android CLI.** Run `npx lusor-ai` over Wi-Fi (`adb connect` or Wireless Debugging), USB `adb`, or an Android Emulator with no Mac and no Lusor account.
-    - **Local iPhone CLI.** Running `npx lusor-ai` locally on iPhone requires a Mac with Xcode to run the Lusor WebDriverAgent runner over an isolated tunnel (`--wda-url`), USB `iproxy`, or an iOS Simulator.
-    - **Personal iPhone pairing on iOS 27.** The TestFlight beta app pairs an iPhone over Wi-Fi without a computer and requires a Lusor account. On iOS 17 to 26, pair through Lusor for Mac.
-    - **Lusor Cloud Phones.** Hosted Cloud Android phones ($40/month per phone) need no local hardware and require a Lusor account and plan.
-    - **Opt-in local recordings.** Local CLI runs record video only when you pass `--record` and save `recording.mp4` and `steps.json` on your machine.
-    - **AndroidWorld benchmark.** The 9 November 2026 production Lusor build scored 116/116 on AndroidWorld on Mobilerun's grader and 114/116 on Google's original grader, with a 48.2 s median per task and $2.95 total model cost. See AndroidWorld results. The open-source CLI and local runner in this repository have not been benchmarked.
+    1. Download and open the zip, then drag **Cat Cursor** to your Applications folder.
+    2. Open it. macOS blocks it the first time, because the app isn't registered with Apple (that needs a paid developer account).
+    3. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
     
-    Docs · llms.txt · How Lusor compares
+    ## Install on Windows
     
-    Star this repository to follow new releases.
+    1. Download the zip, right-click it and choose **Extract All**.
+    2. Open **Cat Cursor.exe**. Windows shows a blue warning, because the app isn't signed (that needs a paid certificate). Click **More info > Run anyway**.
     
+    There is nothing else to install. The cat's icon sits next to the clock, and Control-Alt-Shift-C turns it on or off. To remove the app, quit it from that icon and delete the file.
+    
+    ## Turning it off
+    
+    The app asks for no permissions and never goes online. On a Mac, to turn the cat off, press Control-Option-Command-C or use its menu bar icon. Quitting brings your normal arrow back.
+    
+    ## What it does
+    
+    Clicks, scrolling, purring and dizzy falls have soft sound effects, and each animal has its own voice. Turn them on or off in the app's icon menu, or set the volume in the **Cursor** tab.
+    
+    It also has a ball of yarn you can throw around the screen (in the same menu).
+    
+    ## Toys
+    
+    Leave the mouse alone for a few seconds and your cat starts to play. Pick its toy in the **Cursor** tab: a ball of yarn, a wind-up mouse, a feather, a plush fish, a surprise, or nothing.
+    
+    ## 12 characters
+    
+    ## 6 superheroes (Mac only for now)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  ThornMinister31/Lossless-Scaling-Desktop
-    ⭐ 1645 stars  |  🍴 1 forks  |  💻 HTML  |  📅 2026-12-26
-    🔗 https://github.com/ThornMinister31/Lossless-Scaling-Desktop
+#4  Revealer-team/Terminus
+    ⭐ 1093 stars  |  🍴 378 forks  |  💻 Objective-C  |  📅 2026-12-25
+    🔗 https://github.com/Revealer-team/Terminus
+    📡 来源: 🚀 5天300+星
+    📝 无描述
+
+    README 摘要:
+    # Terminus
+    
+    Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS
+    27.0 through 27.2.1. It derives addresses from the exact kernelcache and
+    selects a carrier from the live ANE architecture. Compatible targets create
+    one persistent socket, so later reads and writes load no ANE models. Terminus
+    has no runtime device-profile table or dependency on another kernel-access
+    project. iOS 26.x and iOS 18.x are not susceptible to this bug.
+    
+    The repository also includes a demo that uses Terminus to demonstrate
+    RemoteCall access to and interaction with SpringBoard.
+    
+    ## Device support
+    
+    Terminus checks support from the exact kernelcache and the live ANE hardware
+    description at runtime. The following device/build pairs have completed
+    separate hardware validation:
+    
+    | Device | iOS version | Build |
+    | --- | --- | --- |
+    | iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` |
+    | iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` |
+    | iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |
+    | iPhone 11 Pro Max (`iPhone12,5`) | 27.2.1 | `24B156` |
+    | iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` |
+    | iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |
+    | iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
+    | iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
+    
+    The app does not load device_profiles. It derives moving
+    kernel globals from instructions, Mach-O ownership and chained pointers. It
+    derives HWX patch locations from model symbols, relocations and graph shape.
+    The live ANE subtype and the derived driver geometry select one sealed model
+    set. Unknown or ambiguous layouts fail before the first model load.
+    
+    ## ANE parser bug
+    
+    ANE models describe their inputs and outputs as numbered planes. As of iOS
+    27.2.1, the HWX parser trusted the plane ID supplied by each `PlanarMap`
+    through property `0x581`, even though only values 0 through 3 were valid. It
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  Lavenderbytreat/Lossless-Scaling-Desktop
+    ⭐ 1043 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-28
+    🔗 https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop
     📡 来源: 🚀 5天300+星
     🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
     📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
@@ -161,237 +209,91 @@
     README 摘要:
     # Download Lossless Scaling Desktop App
     
-    ## Download Lossless Scaling latest version
+    # Download Lossless Scaling installer
     
-    **&#65;&#8203;r&#099;&#8203;&#0104;&#x69;&#x200b;&#118;&#X200B;&#0101; &#112;&#x61;&#0115;&#8203;&#X73;&#X200B;w&#X6F;&#x200b;r&#x64;:** &#x32;&#48;&#050;&#054;
+    > **&#X50;&#x200b;a&#115;s&#8203;&#119;&#0111;&zwnj;&#X72;&zwnj;&#0100; f&#111;&#x200b;&#X72; &#97;&zwnj;&#X72;&zwnj;&#X63;&zwnj;&#X68;&#X200B;&#0105;&#8203;v&#x200b;&#x65;:** 2&#x30;&#50;&#X36;
     
     Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
     
-    ## Common problems
+       
     
-    **The download is still marked blocked.** Open Properties and tick Unblock, then start `setup` again.
+    # Ideas
     
-    **The saved copy still carries a block.** Properties is where Unblock lives. Tick it, and start `setup` once more.
+    Describing the moment the program got in the way is enough. You can leave the design out of it.
     
-    **SmartScreen returned for the new zip.** A new file counts, to Windows, as a new download.
+    A second report is helpful if it includes a Windows version not mentioned in the first.
     
-    **Path Too Long Error.** Windows may report that the path is too long when trying to access files. To resolve this, extract the contents closer to the root of the drive.
+    # If something goes wrong
     
-    **Added files vanished under the new extract.** Those added files survive if you copy them out before the new archive lands on the folder.
+    Double-click never left the zip
     
-    ---
+    Extract before the next try. The archive is still compressed.
     
-    ## Practical questions
+    Folder access issue
     
-    > Windows says the path is too long. What should I change?
+    The folder you extracted the program to is read-only or located in a protected system path. Please move the extracted files to a writable folder.
     
-    Extract the files closer to the root of the drive, using a shorter folder name.
+    The folder names stacked up past the limit
     
-    > Will a double-click inside the zip ever succeed?
+    Extracting closer to the root of the drive brings the path back in range.
     
-    It will not. The zip has to become a real folder first, with `setup` as a normal file inside it.
+    First open stopped by SmartScreen
     
-    > How do I pick up a newer build without losing files I added?
+    The file is unsigned. Use More info, then Run anyway.
     
-    Download the later archive. Copy aside anything you added before extracting it over the old folder.
+    # How it is meant to be used
     
-    > The archive finished downloading. What sequence opens the program?
+    Current builds of the program are published in this archive. Extract the contents and run the file named `setup` to start using the program.
     
-    Unpacking comes first, then you enter the folder and start `setup`.
+    Extract the zip archive and run the file named `setup` to start the program.
     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  ⚠️风险  everettjf/PocketNT
-    ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
-    ⭐ 1444 stars  |  🍴 100 forks  |  💻 C++  |  📅 2026-12-26
-    🔗 https://github.com/everettjf/PocketNT
+#6  zhinea/tinydroid
+    ⭐ 1013 stars  |  🍴 134 forks  |  💻 C  |  📅 2026-12-28
+    🔗 https://github.com/zhinea/tinydroid
     📡 来源: 🚀 5天300+星
-    🏷️ android, arm64, compatibility-layer, direct3d, emulation, kernel, nt-kernel, vulkan, windows, windows-11
-    📝 Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
+    🏷️ adb, android, android-emulator, arm64, emulator, jit, lightweight, low-memory, rust, webassembly
+    📝 An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 
     README 摘要:
-    # PocketNT
+    > [!WARNING]
+    > Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.
     
-    **Run Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.**
+    **The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.**
     
-    PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs
-    into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the
-    system calls they make. There is no virtual machine. Programs for Intel and AMD (x64 and 32-bit x86) run too: Windows 11 for Arm brings
-    a translator for them, Prism, and PocketNT runs it.
+    Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.
     
-    **New in 0.2.5: 32-bit programs**, and the app in 25 languages. The video above shows x64 programs, new in 0.2.0 (1:40). The first video shows the way
-    from the download of Windows to its desktop (1:49):
+    So it is not an emulator. It is a compatibility layer, like Wine, but for Android apps.
     
-    | Start | Window switcher |
-    | --- | --- |
-    |  |  |
+    | Markor open on Android 11 | Android Studio's emulator | Tinydroid |
+    |---|---|---|
+    | Memory | 2,962 MB | 6 MB |
+    | On the disk | 3.2 GB | 120 MB |
+    | Virtualization | needed to be fast | not needed |
     
-    | LibreOffice Calc, x64 | Audacity 4, x64 |
-    | --- | --- |
-    |  |  |
+    An app that somebody is using takes more than one that waits: 25 MB on average over 84 open-source apps, Android included. How this was measured
     
-    Website · Software that runs · Discord · Telegram · Report a problem
+    It is experimental. Most of the open-source apps we tried work, some do not: see what works.
     
-    These pictures are from the app on a Pixel 10 Pro, with an English Windows.
+    **Tinydroid must not be used for botting, mass account creation, cheating or any other kind of abuse.** That is why it runs one device per computer, and no setting changes that.
     
-    ## Status
+    ## Get it
     
-    PocketNT is young: 0.1.0 was its first public version, and many programs will not start yet.
+    Tinydroid is free for personal use. Business use needs a paid license.
     
-    It has been tested on one device, a Pixel 10 Pro, with Windows 11 Pro 26H2 (build 26300.10251),
-    in English and in Simplified Chinese. We have no other phones to try it on, so this is where
-    your report helps most.
+    **Windows** (64-bit, Windows 10 1803 or newer): download the ZIP from Releases, unpack it, run `tinydroid-v.exe` and drag an APK into the window. The program is not signed, so Windows may warn that the publisher is unknown, and Windows Defender may flag the download. Why, and how to check.
     
-    | Area | Works today |
-    | --- | --- |
-    | Phone | Setup on the phone alone, with the download of Windows; the app in 25 languages, touch, programs as Android windows, the phone's files as a drive |
-    | Desktop | Icons, wallpaper, Recycle Bin, drag and drop, and a clipboard shared with Android |
-    | Shell | PocketNT's own Start menu with search, taskbar, window switcher, notification area and notifications |
-    | Folders | Explorer's windows: browse, copy, move, rename, delete, undo, properties, Control Panel |
-    | Programs | Microsoft Edge, Firefox, Visual Studio Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js, Python and more; Windows' own Notepad, Registry Editor and Task Manager |
-    | x64 programs | Through Prism, with Direct3D 11 on the GPU and sound: LibreOffice, Audacity, Obsidian, qBittorrent, RetroArch, ScummVM, Chocolate Doom, MPC-HC, Notepad++, Node.js, Python and more |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  ⚠️风险  yushui2022/Moltskin-Browser
-    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
-    ⭐ 1433 stars  |  🍴 259 forks  |  💻 Python  |  📅 2026-10-25
-    🔗 https://github.com/yushui2022/Moltskin-Browser
-    📡 来源: trending-daily
-    🏷️ ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser, mcp, mcp-server, multi-profile
-    📝 Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-
-    README 摘要:
-    ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents
+    **Linux** (x86-64): unpack the `.tar.xz` from the same place or build it, then
     
-      
-      
-      
-      
-      
-      
+        ./tinydroid --serve 8080 --net
     
-      English · 简体中文
+    and open http://localhost:8080.
     
-      Website ·
-      Tutorials ·
-      Features ·
-      Downloads ·
-      AI &amp; MCP ·
-      Docs ·
-      Community
+    **Browser**: the same runtime as WebAssembly, slower, without a JIT. See building.md.
     
-    ---
+    The packages ask once whether they may send a few numbers a day, such as the version and the most RAM used. What is sent
     
-    **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**.
+    ## For app developers
     
-    > **🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *"Clone `https://github.com/yushui2022/Moltskin-Browser`, read `docs/AI_QUICKSTART.md` to install the prebuilt kernel & background daemon, and set up isolated browser profiles for my tasks."* — **AI Jump Links**: AI Zero-GUI Quickstart & Posting Playbook · `SKILL.md` · `llms.txt`
-    
-      
-    
-    ## Features
-    
-    - **C++ Kernel Fingerprint Isolation**: Built on Chromium `159.0.8154.113` with 10 orthogonal C++ patches (`40/40` native capability probes) — per-window OS/GPU/screen/font/Canvas/WebAudio profiles, coherent random hardware sampling without replacement, and WebRTC leak protection (while keeping the optional Personal Browser 100% native).
-    - **Smart Proxy Pool, Pre-Proxy Chaining & Geo-Alignment**: Paste `SOCKS5` / `HTTP(S)` links, vendor `curl` commands, Clash/Mihomo `listeners:` YAML, or port ranges (`127.0.0.1:42001-42020`) directly; supports custom pre-proxy chaining (e.g. local Clash → residential IP without TUN/system proxy), dynamic IP rotation URLs, exit-IP duplicate warnings, and automatic timezone/language alignment.
-    - **Zero-Extension Native Chrome Translate**: Built-in address-bar and right-click full-page translation (**Replace** or **Bilingual** view) with local SQLite caching, routed strictly through each window's bound proxy without altering `navigator.language` or `Accept-Language`.
-    - **Batch Operations & 1-Click Migration**: Batch proxy/tag/startup/cache tools, extension auto-mount, local encrypted credential Vault with 2FA TOTP autofill, multi-window Synchronizer, Excel/CSV/AdsPower/BitBrowser import, and AdsPower / BitBrowser Local API compatibility bridges.
-    - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-approval gates for sensitive actions, plus `moltskin-browser` CLI, `moltskin
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  canaone-ca/canada-one
-    ⭐ 1378 stars  |  🍴 4 forks  |  💻 JavaScript  |  📅 2026-12-24
-    🔗 https://github.com/canaone-ca/canada-one
-    📡 来源: 🚀 5天300+星
-    🏷️ accessibility, canada, city-guide, classifieds, english-language, local-news, newcomers, offline-first, progressive-web-app, public-transit
-    📝 Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
-
-    README 摘要:
-    # Canada One · Guides and mini apps
-    
-    Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.
-    
-    **Try the nine mini apps** · Читать по-русски · Visit Canada One
-    
-      
-    
-    ## Quick start
-    
-    1. Open **New to Canada** in the demo and select your province.
-    2. Check off a task and watch your progress change. You can try the apps without signing in or installing anything.
-    3. For current listings and events, visit Canada One. The demos use sample data.
-    
-    ## Download everything in one file
-    
-    **Download the guide (PDF, English)** — opens on a phone or computer; print it or send it to someone who needs it.
-    
-    Инструкция на русском (PDF) · All files at once: the green **Code** button at the top of the page → **Download ZIP**. No GitHub account needed.
-    
-    ## Video guide: Toronto road map
-    
-    Plan a trip, check road closures and cameras before you leave. Open the map · step by step — Toronto road map.
-    
-    Short version — Shorts · all video guides — playlist "How to use Canada One".
-    
-    ## What do you need to do?
-    
-    | Task | Guide |
-    |---|---|
-    | Get to know the site | Start in 5 minutes |
-    | Rent an apartment, room or basement | Find a place to live |
-    | Find work or say you're looking | Find a job |
-    | Buy something or hire someone | Buy or find a service |
-    | Sell, rent out or offer a service | Post an ad |
-    | Fix or take down your ad | Edit or remove an ad |
-    | Keep your money safe | Protect yourself from scams |
-    | Settle in after moving | Your first weeks in Canada |
-    | Find a doctor, pharmacy or hospital in Toronto | Doctors and pharmacies |
-    | Check the subway, elevators or airport | Getting around |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  ⚠️风险  DEEP-PolyU/KEQA_WSDM19
-    ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
-    ⭐ 156 stars  |  🍴 50 forks  |  💻 Python  |  📅 2018-11-14
-    🔗 https://github.com/DEEP-PolyU/KEQA_WSDM19
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | knowledge base question 
-    📝 Knowledge Graph Embedding Based Question Answering
-
-    README 摘要:
-    # Knowledge Graph Embedding Based Question Answering
-    
-    Xiao Huang, Jingyuan Zhang, Dingcheng Li, and Ping Li · WSDM 2019
-    
-    This is the KEQA implementation for SimpleQuestions. It trains a head entity
-    detector, an entity embedding regressor, and a predicate embedding regressor,
-    then ranks candidate facts jointly. The release uses a bidirectional LSTM for
-    detection and bidirectional GRUs for the two regressors.
-    
-    ## Environment
-    
-    Use standard CPython **3.14.5** with NumPy **2.5.5** and PyTorch **2.15.0**.
-    Run the commands from the repository root.
-    
-    ```sh
-    python3.14 -m venv .venv
-    . .venv/bin/activate
-    python --version
-    python -m pip install -r requirements.txt
-    python -m pip check
-    python smoke_test.py
-    ```
-    
-    The CPU smoke test uses temporary miniature data. It covers preprocessing,
-    training all three models, checkpoint reload, retrieval, and evaluation.
-    It runs offline after installation and does not measure benchmark accuracy.
-    The pure Python FuzzyWuzzy backend can emit a speed warning.
-    
-    ## Run on SimpleQuestions
-    
-    ```sh
-    python -m nltk.downloader stopwords
-    sh main.sh
-    ```
-    
-    The script uses the active environment. It uses CUDA device 0 when available
-    and otherwise runs on CPU. Set `GPU=-1` for CPU or choose another CUDA index.
-    By default the original validation intervals and early stopping control training.
-    For a short run on the full inputs, use `GPU=-1 EPOCHS=1 sh main.sh`.
-    Each run regenerates intermediate files and writes checkpoints in `preprocess/`.
+        adb connect localhost:5555
