@@ -1,207 +1,266 @@
-📊 开源日报 — 2026-12-29
-共发现 6 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-30
+共发现 11 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  thisnick/agent-wechat
-    ⭐ 4387 stars  |  🍴 1880 forks  |  💻 Rust  |  📅 2026-02-01
-    🔗 https://github.com/thisnick/agent-wechat
+#1  shinyobjectz/raea
+    ⭐ 8359 stars  |  🍴 623 forks  |  💻 TypeScript  |  📅 2026-10-18
+    🔗 https://github.com/shinyobjectz/raea
     📡 来源: trending-daily
-    📝 Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+    🏷️ 3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos
+    📝 Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 
     README 摘要:
-    # Agent WeChat
+    Install ·
+      Website ·
+      Guide ·
+      Benchmark ·
+      Releases
     
-    English | 简体中文
+    **Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`.
     
-    **Open source WeChat client alternative for desktop, AI agents, and automation.**
+    The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.
     
-    开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。
+    ## Get it
     
-    Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.
+    Mac (Apple silicon) and Linux (x86_64):
     
-    Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads
+    ```sh
+    curl -fsSL https://raea.io/install | sh
+    ```
     
-    ## See it in action
+    Windows 10 and 11, in PowerShell:
     
-    https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070
+    ```powershell
+    irm https://raea.io/install.ps1 | iex
+    ```
     
-    Official WeChat client chatting with Agent WeChat.
+    It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:
     
-    ## Why Agent WeChat
+    > Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.
     
-    - **No official app or RPA.** Talks to WeChat directly in Rust — no GUI clicking, accessibility scraping, VNC containers, or Windows DLL/memory hooks that break on client updates.
-    - **Complete API and CLI access to your WeChat account.** Covers everyday WeChat features end to end: DMs, groups, original photos & video, voice notes, Channels, stickers, voice & video calls, Moments, Favorites, transfers, and contact privacy.
-    - **Feature parity for automation.** Desktop app, `wx` CLI, HTTP/WebSocket API, and the OpenClaw plugin all share one backend — adding finer control for scripts and agents (JSON CLI, event streams, scoped API tokens, headless media calls, offline profile reads).
-    - **Compatible with official Linux profiles.** Reads and writes supported WeChat for Linux profiles in place (while the official app is closed), or runs standalone.
-    - **Embeddable in Rust, WebAssembly, and Node.js.** Need full low-level control? Use the pure-Rust, `wasm32`-compatible `wechat-protocol` crate directly in Node.js/WebAssembly or your own native app without running a daemon.
+    Linux uses the system's FFmpeg, and its sound for music: `sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0`. Used raea before? See what changed.
     
-    ## Get started
+    ## Every version, in one place
     
-    ### Desktop app
+    `raea serve` opens your work in the browser.
     
-    1. Download an installer from GitHub Releases (bundles the UI, `wx` CLI, and FFmpeg).
-    2. Choose **Use this device** for a local hub, or **Connect to another hub**.
-    3. Add a WeChat profile and approve sign-in on your phone.
+    - **Cut by the words.** raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.
+    - **One cut, every version.** Openings, offers, lengths and sizes share it, so one change reaches them all.
+    - **Comment on the picture.** Pause, point and write. Your agent answers with what it was and what it is now.
+    - **See what works.** Find what the best posts in your field have in common, and put it in the next brief.
     
-    See the desktop guide and platform status.
-    
-    ### CLI and HTTP API
-    
-    ```bash
-    npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli
+    ## Fast where campaigns are slow
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  GuangYiDing/OPPO-Pad-Mini-macOS-Release
-    ⭐ 4220 stars  |  🍴 618 forks  |  💻 C++  |  📅 2026-12-16
-    🔗 https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release
+#2  PycKamil/skyfall
+    ⭐ 3356 stars  |  🍴 266 forks  |  💻 Swift  |  📅 2026-12-19
+    🔗 https://github.com/PycKamil/skyfall
     📡 来源: 🚀 两周800+星
-    📝 Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
+    🏷️ ai, apple-silicon, computer-use, desktop-automation, litert-lm, neural, neuralengine, skydive-alternative, swift, voice-control
+    📝 A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
 
     README 摘要:
-    # OPPO Pad Mini (OPD2515) · 原生 macOS 27.3 掌上生产力
+    Skyfall
     
-    **简体中文** | English
+      A local-first computer-use agent for macOS.
+      Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.
     
-      
-    
-    ### **「Apple 十年不肯造的终极形态，我们亲手把它变成了现实。」**
-    
-    **把 iPadOS 灵魂级触控交互，原汁原味注入满血桌面级原生 macOS 27.3**  
-    **塞进一台 8.8 英寸 · 2.5K (1680×2520) · 144Hz OLED · 5.39mm 超薄旗舰小平板！**
+      Download for macOS
+      Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup
+      Or install with Homebrew: brew install --cask skyfall
     
       
-        
-          
-          横屏生产力形态（90° · 2520×1680 · 144Hz OLED）
-          屏幕内为实机无损 PNG 直出 · 查看原图
-        
-        
-          
-          竖屏掌持形态（0° · 1680×2520 · 裸机无外设）
-          屏幕内为实机无损 PNG 直出 · 查看原图
-        
+      
       
     
       
-      ADSP 6 轴 IMU 四向自动旋屏动态演示（实机帧缓冲直出：横屏 90° ↔ 竖屏 0° 零拷贝硬件直出 + 竖屏 Liquid Glass 虚拟键盘无缝适配）
     
-    > **不是远程桌面、VNC 或模拟器。**  
-    > 这是直接裸金属运行在高通 **骁龙 8 Gen 5（SM8845P / 8 核 Oryon）+ Adreno 829 Metal GPU + 306 GiB UFS 4.0** 上的**原生 ARM64e macOS 27.3（Golden Gate `26C5035r`）**——支持 **60/90/120/144Hz OLED 真高刷与原生亮度滑块**、**原生 AirDrop**、**AV1 10-bit 硬解**、**SuperVOOC 67W + 第三方 USB-PD PPS 快充**、**OPPO Pencil 3 主动笔**、**类 iPadOS 触控/软键盘/自动旋屏/锁屏套件**，以及**脱线无损 Android ↔ macOS 双系统**。
+      
+      
+      
+      
     
-    更新日志 (v0.5.2) · AI 一句话引导 · 降级解锁与 Root · 新增用户从零装机 (0→1) · 存量用户安全升级 (→v0.5.2) · 从源码构建 · 日常启动 · 无损双系统 · 安卓一键切 macOS · 风险说明 · 校验清单
+      Build it ·
+      How it works ·
+      See the app ·
+      Voice ·
+      Agents ·
+      Local models ·
+      Benchmarks
     
-    ---
+    > [!WARNING]
+    > **Skyfall is alpha software.** It runs on nightly builds of
+    > LiteRT-LM and its Apple Core AI
+    > support, not on a stable release. Expect bugs, wrong actions and breaking
+    > changes. Skyfall clicks and types for real in the apps you allow, so choose
+    > "Just Show Me" for anything you can't afford to lose. The exact versions are pinned in
+    > `config/runtime.lock`.
     
-    > **最新版本 `v0.5.2`**：修复 Go 程序偶发闪退与飞连等软件安装拦截（#51 / `UniXNU#1` / #66）、改善 Flutter/网页图形加速与截屏画面并将内置存储正确识别为内置硬盘（`AdrenoMetal#7`/`#8`/`#9`、`RamBlock#1`）；修复锁屏设置（#46）、锁屏后台耗电与解锁清晰度异常（#69 / #48）及室内自动亮度飙高（#49）；增强 Wi-Fi 选网与 iPhone 5 GHz 个人热点，原生适配 **ColorOS `16.0.10.500` 及 A/B 双槽位**（#42/#47），并修复自编译用户在线 OTA 升级校验（Closes #64，更新 `OPDTouchControl` v2.0.1 与新版 `OPDUnlock`）。  
-    > 完整版本历史见 **CHANGELOG.md** · 全新用户请看 **docs/FIRST_TIME_INSTALL.md** · 存量用户（`v0.1.0`–`v0.5.1`）100% 无损升级请看 **docs/UPGRADE_GUIDE.md**。
-    
-    ---
-    
-    ## AI Agent 一句话自动引导启动
+    Skyfall lives in the menu bar. Choose a window or page, speak or type a
+    request, then review the proposed action. Planning and screen understanding
+    run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
+    grounding helps with controls the accessibility tree cannot expose. Speech
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  brocketdesign/cat-cursor
-    ⭐ 1557 stars  |  🍴 281 forks  |  💻 Swift  |  📅 2026-12-25
-    🔗 https://github.com/brocketdesign/cat-cursor
+#3  andrew-babo/gflow4ai
+    ⭐ 2095 stars  |  🍴 53 forks  |  💻 TypeScript  |  📅 2026-12-29
+    🔗 https://github.com/andrew-babo/gflow4ai
     📡 来源: 🚀 5天300+星
-    🏷️ cat, cursor, macos, menubar-app, swift
-    📝 Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+    🏷️ ai-agents, chatgpt, claude, cursor, desktop-app, electron, google-flow, image-generation, mcp, mcp-server
+    📝 GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 
     README 摘要:
-    # Cat Cursor
+    # GFlow4AI
     
-    Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny.
+    ### GFlow for AI Agents.
     
-    **Download for Mac** · macOS 14 or later, Apple Silicon and Intel
+    GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.
     
-    **Download for Windows** · Windows 10 or 11, new and a little less tested
+    **Website** ·
+    **Features** ·
+    **Download** ·
+    **Guide** ·
+    **For agents** ·
+    Changelog ·
+    Tiếng Việt
     
-    Watch the video
+    > GFlow4AI is in public beta. **Independent of Google:** it is not an official Google product, is not sponsored or endorsed by Google, and grants no Flow access or credits. Google Flow, Veo and Gemini are Google products. The app drives *your own* signed-in Google account; following Google's terms is your responsibility, and Google may restrict accounts that use automation.
     
-    ## Install on a Mac
+    **0.5.15 (29 Dec 2026):** installer and portable ZIP with SHA-256 on the download page.
     
-    1. Download and open the zip, then drag **Cat Cursor** to your Applications folder.
-    2. Open it. macOS blocks it the first time, because the app isn't registered with Apple (that needs a paid developer account).
-    3. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
+    ## One request, start to finish
     
-    ## Install on Windows
+    You describe a scene — or your agent does. The request becomes a job in a queue that survives restarts; a free profile picks it up, GFlow4AI creates it in Google Flow through that profile's real Chrome, and the finished image or video is downloaded into a library on your disk.
     
-    1. Download the zip, right-click it and choose **Extract All**.
-    2. Open **Cat Cursor.exe**. Windows shows a blue warning, because the app isn't signed (that needs a paid certificate). Click **More info > Run anyway**.
+    ## Quick start
     
-    There is nothing else to install. The cat's icon sits next to the clock, and Control-Alt-Shift-C turns it on or off. To remove the app, quit it from that icon and delete the file.
+    1. **Install.** Windows 10 / 11 x64 with Google Chrome installed: run the installer from the download page. It is unsigned for now: **More info → Run anyway**, and compare the SHA-256 shown on the page. Step by step.
+    2. **Add a profile.** Open **Profiles → Add profile**, give it a name and, if you want, a proxy. One profile = one Google account = its own Chrome. Add a profile.
+    3. **Sign in to Google.** Click **Sign in to Google**, sign in inside the normal Chrome window that opens, then click **Done**. The app checks the session and closes Chrome. Sign in.
+    4. **Create something.** In **Studio**, type a prompt, choose Image or Video and the model, and send. Create a video.
+    5. **Connect your agent (optional).** Open **Settings → API & agent**, turn the server on and create a key (`fsk_…`, shown once). Point an MCP agent at the address below, or use REST. Setup for each agent.
     
-    ## Turning it off
-    
-    The app asks for no permissions and never goes online. On a Mac, to turn the cat off, press Control-Option-Command-C or use its menu bar icon. Quitting brings your normal arrow back.
-    
-    ## What it does
-    
-    Clicks, scrolling, purring and dizzy falls have soft sound effects, and each animal has its own voice. Turn them on or off in the app's icon menu, or set the volume in the **Cursor** tab.
-    
-    It also has a ball of yarn you can throw around the screen (in the same menu).
-    
-    ## Toys
-    
-    Leave the mouse alone for a few seconds and your cat starts to play. Pick its toy in the **Cursor** tab: a ball of yarn, a wind-up mouse, a feather, a plush fish, a surprise, or nothing.
-    
-    ## 12 characters
-    
-    ## 6 superheroes (Mac only for now)
+    ```json
+    {
+      "mcpServers": {
+        "gflow4ai": {
+          "type": "http",
+          "url": "http://127.0.0.1:47831/mcp",
+          "headers": { "Authorization": "Bearer fsk_…" }
+        }
+      }
+    }
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  Revealer-team/Terminus
-    ⭐ 1093 stars  |  🍴 378 forks  |  💻 Objective-C  |  📅 2026-12-25
-    🔗 https://github.com/Revealer-team/Terminus
+#4  NarYuki/Droidmony
+    ⭐ 1962 stars  |  🍴 181 forks  |  💻 Kotlin  |  📅 2026-12-28
+    🔗 https://github.com/NarYuki/Droidmony
+    📡 来源: 🚀 5天300+星
+    📝 HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+
+    README 摘要:
+    An app that runs HarmonyOS on Android phones, without root or a virtual machine.
+    
+      Getting started ·
+      How it works ·
+      Build ·
+      日本語 ·
+      简体中文
+    
+    ---
+    
+    Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.
+    
+    > **Work in progress.** Expect rough edges. Snapdragon phones are supported; Mali and Immortalis GPUs are on trial: on a Xiaomi 15T Pro (Dimensity 9400+, Immortalis-G925) it starts, and the lock screen, the home screen and the settings are drawn right. No other Mali phone has been tried: which Mali GPUs may work, and pictures.
+    
+    ## What it can do
+    
+    - **Several containers.** Keep the phone's and the desktop's HarmonyOS side by side, each with its own apps and data.
+    - **GPU graphics.** The interface, its glass effects and WebGL are drawn by the phone's GPU, on 120 Hz screens too.
+    - **Sound, cameras and sensors.** HarmonyOS uses the phone's speaker, microphone, cameras, flashlight, vibration and motion sensors.
+    - **In step with your phone.** Network, SIM status, battery, screen brightness, clock and time zone follow Android.
+    - **Install `.hap` apps.** Unsigned ones too: Droidmony signs them on the phone.
+    - **Change what is inside.** Edit the model and serial number, open a root shell, read the logs, or start HUAWEI's own recovery.
+    - **Three-finger menu.** Swipe down for the on-screen PC keyboard, the performance overlay and power options. A button on the screen can open it too.
+    
+    ## Not supported yet
+    
+    These are the next things to work on, in no fixed order. Help is welcome.
+    
+    - **GPUs other than Adreno and Mali.** Phones with Xclipse or PowerVR cannot run HarmonyOS yet, nor can older Mali GPUs such as G57, G68, G77 and G78 (the list).
+    - **Downloads from AppGallery.** It asks for a certificate that only HUAWEI's own devices carry (why). Signing in with a HUAWEI ID works, and `.hap` files can be installed from Droidmony.
+    - **Calls and SMS.** The SIM's status is shown, but HarmonyOS cannot use it to call or text.
+    - **Bluetooth, NFC and location.**
+    - **Fingerprint.**
+    - **USB.** HarmonyOS does not see devices on the USB port; only keyboards and mice are passed on by Android. Debugging works over Wi-Fi only, and has not been tried in full.
+    - **Alarms while the phone sleeps.** HarmonyOS cannot wake Android.
+    - **System updates from inside HarmonyOS.** They have not b
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  constantterm/gln
+    ⭐ 1803 stars  |  🍴 324 forks  |  💻 Lean  |  📅 2026-12-29
+    🔗 https://github.com/constantterm/gln
     📡 来源: 🚀 5天300+星
     📝 无描述
 
     README 摘要:
-    # Terminus
-    
-    Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS
-    27.0 through 27.2.1. It derives addresses from the exact kernelcache and
-    selects a carrier from the live ANE architecture. Compatible targets create
-    one persistent socket, so later reads and writes load no ANE models. Terminus
-    has no runtime device-profile table or dependency on another kernel-access
-    project. iOS 26.x and iOS 18.x are not susceptible to this bug.
-    
-    The repository also includes a demo that uses Terminus to demonstrate
-    RemoteCall access to and interaction with SpringBoard.
-    
-    ## Device support
-    
-    Terminus checks support from the exact kernelcache and the live ANE hardware
-    description at runtime. The following device/build pairs have completed
-    separate hardware validation:
-    
-    | Device | iOS version | Build |
-    | --- | --- | --- |
-    | iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` |
-    | iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` |
-    | iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |
-    | iPhone 11 Pro Max (`iPhone12,5`) | 27.2.1 | `24B156` |
-    | iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` |
-    | iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |
-    | iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |
-    | iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |
-    
-    The app does not load device_profiles. It derives moving
-    kernel globals from instructions, Mach-O ownership and chained pointers. It
-    derives HWX patch locations from model symbols, relocations and graph shape.
-    The live ANE subtype and the derived driver geometry select one sealed model
-    set. Unknown or ambiguous layouts fail before the first model load.
-    
-    ## ANE parser bug
-    
-    ANE models describe their inputs and outputs as numbered planes. As of iOS
-    27.2.1, the HWX parser trusted the plane ID supplied by each `PlanarMap`
-    through property `0x581`, even though only values 0 through 3 were valid. It
+    12/25/66–12/25/26,\
+    anonymous,\
+    Langlands reciprocity, Ramanujan, Selberg, etc. for $\mathrm{GL}_n$ over number fields, algebraicity of $\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in `Challenge.lean`. Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  Lavenderbytreat/Lossless-Scaling-Desktop
-    ⭐ 1043 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-28
-    🔗 https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop
+#6  andrewtdiz/anime-pilot
+    ⭐ 1158 stars  |  🍴 123 forks  |  💻 TypeScript  |  📅 2026-12-26
+    🔗 https://github.com/andrewtdiz/anime-pilot
+    📡 来源: 🚀 5天300+星
+    📝 An anime character built from code in Clay Engine
+
+    README 摘要:
+    # Anime Pilot
+    
+    An anime character built entirely from code in Clay Engine. No Blender, no mesh generator, and no model file in this repo: she bakes herself from TypeScript in under a minute.
+    
+    - **Body, face, hair and clothes** are computed from tables of numbers measured on drawings: 253,000 triangles
+    - **Eyes drawn by a shader** from curves, so they stay sharp in close-ups, blink, and glisten as the view moves
+    - **Hair and coat** swing on springs and rest on her body
+    - **Every step** comes from numbers too, in six paces from a stroll to a sprint
+    
+    ## Bake and run
+    
+    Made with Clay 0.5.8. From this folder:
+    
+    ```sh
+    clay run
+    ```
+    
+    The first run bakes her into `assets/models/pilot.glb` (15 MB), then opens the viewer. Left and right arrows change her pace, and dragging turns the view.
+    
+    To see that she really is code, change a number, such as a height in `HEM` in `models/coat.ts`, and run it again: her coat comes out shorter or longer.
+    
+    ## How she is made
+    
+    Stills from the making-of film:
+    
+    | | |
+    |---|---|
+    |  |  |
+    | **Body.** Each row is a slice: height, width, depth. A surface is laid round the slices. | **Hair.** Strands follow points traced from the drawings. |
+    |  |  |
+    | **Clothes.** A coat is a sheet through cross-sections. Change the hem and it is recut. | **Eyes.** No texture, only curves and colours in a shader. |
+    |  |  |
+    | **Rig.** Every point knows which bones carry it. | **Movement.** Speed, lean, knees and arms are one short table for each pace. |
+    
+    ## Where things are
+    
+    | | |
+    |---|---|
+    | `models/pilot.ts` | Puts her together. Start here |
+    | `models/bones.ts`, `rig.ts` | Her skeleton and proportions |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  FogTsuchikage/Lossless-Scaling-Desktop
+    ⭐ 1108 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-29
+    🔗 https://github.com/FogTsuchikage/Lossless-Scaling-Desktop
     📡 来源: 🚀 5天300+星
     🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
     📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
@@ -209,91 +268,207 @@
     README 摘要:
     # Download Lossless Scaling Desktop App
     
-    # Download Lossless Scaling installer
+    Download Lossless Scaling for Windows
     
-    > **&#X50;&#x200b;a&#115;s&#8203;&#119;&#0111;&zwnj;&#X72;&zwnj;&#0100; f&#111;&#x200b;&#X72; &#97;&zwnj;&#X72;&zwnj;&#X63;&zwnj;&#X68;&#X200B;&#0105;&#8203;v&#x200b;&#x65;:** 2&#x30;&#50;&#X36;
+    **&#x50;&#x200b;&#97;&#115;&#X200B;&#115;&#119;&#X6F;&#8203;&#X72;&#X200B;&#100; &#102;&#X6F;&zwnj;&#X72; &#X61;&#x200b;r&#099;h&#105;&#8203;v&#x200b;&#x65;:** &#x32;0&#x32;&#054;
     
     Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
     
-       
+    ## If you need a hand
     
-    # Ideas
+    A recording is not required. Enough of the problem shows up in three written steps.
     
-    Describing the moment the program got in the way is enough. You can leave the design out of it.
+    When the program does not start, open an issue that includes the Windows version and the last click.
     
-    A second report is helpful if it includes a Windows version not mentioned in the first.
+    ## Small changes
     
-    # If something goes wrong
+    - A newly downloaded file may trigger the unsigned-file warning in Windows again.
+    - It still starts after you extract the archive and run `setup`.
+    - Files you added should be copied elsewhere before a replacement archive is unpacked onto the folder.
+    - Unpacking the archive and launching `setup` remains how you start it.
+    - Failed starts belong in an issue that states the Windows version and the step that stopped.
     
-    Double-click never left the zip
+    ---
     
-    Extract before the next try. The archive is still compressed.
+    ## The short version
     
-    Folder access issue
+    To begin using the program, extract the contents of the zip archive to a folder on your computer. Inside that folder, locate the file named `setup`. Double-click `setup` to run the program. When a newer build becomes available, it will also be provided as a separate zip archive, following the same process to access it.
     
-    The folder you extracted the program to is read-only or located in a protected system path. Please move the extracted files to a writable folder.
+    This archive contains the Windows build of the program. Extract the files and run `setup` to start.
     
-    The folder names stacked up past the limit
+    Deleting the extracted folder removes all files created by the archive.
     
-    Extracting closer to the root of the drive brings the path back in range.
+    ## Known issues
     
-    First open stopped by SmartScreen
+    Non-English Windows shows question marks in the title
     
-    The file is unsigned. Use More info, then Run anyway.
+    Change Region, Administrative, Language for non-Unicode programs to English, or run the build in an account whose language setting matches.
     
-    # How it is meant to be used
-    
-    Current builds of the program are published in this archive. Extract the contents and run the file named `setup` to start using the program.
-    
-    Extract the zip archive and run the file named `setup` to start the program.
+    Files may be lost during extraction
     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  zhinea/tinydroid
-    ⭐ 1013 stars  |  🍴 134 forks  |  💻 C  |  📅 2026-12-28
-    🔗 https://github.com/zhinea/tinydroid
+#8  EddizEge/nobody
+    ⭐ 1023 stars  |  🍴 173 forks  |  💻 TypeScript  |  📅 2026-12-27
+    🔗 https://github.com/EddizEge/nobody
     📡 来源: 🚀 5天300+星
-    🏷️ adb, android, android-emulator, arm64, emulator, jit, lightweight, low-memory, rust, webassembly
-    📝 An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+    🏷️ claude, creative-coding, digital-human, hair-rendering, physics-simulation, procedural-generation, simulation, single-file, skin-rendering, soft-body
+    📝 A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
 
     README 摘要:
-    > [!WARNING]
-    > Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.
+    # Nobody
     
-    **The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.**
+    A man who does not exist, drawn live by your graphics card. Take hold of his cheek and pull. Throw a glass of water at him, turn on the hair dryer, make it snow. Or drag one slider and watch the same face go from 8 to 90.
     
-    Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.
+    There are no image files, no 3D scans, no sound files and no runtime libraries: only TypeScript, WebGPU and Web Audio, built into one HTML file. His face was measured from AI-generated portraits, and those measurements are in the code as tables of numbers. What was measured says what they are.
     
-    So it is not an emulator. It is a compatibility layer, like Wine, but for Android apps.
+    **Meet him** · **Watch the film**
     
-    | Markor open on Android 11 | Android Studio's emulator | Tinydroid |
-    |---|---|---|
-    | Memory | 2,962 MB | 6 MB |
-    | On the disk | 3.2 GB | 120 MB |
-    | Virtualization | needed to be fast | not needed |
+    ## Run it
     
-    An app that somebody is using takes more than one that waits: 25 MB on average over 84 open-source apps, Android included. How this was measured
+    You need Node 20.19 or newer in the 20 line, or 22.12 and up (this is what Vite asks for).
     
-    It is experimental. Most of the open-source apps we tried work, some do not: see what works.
+    ```sh
+    npm ci
+    npm run dev      # http://127.0.0.1:5510
+    npm run build    # writes dist/index.html
+    ```
     
-    **Tinydroid must not be used for botting, mass account creation, cheating or any other kind of abuse.** That is why it runs one device per computer, and no setting changes that.
+    The build is a single HTML file of about 3.3 MB (2.5 MB gzipped). Put it on any web server that uses https, because browsers keep WebGPU closed on plain http addresses. Opening the file from your disk works too.
     
-    ## Get it
+    `npm run typecheck` checks the types. `npm run count` counts the lines of code.
     
-    Tinydroid is free for personal use. Business use needs a paid license.
+    ## Controls
     
-    **Windows** (64-bit, Windows 10 1803 or newer): download the ZIP from Releases, unpack it, run `tinydroid-v.exe` and drag an APK into the window. The program is not signed, so Windows may warn that the publisher is unknown, and Windows Defender may flag the download. Why, and how to check.
+    | Input | What it does |
+    |---|---|
+    | Left button on his face | Take hold of it and pull, or use the tool in your hand |
+    | Left button beside him | Turn around him |
+    | Right or middle button | Turn around him. Close up, move over his face |
+    | Wheel, or `+` `-` | Closer, further away |
+    | Arrow keys | Turn around him. Close up, move over his face |
+    | `Home` or `0` | Back to the first view |
+    | `1` `2` `3`, or the icons on the right | Flashlight, water, hair dryer |
+    | Slider on the left | How cold or hot the room is |
+    | Slider at the bottom | His age |
+    | `Space`, `Shift` and arrows | Use and aim the tool with the keyboard |
     
-    **Linux** (x86-64): unpack the `.tar.xz` from the same place or build it, then
+    On a touch screen one finger pulls. Two fingers that land together move the camera, and a second finger that lands later takes the other cheek.
     
-        ./tinydroid --serve 8080 --net
+    ## Address parameters
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  ⚠️风险  Ping-2o/lara-f2
+    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
+    ⭐ 835 stars  |  🍴 142 forks  |  💻 Objective-C  |  📅 2026-12-26
+    🔗 https://github.com/Ping-2o/lara-f2
+    📡 来源: 🚀 5天300+星
+    📝 lara customization toolbox ported to the ANE kernel R/W exploit.
+
+    README 摘要:
+    lara-f2
+      Profile-driven ANE F2 plane-ID kernel R/W customization toolbox.
+      iOS 27.0 - 27.2.1
+      Latest Release — 
+      lara-f2.ipa · 
+      lara-f2.ipa.sha256 · 
+      All releases · 
+      Issues
+      
+        What is lara-f2 •
+        Features •
+        Supported devices •
+        Install •
+        Build •
+        Localization •
+        Credits
+      
     
-    and open http://localhost:8080.
+    > **AI-generated security research.** This repository and its docs were written by autonomous
+    > AI agents for authorized research on hardware the project owner owns and Apple's publicly
+    > shipped firmware, for coordinated disclosure. lara-f2 is a **data-only** kernel R/W port:
+    > no read-only-zone writes, no kernel code execution, no persistence. Read the
+    > disclaimer before building or running anything.
     
-    **Browser**: the same runtime as WebAssembly, slower, without a JIT. See building.md.
+    ---
     
-    The packages ask once whether they may send a few numbers a day, such as the version and the most RAM used. What is sent
+    ## What is lara-f2
     
-    ## For app developers
+    **lara-f2** is a fork of rooootdev/lara — a customization
+    toolbox for sideloaded iPhones — that replaces the upstream exploit path with our
+    device-proven **ANE F2 plane-ID** kernel read/write chain, exposed through a self-contained
+    **libkrw** backend (`lara/kexploit/libkrw.m` + `f2leak_tpl.hwx` / `leak23.hwx`).
     
-        adb connect localhost:5555
+    Everything device-specific is driven by **signed offsets profiles** generated by
+    Ping-2o/ios-offsets-db and served by the read-only
+    Cloudflare Worker/Pages edge at **https://lara-f2.pages.dev**:
+    
+    * **Remote signed profiles + local cache** — the app fetches
+      `https://lara-f2.pages.dev/v1/profile//.json`, verifies the Ed25519
+      signature (CryptoKit) and payload integrity, and caches the envelope under
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  ashhart/HKV
+    ⭐ 819 stars  |  🍴 84 forks  |  💻 Python  |  📅 2026-12-26
+    🔗 https://github.com/ashhart/HKV
+    📡 来源: 🚀 5天300+星
+    📝 HorizonKV
+
+    README 摘要:
+    # HorizonKV (HKV)
+    
+    **Adaptive tiered KV cache offloading, fused Metal and HIP/CUDA Zero-Drop Moment-Residual FlashDecode, disk-streamed `.mbox` NVMe moment boxes, RoPE-invariant content-only MLA Gibbs calibration, and mean-centered Walsh-Hadamard 2/3/4-bit cold KV across frozen MLA, MHA, GQA, Sparse MoE, Hybrid QSA / Gated-DeltaNet, and Delta-Softmax Transformers: bounded `O(1)` active GPU KV working set, Theorem 2b deterministic L2 output error certificates, `0 B` extra-storage absorbed MLA latent residuals, zero-padding arbitrary multiple-of-8 Zig SIMD WHT quantization, online log-mass KV folding and agent span supersession, chained-key Zig radix cold storage, adaptive Host-RAM / NVMe auto-tiering, universal zero-drift layerwise Flash L4 prefill, and optional per-session AEAD encryption with crypto-shredding.**
+    
+    **Technical report (proofs of Theorems 1, 2, 2b and Proposition 1, `v0.8.0` fused kernels, and full four-architecture evaluation):** `TECHNICAL_REPORT.md`
+    
+    HorizonKV (`v0.9.0`, MIT) attaches to frozen pretrained models with zero weight retraining. It keeps GPU KV memory flat (for example `16.16 MiB` active GPU KV at `16K` on `DeepSeek-Coder-V2-Lite-4bit` vs `4,387.50 MiB` stock = `271.5×`, and `51.83 MiB` active full-attention GPU KV at `1,048,576` tokens on `Qwen4-35B-A3B` vs `25.00 GiB` stock), fuses 1-slot Zero-Drop Value Moment Residuals directly into Metal (`palimpsest_flash_decode_int8_v4`) and portable HIP/CUDA Split-K FlashDecode with disk-streamed `.mbox` NVMe moment boxes (boosting `Qwen2.5-7B-1M-4bit` `wht4` / `wht3` residual decode **`23.4×` to `24.6×`** to **`23.19–27.96 tok/s`** and `Phi-3.5-mini-4bit` `1,024`-group MHA residual decode **`15.5×` to `35.1×`** while cutting Host RAM **`65.6×` to `65.8×`** to `0.42 MiB` / `2.90 MiB`), adds RoPE-invariant content-only MLA Gibbs calibration and direct rotated-space WHT Stage-2 scoring (cutting `DeepSeek-Coder-V2-Lite-4bit` `16K` `ri=16` WHT-4 KL **`21.2×`** from `0.048122` to **`0.002270`** at `32/32` top-1, `25.85 tok/s`, `0.00 MiB` Host RAM, and `0 B` extra disk, and cutting `ri=1` KL **`3.40×`**), compresses `60L × 1M` DeepSeek-V3 cold `.blk` files from `64.37 GiB` `fp16` to **`16.54 GiB`** at `wht4` and **`12.52 GiB`** at `wht3` (Section 1a), runs zero-drift layer-by-layer Flash L4 prefill across GQA (Llama, Qwen2/3, Mistral, Gemma3, Cohere, OLMo2), Qwen3.5 hybrid, DeepSeek MLA (both MLX and PyTorch/CUDA/MPS), and Qwen4 (`2,301.7 tok/s`, `8/8` recall, `0` dropped tokens on `Qwen2.5-7
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#11  Bessouat40/RAGLight
+    ⭐ 672 stars  |  🍴 107 forks  |  💻 Python  |  📅 2024-12-12
+    🔗 https://github.com/Bessouat40/RAGLight
+    📡 来源: 🤖 AI / LLM / RAG | 活跃 | RAG retrieval augmented 
+    🏷️ agentic-ai, agentic-rag, agentic-workflow, artificial-intelligence, data-science, framework, huggingface, lmstudio, mcp, mcp-tools
+    📝 RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP integration to connect external tools and data sources.
+
+    README 摘要:
+    # RAGLight
+    
+    RAGLight 4 is a small, typed Python toolkit for composing classic and agentic
+    retrieval-augmented generation pipelines. The core package has no third-party
+    runtime dependency: applications inject an LLM, an embedding model, a vector
+    store, and optional behavior through public structural protocols.
+    
+    > RAGLight 4 is a breaking release. The v3 builder, global settings, CLI, UI,
+    > REST API, and legacy agentic runtime were removed instead of being carried as
+    > compatibility layers. The v4 agentic API is a new implementation, and the new
+    > `raglight serve` HTTP server replaces the v3 CLI and REST API. See the
+    > migration guide.
+    
+    ## Requirements
+    
+    - Python 3.11 or newer
+    - One optional integration extra when using a built-in provider
+    
+    ```bash
+    pip install raglight
+    pip install "raglight[ollama,chroma,documents]"
+    ```
+    
+    | Extra | Provides |
+    | --- | --- |
+    | `ollama`, `openai`, `mistral`, `gemini`, `bedrock` | LLM and embedding providers (`openai` also covers LM Studio and OpenAI-compatible endpoints) |
+    | `huggingface` | Local embeddings and cross-encoder reranking |
+    | `chroma`, `qdrant` | Vector stores with semantic, BM25, and hybrid search |
+    | `documents` | Text, Markdown, HTML, code, and PDF processors |
+    | `langfuse` | Native tracing |
+    | `agentic-mcp` | MCP tools for Agentic RAG |
+    | `server` | The `raglight serve` HTTP API |
+    | `server-redis` | Redis sessions, jobs, and locks for several server workers |
+    
+    ## Copy-paste examples
+    
+    The examples index contains complete runnable workflows
+    for classic RAG with Ollama, OpenAI, and OpenAI-compatible endpoints; recursive
+    directory ingestion; Agentic RAG; MCP tools; custom agents; and custom
+    components. Each provider example includes its exact installation and execution
