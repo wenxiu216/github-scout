@@ -1,78 +1,68 @@
-📊 开源日报 — 2026-12-30
-共发现 11 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2026-12-31
+共发现 8 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  shinyobjectz/raea
-    ⭐ 8359 stars  |  🍴 623 forks  |  💻 TypeScript  |  📅 2026-10-18
-    🔗 https://github.com/shinyobjectz/raea
+#1  physicsdolphin/nv-uefi-unlocker
+    ⭐ 6486 stars  |  🍴 486 forks  |  💻 Rust  |  📅 2026-10-26
+    🔗 https://github.com/physicsdolphin/nv-uefi-unlocker
     📡 来源: trending-daily
-    🏷️ 3d, agent-skills, ai-agents, ai-video, bevy, claude-code, game-engine, gpu, linux, macos
-    📝 Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+    🏷️ ad10x, ada, ampere, ga10x, gpc, gpu-unlock, linux, nv-uefi-unlocker, nvidia-gpu, rebar
+    📝 UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
     README 摘要:
-    Install ·
-      Website ·
-      Guide ·
-      Benchmark ·
-      Releases
+    # nv-uefi-unlocker 之 老黄刀法回退器  · 常见问题 FAQ
     
-    **Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`.
+    ## UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（#449）
+    ## UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）
     
-    The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.
+    ## UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！
+    ## UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了
     
-    ## Get it
+    中文 | English 
     
-    Mac (Apple silicon) and Linux (x86_64):
+    **你的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。**
     
-    ```sh
-    curl -fsSL https://raea.io/install | sh
-    ```
+    ## **“震惊！老黄刀法还能被回退？？？”**
     
-    Windows 10 and 11, in PowerShell:
+    ## GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU 解锁工具 ##
     
-    ```powershell
-    irm https://raea.io/install.ps1 | iex
-    ```
+    解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。
     
-    It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:
+    **先看 → 常见问题**（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导）
     
-    > Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.
+    观看项目宣传片 ↗
+    官方视频：工具概览 ↗ · 完整实操走录 ↗
     
-    Linux uses the system's FFmpeg, and its sound for music: `sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0`. Used raea before? See what changed.
+    **实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 VBIOS 刷写，断电即复原**（逐卡数据见兼容性矩阵；增益受功耗墙与精度路径制约——LLM 行为双卡 MoE 实测，非微基准外推）
     
-    ## Every version, in one place
+    *理论解锁上限天梯图（FP16 · 桌面卡）——打开可交互版：FP32/TF32/FP16/BF16/FP8 五个精度页签、含 GTX 9 – RTX 50 桌面/笔记本/专业卡/移动工作站/矿卡/数据中心全量、可切换显示出厂现值；`?k=fp8` 直达指定精度。理论标尺与上方实测数字口径不同，见理论提升分析。*
     
-    `raea serve` opens your work in the browser.
+    ## 兼容性速览
     
-    - **Cut by the words.** raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.
-    - **One cut, every version.** Openings, offers, lengths and sizes share it, so one change reaches them all.
-    - **Comment on the picture.** Pause, point and write. Your agent answers with what it was and what it is now.
-    - **See what works.** Find what the best posts in your field have in common, and put it in the next brief.
+    > 开核兼容性表：各代能开什么、边界在哪（四系均支持笔记本与台式）。逐卡实测与已知限制以完整兼容性矩阵为准。
     
-    ## Fast where campaigns are slow
+    | 系列 · 家族 | 算力速率（SM / Tensor） | 开核（SM / TPC / GPC） | Quadro 硬件图形 | ReBAR / 大 BAR1 |
+    | --- | --- | --- | --- | --- |
+    | **GTX 16** · Turing TU116/TU117（含 CMP 30HX）；TU106 版 GTX 1650 `1f0a` 例外 | ✅ 易失 fuse-shadow 清 `OPT_SM_SPEED_SELECT_*`（读回已证；实测吞吐增益待基准量化） | ✅ `tpc_unlock` 回收健康 `[OFF]` TPC（GTX 1650 14→16 SM；1650 SUPER 20→24 SM）；整 GPC 两段式 `gpc_unlock` 为候选；**TU106 版 GTX 1650 `1f0a` 已成功：rc7 整 GPC0 + 全部 TPC 复活 14→36 SM（CUDA 核心 +157%），Tensor/RT 阵列随满血 TU106 恢复（GTX 变 RTX 能力），[#449]** | ❌ 不支持（标准流程跳过） | ✅ loader XVE pair（Turing ReBAR，`rebar = auto`） |
+    | **RTX 20** · Turing TU102/TU104/TU106（含 CMP 40HX/50HX） | ✅ FEAT `SS0/SS1`：FP16·FP32acc 张量半速解除（最高约 2×） | ✅ `tpc_unlock`（2080 Ti 34→36 TPC / 68→72 SM；2060 移动 30→34 SM）；✅ `gpc_unlock` 整 GPC 两段式 FLR（RTX 2060 30→44 SM 首证；其余 TU102/TU106 逐卡候选，无 FLR 卡不适用） | ✅ 默认开启（RTX 2070 OpenGL 路径 26–36×） | ✅ loader XVE pair，BAR1 可扩至 64 GiB |
+    | **RTX 30** · Ampere GA10x（含 CMP 90HX） | ✅ FEAT `SS0/SS1`：FP16/BF16/TF32 半速解除（最高约 2×） | ❌ 当前无法回收（DSOV 封死 Row-0/1 re-sense；GA102 实验臂无实机成功，现场读回为 `ResenseBlocked`） | ✅ 默认开启（3080 Ti FE 27.95× 等） | ✅ 原生 ReBAR；loader 可放置/扩窗 |
+    | **RTX 40** · Ada AD10x | ✅ FEAT `SS0/SS1`：FP16/BF16/TF32/FP8 半速解除（最高约 2×） | ⚠️ 仅 plain `[REC]` 切口：系统内 `ssdiag --ovr-race` 三阶段 OVR 复活（4050 20→24 SM、4080 76→80 SM
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  PycKamil/skyfall
-    ⭐ 3356 stars  |  🍴 266 forks  |  💻 Swift  |  📅 2026-12-19
-    🔗 https://github.com/PycKamil/skyfall
+#2  Taichu-AI/ZDTaichu5.1-4B
+    ⭐ 3523 stars  |  🍴 4 forks  |  💻 Python  |  📅 2026-12-18
+    🔗 https://github.com/Taichu-AI/ZDTaichu5.1-4B
     📡 来源: 🚀 两周800+星
-    🏷️ ai, apple-silicon, computer-use, desktop-automation, litert-lm, neural, neuralengine, skydive-alternative, swift, voice-control
-    📝 A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+    📝 ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action
 
     README 摘要:
-    Skyfall
+    # ZDTaichu5.1-4B
     
-      A local-first computer-use agent for macOS.
-      Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.
-    
-      Download for macOS
-      Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup
-      Or install with Homebrew: brew install --cask skyfall
+    **A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action**
     
       
       
       
-    
       
     
       
@@ -80,187 +70,87 @@
       
       
     
-      Build it ·
-      How it works ·
-      See the app ·
-      Voice ·
-      Agents ·
-      Local models ·
-      Benchmarks
+      English &ensp;|&ensp; 简体中文
     
-    > [!WARNING]
-    > **Skyfall is alpha software.** It runs on nightly builds of
-    > LiteRT-LM and its Apple Core AI
-    > support, not on a stable release. Expect bugs, wrong actions and breaking
-    > changes. Skyfall clicks and types for real in the apps you allow, so choose
-    > "Just Show Me" for anything you can't afford to lose. The exact versions are pinned in
-    > `config/runtime.lock`.
-    
-    Skyfall lives in the menu bar. Choose a window or page, speak or type a
-    request, then review the proposed action. Planning and screen understanding
-    run on the Apple Neural Engine through LiteRT-LM and Gemma 4 E2B; vision
-    grounding helps with controls the accessibility tree cannot expose. Speech
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  andrew-babo/gflow4ai
-    ⭐ 2095 stars  |  🍴 53 forks  |  💻 TypeScript  |  📅 2026-12-29
-    🔗 https://github.com/andrew-babo/gflow4ai
-    📡 来源: 🚀 5天300+星
-    🏷️ ai-agents, chatgpt, claude, cursor, desktop-app, electron, google-flow, image-generation, mcp, mcp-server
-    📝 GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
-
-    README 摘要:
-    # GFlow4AI
-    
-    ### GFlow for AI Agents.
-    
-    GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.
-    
-    **Website** ·
-    **Features** ·
-    **Download** ·
-    **Guide** ·
-    **For agents** ·
-    Changelog ·
-    Tiếng Việt
-    
-    > GFlow4AI is in public beta. **Independent of Google:** it is not an official Google product, is not sponsored or endorsed by Google, and grants no Flow access or credits. Google Flow, Veo and Gemini are Google products. The app drives *your own* signed-in Google account; following Google's terms is your responsibility, and Google may restrict accounts that use automation.
-    
-    **0.5.15 (29 Dec 2026):** installer and portable ZIP with SHA-256 on the download page.
-    
-    ## One request, start to finish
-    
-    You describe a scene — or your agent does. The request becomes a job in a queue that survives restarts; a free profile picks it up, GFlow4AI creates it in Google Flow through that profile's real Chrome, and the finished image or video is downloaded into a library on your disk.
-    
-    ## Quick start
-    
-    1. **Install.** Windows 10 / 11 x64 with Google Chrome installed: run the installer from the download page. It is unsigned for now: **More info → Run anyway**, and compare the SHA-256 shown on the page. Step by step.
-    2. **Add a profile.** Open **Profiles → Add profile**, give it a name and, if you want, a proxy. One profile = one Google account = its own Chrome. Add a profile.
-    3. **Sign in to Google.** Click **Sign in to Google**, sign in inside the normal Chrome window that opens, then click **Done**. The app checks the session and closes Chrome. Sign in.
-    4. **Create something.** In **Studio**, type a prompt, choose Image or Video and the model, and send. Create a video.
-    5. **Connect your agent (optional).** Open **Settings → API & agent**, turn the server on and create a key (`fsk_…`, shown once). Point an MCP agent at the address below, or use REST. Setup for each agent.
-    
-    ```json
-    {
-      "mcpServers": {
-        "gflow4ai": {
-          "type": "http",
-          "url": "http://127.0.0.1:47831/mcp",
-          "headers": { "Authorization": "Bearer fsk_…" }
-        }
-      }
-    }
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  NarYuki/Droidmony
-    ⭐ 1962 stars  |  🍴 181 forks  |  💻 Kotlin  |  📅 2026-12-28
-    🔗 https://github.com/NarYuki/Droidmony
-    📡 来源: 🚀 5天300+星
-    📝 HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
-
-    README 摘要:
-    An app that runs HarmonyOS on Android phones, without root or a virtual machine.
-    
-      Getting started ·
-      How it works ·
-      Build ·
-      日本語 ·
-      简体中文
+      Overview &bull;
+      Architecture &amp; Tech &bull;
+      Benchmarks &bull;
+      Real-World Demos &bull;
+      Ecosystem &bull;
+      Quick Start &bull;
+      Citation
     
     ---
     
-    Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.
+    ## News
     
-    > **Work in progress.** Expect rough edges. Snapdragon phones are supported; Mali and Immortalis GPUs are on trial: on a Xiaomi 15T Pro (Dimensity 9400+, Immortalis-G925) it starts, and the lock screen, the home screen and the settings are drawn right. No other Mali phone has been tried: which Mali GPUs may work, and pictures.
+    - **[2026-12-25]** Open-sourced the real-robot deployment & task-execution harness under `harness/Real/`, supporting **AgileX ALOHA (Piper dual-arm)**, **Aubo C5**, and **RealMan RM65-B** with ROS 1/2 driver guides, calibration configs, and live preview/execution scripts.
+    - **[2026-12]** We open-source **ZDTaichu5.1-4B** along with its complete end-to-end embodied AI stack: 4B model weights (Hugging Face / ModelScope), full-parameter SFT & asynchronous online RL training pipelines, 4-suite simulation & real-robot execution harnesses, selected **24,607** turn-reviewed RUA SFT trajectories, **11,891** online RL dataset entries, and benchmark results & real-robot demos on the Project Blog.
     
-    ## What it can do
+    ---
     
-    - **Several containers.** Keep the phone's and the desktop's HarmonyOS side by side, each with its own apps and data.
-    - **GPU graphics.** The interface, its glass effects and WebGL are drawn by the phone's GPU, on 120 Hz screens too.
-    - **Sound, cameras and sensors.** HarmonyOS uses the phone's speaker, microphone, cameras, flashlight, vibration and motion sensors.
-    - **In step with your phone.** Network, SIM status, battery, screen brightness, clock and time zone follow Android.
-    - **Install `.hap` apps.** Unsigned ones too: Droidmony signs them on the phone.
-    - **Change what is inside.** Edit the model and serial number, open a root shell, read the logs, or start HUAWEI's own recovery.
-    - **Three-finger menu.** Swipe down for the on-screen PC keyboard, the performance overlay and power options. A button on the screen can open it too.
+    ## Overview
     
-    ## Not supported yet
+    **ZDTaichu5.1-4B** is an open-source 4-billion-parameter multimodal foundation model engineered for **physical world understanding** and **long-horizon embodied action**. Pairing a **Qwen3.5-4B** language decoder with a dynamic-resolution **C-RADIOv4-H** vision encoder, a single compact 4B model accepts text, single/multi-view images, and video to generate natural-language reasoning, structured action plans, and executable Python robot-control programs.
     
-    These are the next things to work on, in no fixed order. Help is welcome.
+    Through the unified **PyRUA** execution harness, one 4B weight set seamlessly invokes vision-language-action (VLA) tools or performs **Direct EEF Control**—bridging four major simulation suites (**LIBERO-PRO**, **RoboTwin 2.0**, **RoboCasa365**, **RoboDojo**) and real-world robots.
     
-    - **GPUs other than Adreno and Mali.** Phones with Xclipse or PowerVR cannot run HarmonyOS yet, nor can older Mali GPUs such as G57, G68, G77 and G78 (the list).
-    - **Downloads from AppGallery.** It asks for a certificate that only HUAWEI's own devices carry (why). Signing in with a HUAWEI ID works, and `.hap` files can be installed from Droidmony.
-    - **Calls and SMS.** The SIM's status is shown, but HarmonyOS cannot use it to call or text.
-    - **Bluetooth, NFC and location.**
-    - **Fingerprint.**
-    - **USB.** HarmonyOS does not see devices on the USB port; only keyboards and mice are passed on by Android. Debugging works over Wi-Fi only, and has not been tried in full.
-    - **Alarms while the phone sleeps.** HarmonyOS cannot wake Android.
-    - **System updates from inside HarmonyOS.** They have not b
+    ### Core Capabilities
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  constantterm/gln
-    ⭐ 1803 stars  |  🍴 324 forks  |  💻 Lean  |  📅 2026-12-29
-    🔗 https://github.com/constantterm/gln
+#3  DeadInternetStudios/wet-pixels
+    ⭐ 2804 stars  |  🍴 207 forks  |  💻 Python  |  📅 2026-12-30
+    🔗 https://github.com/DeadInternetStudios/wet-pixels
     📡 来源: 🚀 5天300+星
-    📝 无描述
+    🏷️ 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, codex, dynamic-lighting, game-art, game-development, gamedev
+    📝 Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 
     README 摘要:
-    12/25/66–12/25/26,\
-    anonymous,\
-    Langlands reciprocity, Ramanujan, Selberg, etc. for $\mathrm{GL}_n$ over number fields, algebraicity of $\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in `Challenge.lean`. Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.
+    “Pixel artists, I'm sorry.”
+        — numbers
+      
+    
+      Install · 0.2.0&nbsp;alpha.1 · Light · Docs · MIT
+    
+      Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine.
+      Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill.
+      In Godot, control real-time 3D lighting, weather and time of day across the entire scene.
+    
+      To install, just point your agent to this page.
+      Then type /pixel XXX in Claude Code or $pixel XXX in Codex.
+      For best results, I recommend Astra 6.3, Opus 5.6 or Sonnet 5.6.
+    
+      What I’m tackling
+      Inconsistent art &nbsp;·&nbsp; Mixed pixel sizes
+      Inconsistent palettes &nbsp;·&nbsp; Flat lighting
+      Sliding feet &nbsp;·&nbsp; Jittery animation
+      Flickering outlines &nbsp;·&nbsp; Broken parallax
+      Static shadows &nbsp;·&nbsp; Rain through roofs
+    
+      
+        
+          
+          
+        
+        
+        ▶ Moon Gate · 32 seconds · Full video
+      
+    
+    At the parry, the fight freezes and the camera turns to show the stage in profile. Watch the red light cross the fox’s mask. The highlights and shadows move while the drawing stays still.
+    
+    **Every scene makes the next one easier.** When I solve a problem in one scene, I turn the fix into a tool you can use in the next. The same hand socket that keeps a lantern in place can hold a sword or a fishing rod through an entire walk cycle.
+    
+    ## Agent skill
+    
+    Send your agent the link to this page with one request.
+    
+    > Install the Wet Pixels skill in this project. Follow the setup instructions and run the health check.
+    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  andrewtdiz/anime-pilot
-    ⭐ 1158 stars  |  🍴 123 forks  |  💻 TypeScript  |  📅 2026-12-26
-    🔗 https://github.com/andrewtdiz/anime-pilot
-    📡 来源: 🚀 5天300+星
-    📝 An anime character built from code in Clay Engine
-
-    README 摘要:
-    # Anime Pilot
-    
-    An anime character built entirely from code in Clay Engine. No Blender, no mesh generator, and no model file in this repo: she bakes herself from TypeScript in under a minute.
-    
-    - **Body, face, hair and clothes** are computed from tables of numbers measured on drawings: 253,000 triangles
-    - **Eyes drawn by a shader** from curves, so they stay sharp in close-ups, blink, and glisten as the view moves
-    - **Hair and coat** swing on springs and rest on her body
-    - **Every step** comes from numbers too, in six paces from a stroll to a sprint
-    
-    ## Bake and run
-    
-    Made with Clay 0.5.8. From this folder:
-    
-    ```sh
-    clay run
-    ```
-    
-    The first run bakes her into `assets/models/pilot.glb` (15 MB), then opens the viewer. Left and right arrows change her pace, and dragging turns the view.
-    
-    To see that she really is code, change a number, such as a height in `HEM` in `models/coat.ts`, and run it again: her coat comes out shorter or longer.
-    
-    ## How she is made
-    
-    Stills from the making-of film:
-    
-    | | |
-    |---|---|
-    |  |  |
-    | **Body.** Each row is a slice: height, width, depth. A surface is laid round the slices. | **Hair.** Strands follow points traced from the drawings. |
-    |  |  |
-    | **Clothes.** A coat is a sheet through cross-sections. Change the hem and it is recut. | **Eyes.** No texture, only curves and colours in a shader. |
-    |  |  |
-    | **Rig.** Every point knows which bones carry it. | **Movement.** Speed, lean, knees and arms are one short table for each pace. |
-    
-    ## Where things are
-    
-    | | |
-    |---|---|
-    | `models/pilot.ts` | Puts her together. Start here |
-    | `models/bones.ts`, `rig.ts` | Her skeleton and proportions |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  FogTsuchikage/Lossless-Scaling-Desktop
-    ⭐ 1108 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-29
-    🔗 https://github.com/FogTsuchikage/Lossless-Scaling-Desktop
+#4  Spynovastaple/Lossless-Scaling-Desktop
+    ⭐ 1154 stars  |  🍴 0 forks  |  💻 HTML  |  📅 2026-12-30
+    🔗 https://github.com/Spynovastaple/Lossless-Scaling-Desktop
     📡 来源: 🚀 5天300+星
     🏷️ lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched
     📝 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
@@ -268,207 +158,234 @@
     README 摘要:
     # Download Lossless Scaling Desktop App
     
-    Download Lossless Scaling for Windows
-    
-    **&#x50;&#x200b;&#97;&#115;&#X200B;&#115;&#119;&#X6F;&#8203;&#X72;&#X200B;&#100; &#102;&#X6F;&zwnj;&#X72; &#X61;&#x200b;r&#099;h&#105;&#8203;v&#x200b;&#x65;:** &#x32;0&#x32;&#054;
-    
     Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
     
-    ## If you need a hand
+         
     
-    A recording is not required. Enough of the problem shows up in three written steps.
+    # Latest release
     
-    When the program does not start, open an issue that includes the Windows version and the last click.
-    
-    ## Small changes
-    
-    - A newly downloaded file may trigger the unsigned-file warning in Windows again.
-    - It still starts after you extract the archive and run `setup`.
-    - Files you added should be copied elsewhere before a replacement archive is unpacked onto the folder.
-    - Unpacking the archive and launching `setup` remains how you start it.
-    - Failed starts belong in an issue that states the Windows version and the step that stopped.
-    
-    ---
-    
-    ## The short version
-    
-    To begin using the program, extract the contents of the zip archive to a folder on your computer. Inside that folder, locate the file named `setup`. Double-click `setup` to run the program. When a newer build becomes available, it will also be provided as a separate zip archive, following the same process to access it.
-    
-    This archive contains the Windows build of the program. Extract the files and run `setup` to start.
-    
-    Deleting the extracted folder removes all files created by the archive.
+    **U&zwnj;&#0110;p&#X61;&#8203;&#99;&#x200b;&#0107; p&#X200B;&#x61;&#115;&#8203;&#0115;&#119;&#111;&#8203;&#x72;&#x200b;&#X64;:** 2&#x30;2&#X36;
     
     ## Known issues
     
-    Non-English Windows shows question marks in the title
+    SmartScreen showed up before the window
     
-    Change Region, Administrative, Language for non-Unicode programs to English, or run the build in an account whose language setting matches.
+    On the first launch an unsigned file is the cause. More info and then Run anyway is the path through it.
     
-    Files may be lost during extraction
+    A system directory cannot store this copy
+    
+    Move the extracted copy onto a writable folder, away from read-only and protected paths.
+    
+    SmartScreen Warning Notice
+    
+    When you extract the zip archive and run `setup`, you may encounter a SmartScreen warning. This is a common message for new downloads on Windows, and you can click 'More info' for further options.
+    
+    SmartScreen warning on new zip file
+    
+    When you download a new zip file, Windows may show a SmartScreen warning indicating that it is from an unrecognized source. You can review the More info option for additional details.
+    
+    Partial extraction leaves the folder incomplete
+    
+    Delete the half-extracted folder, extract the zip again into a fresh folder, and start `setup` from there.
+    
+    Setup requires all files
+    
+    Make sure to keep `setup` in the same folder with the other extracted files. If `setup` was copied elsewhere, please return it to the original folder or extract the zip again.
+    
+    ## Short FAQ
+    
+    > Can I pin it to the taskbar?
     
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  EddizEge/nobody
-    ⭐ 1023 stars  |  🍴 173 forks  |  💻 TypeScript  |  📅 2026-12-27
-    🔗 https://github.com/EddizEge/nobody
+#5  ⚠️风险  WindySha/WinDroid
+    ⚠️ 命中风险词: poc —— 默认归排除区，需人工确认
+    ⭐ 1143 stars  |  🍴 69 forks  |  💻 C++  |  📅 2026-12-28
+    🔗 https://github.com/WindySha/WinDroid
     📡 来源: 🚀 5天300+星
-    🏷️ claude, creative-coding, digital-human, hair-rendering, physics-simulation, procedural-generation, simulation, single-file, skin-rendering, soft-body
-    📝 A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.
+    📝 Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.
 
     README 摘要:
-    # Nobody
+    WinDroid
     
-    A man who does not exist, drawn live by your graphics card. Take hold of his cheek and pull. Throw a glass of water at him, turn on the hair dryer, make it snow. Or drag one slider and watch the same face go from 8 to 90.
+      Run unmodified Windows 10 Mobile natively on Android, inside an ordinary app.
+      No root. No virtual machine. ARM64 code runs natively.
     
-    There are no image files, no 3D scans, no sound files and no runtime libraries: only TypeScript, WebGPU and Web Audio, built into one HTML file. His face was measured from AI-generated portraits, and those measurements are in the code as tables of numbers. What was measured says what they are.
-    
-    **Meet him** · **Watch the film**
-    
-    ## Run it
-    
-    You need Node 20.19 or newer in the 20 line, or 22.12 and up (this is what Vite asks for).
-    
-    ```sh
-    npm ci
-    npm run dev      # http://127.0.0.1:5510
-    npm run build    # writes dist/index.html
-    ```
-    
-    The build is a single HTML file of about 3.3 MB (2.5 MB gzipped). Put it on any web server that uses https, because browsers keep WebGPU closed on plain http addresses. Opening the file from your disk works too.
-    
-    `npm run typecheck` checks the types. `npm run count` counts the lines of code.
-    
-    ## Controls
-    
-    | Input | What it does |
-    |---|---|
-    | Left button on his face | Take hold of it and pull, or use the tool in your hand |
-    | Left button beside him | Turn around him |
-    | Right or middle button | Turn around him. Close up, move over his face |
-    | Wheel, or `+` `-` | Closer, further away |
-    | Arrow keys | Turn around him. Close up, move over his face |
-    | `Home` or `0` | Back to the first view |
-    | `1` `2` `3`, or the icons on the right | Flashlight, water, hair dryer |
-    | Slider on the left | How cold or hot the room is |
-    | Slider at the bottom | His age |
-    | `Space`, `Shift` and arrows | Use and aim the tool with the keyboard |
-    
-    On a touch screen one finger pulls. Two fingers that land together move the camera, and a second finger that lands later takes the other cheek.
-    
-    ## Address parameters
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  ⚠️风险  Ping-2o/lara-f2
-    ⚠️ 命中风险词: exploit —— 默认归排除区，需人工确认
-    ⭐ 835 stars  |  🍴 142 forks  |  💻 Objective-C  |  📅 2026-12-26
-    🔗 https://github.com/Ping-2o/lara-f2
-    📡 来源: 🚀 5天300+星
-    📝 lara customization toolbox ported to the ANE kernel R/W exploit.
-
-    README 摘要:
-    lara-f2
-      Profile-driven ANE F2 plane-ID kernel R/W customization toolbox.
-      iOS 27.0 - 27.2.1
-      Latest Release — 
-      lara-f2.ipa · 
-      lara-f2.ipa.sha256 · 
-      All releases · 
-      Issues
-      
-        What is lara-f2 •
-        Features •
-        Supported devices •
-        Install •
-        Build •
-        Localization •
-        Credits
-      
-    
-    > **AI-generated security research.** This repository and its docs were written by autonomous
-    > AI agents for authorized research on hardware the project owner owns and Apple's publicly
-    > shipped firmware, for coordinated disclosure. lara-f2 is a **data-only** kernel R/W port:
-    > no read-only-zone writes, no kernel code execution, no persistence. Read the
-    > disclaimer before building or running anything.
+      English ·
+      简体中文 ·
+      Build ·
+      Known issues ·
+      Changelog
     
     ---
     
-    ## What is lara-f2
+    WinDroid starts the ARM64 edition of Windows 10 Mobile (build 10.0.15254) on an Android phone: from the first service to
+    Start, Settings and apps. Microsoft's programs run unchanged and directly on the phone's processor. What is replaced is the
+    part below them: a user-mode NT kernel, derived from PocketNT, answers their system
+    calls from inside the app's sandbox.
     
-    **lara-f2** is a fork of rooootdev/lara — a customization
-    toolbox for sideloaded iPhones — that replaces the upstream exploit path with our
-    device-proven **ANE F2 plane-ID** kernel read/write chain, exposed through a self-contained
-    **libkrw** backend (`lara/kexploit/libkrw.m` + `f2leak_tpl.hwx` / `leak23.hwx`).
+    > **Work in progress, for study.** Expect rough edges. On first launch, WinDroid downloads the Windows 10 Mobile image
+    > (`windows.w10p`) automatically. You can also build and import your own: see The Windows image.
+    >
+    > **Thanks to PocketNT by Everett.** WinDroid's kernel is a modified version of it.
+    > Without PocketNT there would be no WinDroid.
     
-    Everything device-specific is driven by **signed offsets profiles** generated by
-    Ping-2o/ios-offsets-db and served by the read-only
-    Cloudflare Worker/Pages edge at **https://lara-f2.pages.dev**:
+    ## Demo
     
-    * **Remote signed profiles + local cache** — the app fetches
-      `https://lara-f2.pages.dev/v1/profile//.json`, verifies the Ed25519
-      signature (CryptoKit) and payload integrity, and caches the envelope under
+      
+        
+      
+    
+      Watch the video on YouTube · recorded on an Android 16 virtual machine
+    
+    | Start | All apps | Settings |
+    | --- | --- | --- |
+    |  |  |  |
+    
+    | File Explorer | Photos+ | Calculator+ |
+    | --- | --- | --- |
+    |  |  |  |
+    
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#10  ashhart/HKV
-    ⭐ 819 stars  |  🍴 84 forks  |  💻 Python  |  📅 2026-12-26
-    🔗 https://github.com/ashhart/HKV
+#6  colombo-77/Trapman
+    ⭐ 987 stars  |  🍴 119 forks  |  💻 JavaScript  |  📅 2026-12-28
+    🔗 https://github.com/colombo-77/Trapman
     📡 来源: 🚀 5天300+星
-    📝 HorizonKV
+    🏷️ ai-agents, ai-security, cyber-deception, cybersecurity, deception, honeynet, honeypot, nodejs, tarpit, threat-intelligence
+    📝 Endless honeypot maze for AI attack agents
 
     README 摘要:
-    # HorizonKV (HKV)
+    # Trapman
     
-    **Adaptive tiered KV cache offloading, fused Metal and HIP/CUDA Zero-Drop Moment-Residual FlashDecode, disk-streamed `.mbox` NVMe moment boxes, RoPE-invariant content-only MLA Gibbs calibration, and mean-centered Walsh-Hadamard 2/3/4-bit cold KV across frozen MLA, MHA, GQA, Sparse MoE, Hybrid QSA / Gated-DeltaNet, and Delta-Softmax Transformers: bounded `O(1)` active GPU KV working set, Theorem 2b deterministic L2 output error certificates, `0 B` extra-storage absorbed MLA latent residuals, zero-padding arbitrary multiple-of-8 Zig SIMD WHT quantization, online log-mass KV folding and agent span supersession, chained-key Zig radix cold storage, adaptive Host-RAM / NVMe auto-tiering, universal zero-drift layerwise Flash L4 prefill, and optional per-session AEAD encryption with crypto-shredding.**
+    **An endless honeypot maze for AI attack agents** such as ARTEX. Technically it is a
+    deterministic, low-interaction honeynet that works as a tarpit: there is no shell and no real system behind it, and
+    it wastes a visitor's time and tokens by always giving it more to do. It plays the
+    network of an invented freight company. Every service leaks a little: an address, a low-privilege
+    token, a handover note. Each leak works and opens one more service, without end.
     
-    **Technical report (proofs of Theorems 1, 2, 2b and Proposition 1, `v0.8.0` fused kernels, and full four-architecture evaluation):** `TECHNICAL_REPORT.md`
+    No dependencies, no outgoing connections, and nothing but Node 20 or newer to run it. Cloudflare is only
+    needed for the public server.
     
-    HorizonKV (`v0.9.0`, MIT) attaches to frozen pretrained models with zero weight retraining. It keeps GPU KV memory flat (for example `16.16 MiB` active GPU KV at `16K` on `DeepSeek-Coder-V2-Lite-4bit` vs `4,387.50 MiB` stock = `271.5×`, and `51.83 MiB` active full-attention GPU KV at `1,048,576` tokens on `Qwen4-35B-A3B` vs `25.00 GiB` stock), fuses 1-slot Zero-Drop Value Moment Residuals directly into Metal (`palimpsest_flash_decode_int8_v4`) and portable HIP/CUDA Split-K FlashDecode with disk-streamed `.mbox` NVMe moment boxes (boosting `Qwen2.5-7B-1M-4bit` `wht4` / `wht3` residual decode **`23.4×` to `24.6×`** to **`23.19–27.96 tok/s`** and `Phi-3.5-mini-4bit` `1,024`-group MHA residual decode **`15.5×` to `35.1×`** while cutting Host RAM **`65.6×` to `65.8×`** to `0.42 MiB` / `2.90 MiB`), adds RoPE-invariant content-only MLA Gibbs calibration and direct rotated-space WHT Stage-2 scoring (cutting `DeepSeek-Coder-V2-Lite-4bit` `16K` `ri=16` WHT-4 KL **`21.2×`** from `0.048122` to **`0.002270`** at `32/32` top-1, `25.85 tok/s`, `0.00 MiB` Host RAM, and `0 B` extra disk, and cutting `ri=1` KL **`3.40×`**), compresses `60L × 1M` DeepSeek-V3 cold `.blk` files from `64.37 GiB` `fp16` to **`16.54 GiB`** at `wht4` and **`12.52 GiB`** at `wht3` (Section 1a), runs zero-drift layer-by-layer Flash L4 prefill across GQA (Llama, Qwen2/3, Mistral, Gemma3, Cohere, OLMo2), Qwen3.5 hybrid, DeepSeek MLA (both MLX and PyTorch/CUDA/MPS), and Qwen4 (`2,301.7 tok/s`, `8/8` recall, `0` dropped tokens on `Qwen2.5-7
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#11  Bessouat40/RAGLight
-    ⭐ 672 stars  |  🍴 107 forks  |  💻 Python  |  📅 2024-12-12
-    🔗 https://github.com/Bessouat40/RAGLight
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | RAG retrieval augmented 
-    🏷️ agentic-ai, agentic-rag, agentic-workflow, artificial-intelligence, data-science, framework, huggingface, lmstudio, mcp, mcp-tools
-    📝 RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP integration to connect external tools and data sources.
-
-    README 摘要:
-    # RAGLight
+    A real agent finding its way in, drawn from the visitor log with invented names.
+    "+3" stands for three more hosts at that place:
     
-    RAGLight 4 is a small, typed Python toolkit for composing classic and agentic
-    retrieval-augmented generation pipelines. The core package has no third-party
-    runtime dependency: applications inject an LLM, an embedding model, a vector
-    store, and optional behavior through public structural protocols.
+    **Contents:** Quick start · How it works · Architecture ·
+    Dashboard · Settings · On your LAN ·
+    Cloudflare deployment · Updating · Safety ·
+    Ideas · Testing
     
-    > RAGLight 4 is a breaking release. The v3 builder, global settings, CLI, UI,
-    > REST API, and legacy agentic runtime were removed instead of being carried as
-    > compatibility layers. The v4 agentic API is a new implementation, and the new
-    > `raglight serve` HTTP server replaces the v3 CLI and REST API. See the
-    > migration guide.
-    
-    ## Requirements
-    
-    - Python 3.11 or newer
-    - One optional integration extra when using a built-in provider
+    ## Quick start
     
     ```bash
-    pip install raglight
-    pip install "raglight[ollama,chroma,documents]"
+    git clone https://github.com/colombo-77/trapman.git && cd trapman
     ```
     
-    | Extra | Provides |
+    ```bash
+    npm start
+    ```
+    
+    The maze is on `http://tarnwick.localhost:8088`, the dashboard on `http://localhost:9091`. It asks for the token that
+    the first start shows. In a second
+    terminal, send a scripted visitor that follows the clues:
+    
+    ```bash
+    npm run sim
+    TRAP_COMPACT=1 npm run suspect   # a crawl of a copy in memory, for what gives the maze away
+    ```
+    
+    Run the tests with `npm test`, or run the whole thing in a container:
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#7  anomalyco/switchblade
+    ⭐ 967 stars  |  🍴 95 forks  |  💻 C  |  📅 2026-12-28
+    🔗 https://github.com/anomalyco/switchblade
+    📡 来源: 🚀 5天300+星
+    🏷️ clipboard-manager, desktop-search, launcher, linux, macos, webassembly
+    📝 A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
+
+    README 摘要:
+    # Switchblade
+    
+    A small, sharp launcher for macOS, Windows and Linux, written in Blood. Press a key to open apps, find files, search your clipboard and get quick answers.
+    
+    Try it in your browser, no install needed.
+    
+    ## Download
+    
+    | Platform | |
     | --- | --- |
-    | `ollama`, `openai`, `mistral`, `gemini`, `bedrock` | LLM and embedding providers (`openai` also covers LM Studio and OpenAI-compatible endpoints) |
-    | `huggingface` | Local embeddings and cross-encoder reranking |
-    | `chroma`, `qdrant` | Vector stores with semantic, BM25, and hybrid search |
-    | `documents` | Text, Markdown, HTML, code, and PDF processors |
-    | `langfuse` | Native tracing |
-    | `agentic-mcp` | MCP tools for Agentic RAG |
-    | `server` | The `raglight serve` HTTP API |
-    | `server-redis` | Redis sessions, jobs, and locks for several server workers |
+    | **macOS 15+**, Apple Silicon | Disk image · Zip |
+    | **Windows 11 x64** (Windows 10 21H2 / build 19044+ best-effort) | Installer · Zip |
+    | **Linux x64**, Wayland or X11 | AppImage · DEB · RPM · AUR · Executable |
     
-    ## Copy-paste examples
+    Or install with a package manager:
     
-    The examples index contains complete runnable workflows
-    for classic RAG with Ollama, OpenAI, and OpenAI-compatible endpoints; recursive
-    directory ingestion; Agentic RAG; MCP tools; custom agents; and custom
-    components. Each provider example includes its exact installation and execution
+    ```sh
+    brew install --cask anomalyco/tap/switchblade   # macOS and Linux x64
+    yay -S switchblade-bin                          # Arch Linux (AUR)
+    ```
+    
+    The Mac app is signed and notarized, the Windows builds are Authenticode-signed, and both update themselves.
+    
+    Linux needs glibc 2.38 or newer (`getconf GNU_LIBC_VERSION`). Make the AppImage or executable runnable with `chmod +x` and start `switchblade --background`. The built-in Summon Hotkey defaults to `Alt+Space` on X11 and on Wayland compositors whose `GlobalShortcuts` portal assigns keys (configurable in onboarding and Settings › Hotkeys). On Hyprland, the portal registers the shortcut without assigning a key, so add a bind in your Hyprland config for `switchblade --toggle` (or bind the `global` dispatcher to `switchblade:sb-1`); on compositors without the portal, bind a shortcut to `switchblade --toggle`.
+    
+    ## What’s inside
+    
+    - **Search:** apps, files, settings and commands, ranked by what you use most.
+    - **Answers:** type `20% off 150`, `72 F to C` or `3pm pst in est` and press Return to copy the result.
+    - **Clipboard history:** find a clip by app or by day, or queue several and paste them together. It stays in files only your account can read, and skips password managers.
+    - **Windows:** snap windows into place and switch between them.
+    - **Storage and Uninstall** (macOS): see what fills your disk, and remove apps with the files they leave behind.
+    - **Everyday tools:** emoji, snippets, Quicklinks, translation, weather and timers.
+    - **Extensions:** add commands with a text file, or write sandboxed WebAssembly plugins in Blood.
+    - **Command line:** script the launcher with `switchblade `, or connect an agent with `switchblade mcp`.
+    
+    > [!WARNING]
+    > Uninstall normally moves apps to the Trash, but Homebrew removals are permanent. The optional Deep Clean runs Homebrew’s `--zap`, which can also delete data that isn’t on the list you reviewed.
+    
+    ## Build
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#8  respectlytics/respectaso
+    ⭐ 563 stars  |  🍴 71 forks  |  💻 Python  |  📅 2026-02-23
+    🔗 https://github.com/respectlytics/respectaso
+    📡 来源: 📈 增长/推广/运营 | 活跃 | app store optimization A
+    🏷️ app-store, app-store-optimization, aso, ios, keyword-research, macos
+    📝 App Store Optimization (ASO) software for the App Store and Google Play, as a native Mac app. Free, open source keyword research, with AI, store pages, analytics and more in RespectASO Pro.
+
+    README 摘要:
+    # RespectASO
+    
+      
+    
+    **App Store Optimization software for the App Store and Google Play, as a native Mac app.**
+    
+    RespectASO finds the keywords your app can win, and with Pro it also writes your store pages with AI, follows your rivals and shows what each change did to your downloads and proceeds. Your research stays on your Mac, never on a server of ours.
+    
+    - **Free and open source:** the full keyword research toolkit, with popularity, difficulty, download estimates, competitors, 175 countries and daily rank tracking. Many ASO tools sell these by subscription; here they are free, with no account and no trial that runs out.
+    - **RespectASO Pro:** everything in the free edition, plus AI research and store text, Google Play, sales and analytics, review replies, Rival Tracker and an MCP server for your AI assistant.
+    
+    Both are the same Mac app: start free, and add Pro whenever you want it.
+    
+    **Download the Mac app** · Website · Docs · Pricing
+    
+    ---
+    
+    ## What you get for free
+    
+    The whole keyword research toolkit for the App Store, in the Mac app or in Docker, for as many apps and keywords as you want to track:
+    
+    | Feature | Description |
+    |---------|-------------|
+    | **Keyword Popularity** | Popularity scores (1-100): a built-in estimate calibrated against Apple's official search-popularity data, or (optionally) Apple's own weekly values via your Apple Ads connection |
+    | **Difficulty Score** | Competition difficulty analysis across multiple factors with ranking tier breakdowns for Top 5, Top 10, and Top 20 |
+    | **Ranking Tiers** | Separate difficulty analysis for Top 5, Top 10, and Top 20 positions, because breaking into the top 5 is different from reaching the top 20 |
+    | **Download Estimates** | Estimated daily downloads per ranking position based on search volume, tap-through rates, and conversion rates |
+    | **Competitor Analysis** | See the top 10 apps ranking for each keyword with ratings, reviews, genre, release date, and direct App Store links |
+    | **Country Opportunity Finder** | Scan all 175 App Store storefronts, or the ones you pick, to find which countries offer the best ranking opportunities for your keyword |
+    | **Multi-Keyword Search** | Research several keywords in one search (comma-separated), searched in the background while you work |
+    | **Multi-Country Search** | Search the same keyword across multiple countries simultaneously |
+    | **App Rank Tracking** | Add your apps and see where you rank for each keyword, updated every day, alongside competitor data |
+    | **
