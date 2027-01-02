@@ -1,388 +1,500 @@
-📊 开源日报 — 2027-01-01
-共发现 9 个新项目（已自动过滤历史记录）
+📊 开源日报 — 2027-01-02
+共发现 10 个新项目（已自动过滤历史记录）
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#1  OpenBMB/MiniCPM-o
-    ⭐ 28146 stars  |  🍴 2215 forks  |  💻 Python  |  📅 2024-01-29
-    🔗 https://github.com/OpenBMB/MiniCPM-o
+#1  DavidHDev/react-bits
+    ⭐ 56953 stars  |  🍴 2970 forks  |  💻 JavaScript  |  📅 2024-08-06
+    🔗 https://github.com/DavidHDev/react-bits
     📡 来源: trending-daily
-    🏷️ minicpm, minicpm-o, minicpm-v, multi-modal
-    📝 See, listen, and speak while thinking and acting.
+    🏷️ 3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components
+    📝 The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 
     README 摘要:
-    MiniCPM-o 5.5&ensp;&ensp;
-      &emsp;
-      MiniCPM-V 4.7&ensp;&ensp;
+    Animated React components for websites people remember.
+      220+ free animated components and backgrounds for React.Tune them yourself, or hand them to your agent.
+      
+        
+        
+      
+      
+        Documentation ·
+        Installation ·
+        MCP ·
+        Tools ·
+        Pro
+      
+      
     
-      Blog &ensp;·&ensp;
-      Try It Live &ensp;·&ensp;
-      API &ensp;·&ensp;
-      SKILL &ensp;·&ensp;
-      Desktop APP &ensp;|&ensp; 中文
+      
+        
+        
+        
+      
     
-    ## News
-    - **2026-12-29** 🔥🔥🔥 We open source **MiniCPM-o 5.5**. The blog, model weights, and deployment guides are now available! See released resources.
-    - **2026-12-23** 📢📢📢 We release **MiniCPM-o 5.5 API**, the world's first native full-duplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the **Official Platform** or follow the **API Guide** to integrate it into your application.
+    ## What's inside
     
-    ## MiniCPM-o 5.5
+    Every component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind.
     
-    MiniCPM-o 5.5 is the world's first **native full-duplex omni-modal agent model**. Built on a **35B-A3B MoE** architecture, it extends full-duplex interaction from conversation to autonomous action. It continuously processes live video and audio while speaking, reasoning, and calling tools.
+    | Category                                                   | Count | What you'll find                                                  |
+    | ---------------------------------------------------------- | ----: | ----------------------------------------------------------------- |
+    | Text Animations |    33 | Split text, typewriters, rotating words and scroll reveals        |
+    | Animations           |    39 | Cursor effects, hover interactions, borders and image effects     |
+    | Components           |    48 | Cards, navigation, carousels and galleries                        |
+    | Micro                     |    34 | Buttons, toggles, indicators and other small interface details    |
+    | Backgrounds         |    67 | Gradients, particles, grids and shader effects for whole sections |
     
-    ### Highlights
+    ## React Bits Pro
     
-    - **🛠️ Native full-duplex omni-modal tool calling:** With **OmniAgent-Flow**, MiniCPM-o 5.5 uses time-division multiplexing (TDM) to interleave live video, audio, speech, reasoning, and tool calls on one timeline. It **keeps watching and conversing while tools run**, adapting immediately to user barge-in or intent changes.
+    **The UI Library for Humans and AI Agents.** React Bits stays free. Pro adds animated React components, marketing blocks, app UI and full templates for Next.js and Astro. Its MCP server lets your coding agent find, preview and install components. The Agent Kit includes design skills, page prompts and recipes.
     
-    - **🏆 Open-source full-duplex omni-modal SOTA:** MiniCPM-o 5.5 achieves **SOTA among sub-100B omni-modal models**. It scores **76.6** on **Omni-StreamingEval**, **86.4** on **FDB v1.5**, and **60.0** on **FDB v3**, surpassing Doubao-Seed-Realtime-1.0 (61.5), GPT-Live-1 (80.1), and Gemini 4 Live (59.0). It also delivers the strongest sub-100B audio and omni-modal understanding while keeping general vision-language and reasoning capabilities intact.
-    
-    - **🧩 Customizable full-duplex interaction:** MiniCPM-o 5.5 natively supports **DuFlex**, enabling flexible customization of full-duplex interactions through **lightweight harness adjustments**. With simple configurations to multimodal context, prompts, and tools, the model adapts what it monitors, when it speaks or acts silently, and whether it outputs **speech or structured UI**.
-    
-    - **🖥️ Parallel foreground and background execution:** MiniCPM-o 5.5 acts as a real-time full-duplex front-end while **delegating computer use (CUA)** and long-horizon tasks to **background models and agents**. Through **CPM-o Desktop** and **AgentBus**, it coordinates background models and external agents (e.g., Codex, Claude Code) over shared memory to dispatch, update,
+      
+        
+        
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#2  hatchet-dev/hatchet
-    ⭐ 8851 stars  |  🍴 603 forks  |  💻 Go  |  📅 2023-12-15
-    🔗 https://github.com/hatchet-dev/hatchet
+#2  google/osv-scanner
+    ⭐ 12745 stars  |  🍴 984 forks  |  💻 Go  |  📅 2022-11-14
+    🔗 https://github.com/google/osv-scanner
     📡 来源: trending-daily
-    🏷️ concurrency, dag, distributed, distributed-systems, durable-execution, event-driven, fastapi, golang, nodejs, python
-    📝 🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+    🏷️ osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner
+    📝 Vulnerability scanner written in Go which uses the data provided by https://osv.dev
 
     README 摘要:
-    ### An orchestration engine for background tasks, AI agents, and durable workflows
+    ---
     
-       
+    Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies.
+    OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list of dependencies with the vulnerabilities that affect them.
     
-      
-        Hatchet Cloud
-        ·
-        Documentation
-        ·
-        Website
-        ·
-        Issues
-      
+    OSV-Scanner supports a wide range of project types, package managers and features, including but not limited to:
     
-    ### What is Hatchet?
+    - **Languages:** C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust.
+    - **Package Managers:** npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others.
+    - **Operating Systems:** Detects vulnerabilities in OS packages on Linux systems.
+    - **Containers:** Scans container images for vulnerabilities in their base images and included packages.
+    - **Guided Remediation:** Provides recommendations for package version upgrades based on criteria such as dependency depth, minimum severity, fix strategy, and return on investment.
     
-    Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through Hatchet Cloud or self-hosting. Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging.
+    OSV-Scanner uses the extensible OSV-Scalibr library under the hood to provide this functionality. If a language or package manager is not supported currently, please file a feature request.
     
-    ### Get started quickly
+    #### Underlying database
     
-    The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a fully-deployed Hatchet platform looks like.
+    The underlying database, OSV.dev has several benefits in comparison with closed source advisory databases and scanners:
     
-    To run Hatchet locally, the fastest path for setup is to install the Hatchet CLI (on MacOS, Linux or WSL) - note that this requires Docker installed locally to work:
+    - Covering most open source language and OS ecosystems (including Git), it’s comprehensive.
+    - Each advisory comes from an open and authoritative source (e.g. GitHub Security Advisories, RustSec Advisory Database, Ubuntu security notices)
+    - Anyone can suggest improvements to advisories, resulting in a very high quality database.
+    - The OSV format unambiguously stores information about affected versions in a machine-readable format that precisely maps onto a developer’s list of packages
     
-    ```sh
-    curl -fsSL https://install.hatchet.run/install.sh | bash
-    hatchet --version
-    hatchet server start
+    The above all results in accurate and actionable vulnerability notifications, which reduces the time needed to resolve them. Check out OSV.dev for more details!
+    
+    ## Basic installation
+    
+    We recommend downloading a prebuilt binary for your platform from the releases page.
+    Alternatively, install from source with cgo disabled to match our release builds:
+    
+    ```bash
+    CGO_ENABLED=0 go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest
     ```
     
-    To view full documentation for self-hosting and using cloud, have a look at the docs.
+    ## Key Features
     
-    ### When should I use Hatchet?
+    For more information, please read our detailed documentation to learn how to use OSV-Scanner. For detailed information about each feature, click their titles in this README.
     
-    You can use Hatchet for running background tasks, AI agents, or other types of long-running workflows. It is designed to be a feature-complete solution for systems where **correctness, reliability, horizontal scalability, and observability** are essential. From a technical perspective, it differs from other solutions in that it uses Postgres as a durability layer for both the task runtime and the observability system, making it particularly easy to self-host.
-    
-    For some end-to-end examples of workflows you can build with Hatchet, check out our cookbooks.
-    
-    ### Hatchet Features
-    
+    Please note: These are the instructions for the latest
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#3  ⚠️风险  LiteLoaderCC/LiteloaderCC
-    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
-    ⭐ 3571 stars  |  🍴 340 forks  |  💻 JavaScript  |  📅 2026-12-23
-    🔗 https://github.com/LiteLoaderCC/LiteloaderCC
-    📡 来源: 🚀 两周800+星
-    🏷️ anthropic, anthropic-claude, claude, claude-code, network, network-analysis, network-security, reverse-enginnering
-    📝 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+#3  t8y2/motty
+    ⭐ 7107 stars  |  🍴 643 forks  |  💻 Go  |  📅 2026-10-22
+    🔗 https://github.com/t8y2/motty
+    📡 来源: trending-daily
+    🏷️ ai-assistant, docker, golang, homelab, nas, native, port-forwarding, rdp, self-hosted, sftp
+    📝 SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 
     README 摘要:
-    LiteLoaderCC
+    English | 简体中文 | 日本語 | Русский
     
       
-    
-    简体中文 · English
-    
+        
+        
+        
+        
+        
       
     
       
+        
+        
+        
       
     
-    给 Claude Desktop 装上插件，Fuck Claude！
+      
+        
+      
+      A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal.
     
-    📢 本项目作者的推特（X）账号是 @SuperWJZ，不是 @WildVariable01，希望大家知道我才是作者。感谢所有帮忙传播和支持的朋友！(・ω・)ノ
+    Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards,
+    remote desktops and an AI assistant share one window, so a session does not
+    need a second app for files or a browser tab for a screen. A browser build also
+    runs from a Docker image, for a NAS, a headless server or any machine where you
+    would rather not install a desktop app.
     
-    > [!IMPORTANT]
-    > **WJZ_P：感谢大家的传播与支持！(・ω・)ノ**
-    >
-    > | 时间（UTC+8） | 发生了什么 |
-    > | --- | --- |
-    > | 12 月 27 日 约 02:00 | 我在 Linux Do 发帖公开 `umber-finch` 的完整拆解 |
-    > | 12 月 27 日 中午 | V2EX、B站 相继发布，大家开始扩散 |
-    > | 12 月 28 日 11:03 | 官方上传新版 **20.3155.2**，`umber-finch` **消失了** |
-    >
-    > **从发帖到模块消失，只过了约 33 小时。** 这到底是不是巧合呢？(¬‿¬)
-    >
-    > 现已确认：Claude 桌面端 **20.3155.2** 的 **Windows 和 macOS 版均已移除 `umber-finch` 设备检查模块**。官方安装包中不再包含 `umber-finch.bin`，`app.asar` 中的相关代码也已全部消失；Linux 版的 `app.asar` 中同样没有发现。
-    >
-    > **顺带说一下 Glistening Summit：** 针对最近外网热议的 `cai_glistening_summit`，我也拆了最新官方包。它确实出现在 `20.3155.2` 的随包网页代码里（`SendBrowserReport` 浏览器上报组件，随包副本中默认关闭），但在最新版 macOS `20.10192.0` / `20.10192.1` / `20.10767.0` 与 Windows `20.10192.0` / `20.10192.1` 的 `app.asar` / `ion-dist.asar` 中已经零命中。第三方 Sift 配置仍在。详见披露报告。
-    >
-    > **第三方 Sift 信标也还在，而且已经实机抓到。** 桌面端页面会从 `s-cdn.anthropic.com/js/s-122.js` 加载 Sift 脚本：登录页（`claude.ai/login`）先发一次 1×1 GIF 信标（实测 77 个参数，无 `ui`），登录后的新会话页再发一次（79 个参数，含明文账户 UUID `ui`）。两次都带着设备 UUID `uu`（来自 `__ssid` cookie）、会话哈希 `S`、`bk`，以及 `hc`/`fdm`（实测 14 线程 / 32 GB）、`sw`/`sh`（2560×1440）和 canvas/音频/WebGL/math/插件/MIME 指纹哈希；请求没有 `Cookie` 头，`uu` 直接拼在 URL 里。Anti Check 已加入「改写 Sift 浏览器上报」开关，可在信标发出前改写这些字段。抓包见脱敏记录，字段与脚本分析见披露报告。
-    >
-    > 不过还是要提醒大家：现在下掉了，不代表以后不会再加回来，也可能换一种形式出现，其他数据上报也仍需留意。后续版本我会继续关注。( •̀ω•́ )✧
-    >
-    > 所以，升级到 20.3155.2 之后，再为了应对 `umber-finch` 下载本插件，意义已经不大了。不过既然你都看到这里了，**点个 Star ⭐ 再走吧！**(๑•̀ㅂ•́)و✧
-    >
-    > **完整证据：20.3155.2 核验记录** · Claude 风控上报披露报告 · umber-finch 原始证据
+    The full documentation lives at ; this file covers
+    the project, the packages and how to build it.
     
-      为什么做这个 ·
-      隐私调查 ·
+    ## Sponsors
+    
+      
+        
+          
+        
+        
+          Infistar puts Claude, GPT, Gemini, Grok, DeepSeek and 200+ other models behind one key: official
+          channels and 100% official models, down to 0.1% of list price, with a thousand routes switched
+          automatically and the recommendation of 100+ top open-source projects. Motty users get ¥5 of credit
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#4  mino-minomushi/NatuPy
-    ⭐ 1830 stars  |  🍴 177 forks  |  💻 Python  |  📅 2026-12-29
-    🔗 https://github.com/mino-minomushi/NatuPy
+#4  tarpetos/mimvox
+    ⭐ 2969 stars  |  🍴 323 forks  |  💻 Rust  |  📅 2026-11-12
+    🔗 https://github.com/tarpetos/mimvox
+    📡 来源: 📖 阅读/内容平台 | 活跃 | audiobook text-to-speech
+    🏷️ audiobook, chatterbox, desktop, dots-tts, dubbing, multilingual, offline, omnivoice, qwen3-tts, rust
+    📝 Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. An optional cloud for long jobs.
+
+    README 摘要:
+    Mimvox
+      🇺🇸 English · 🇺🇦 Українська · 🇷🇺 Русский · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇮🇹 Italiano · 🇯🇵 日本語🇨🇳 简体中文 · 🇧🇷 Português · 🇰🇷 한국어 · 🇮🇳 हिन्दी · 🇹🇷 Türkçe · 🇵🇱 Polski · 🇮🇩 Bahasa Indonesia · 🇨🇿 Čeština
+      
+        
+        
+        
+        
+        
+        
+        
+        
+      
+      
+        
+        
+        
+      
+      Clone your own voice on your own computer, then type text in any of 70 languages and hear it in your voice.
+      Free for personal use · $29 + VAT once for paid work · no account, made on your own computer
+      If Mimvox is useful to you, a star on GitHub helps other people find it.
+    
+    Mimvox is a desktop app. You drop in recordings you already have, or read a short guided text into your microphone; the
+    app can train a voice model from that, and from then on you type any text in any of 70 languages and hear it spoken in
+    your own voice. Everything runs on your computer, and, with the commercial license, on your other computers if you add
+    them: your recordings, your voice models and the generated speech are uploaded nowhere else, unless you send a job to
+    the Mimvox cloud.
+    
+      
+    
+      
+        
+        
+        
+      
+      
+        In this video, we'll go through the whole app: setup, recording a voice, training, speaking, audiobooks, dubbing, and designing new voices.
+        This video is about earning money with Mimvox: a few ideas, and what the commercial license does for you.
+        This video shows what is new in 0.14: another voice in the middle of a sentence, a queue for all your work, several computers on one book, and numbers read correctly.
+      
+    
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#5  yasirnoori/unslop-dashboard
+    ⭐ 1448 stars  |  🍴 78 forks  |  💻 CSS  |  📅 2026-12-31
+    🔗 https://github.com/yasirnoori/unslop-dashboard
     📡 来源: 🚀 5天300+星
-    📝 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+    📝 A Claude skill that turns a vibecoded dashboard into one that looks designed.
 
     README 摘要:
-    # NatuPy
+    # Unslop Dashboard
     
-    **Natural Breast Motion Physics in Python**
+    A Claude skill that turns a vibecoded dashboard into one that looks designed.
     
-    The science of natural breast motion. NatuPy is a Python library that reproduces the natural breast motion of 3D avatars
-    with lightweight equations, based on finite-deformation finite element analysis (FEM).
+    I designed the Fintrack dashboard in Figma, then turned its rules into a skill: the spacing, colors, icons, type, cards and small charts. Give Claude your AI-made screen and it applies the same thinking to it.
     
-    Give it the motion of the thorax; it returns the displacement of 19 points on the breast surface. It replaces minutes of
-    FEM with about 1 ms per frame. For adult bodies only.
+    | Before | After |
+    |---|---|
+    |  |  |
     
-    日本語の説明 · 简体中文说明 · **How to use it** · Equations · **Paper (PDF)** (Japanese)
+    ## What it does
     
-    - Pure Python (3.9+), standard library only, no display needed
-    - 9 sizes from 100 mL to **984.55 mL per breast (the largest size)** x 4 conditions (`none`, `bra`, `sports`, `bikini`)
-    - `softness` and `damping` parameters for a stronger, longer sway
-    - Causal: one call per frame, so it can run during playback
+    It fixes one layer at a time, in this order:
     
-    > **Status: experimental (0.1.0).** The model was compared with FEM, **not with measurements on people**.
-    > Do not use it for medical decisions or to claim the performance of a garment.
+    1. **Space.** One scale, one idea per card.
+    2. **Color.** White surfaces, thin lines, one blue button. Color only where it means something.
+    3. **Icons.** One set, one stroke.
+    4. **Type.** Big numbers, quiet labels.
+    5. **Charts and details.** Small charts, drawn from your real data.
+    
+    It also lists your content first and checks it at the end, so names, numbers and dates stay the same.
     
     ## Install
     
+    **Claude Code**
+    
     ```bash
-    pip install git+https://github.com/mino-minomushi/NatuPy
+    git clone https://github.com/yasirnoori/unslop-dashboard.git
+    mkdir -p ~/.claude/skills
+    cp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/
     ```
     
-    To run the examples and the validation, clone the repository and run `pip install .` in it.
+    **Claude app:** zip the inner `unslop-dashboard` folder and upload it where you manage your skills.
     
-    ## Use
+    ## Use it
     
-    ```python
-    from natupy import SwayModel, drive_from_poses
+    Share your code, a screenshot or a Figma frame and say:
     
-    drives = drive_from_poses(positions, rotations, fps=60, loop=True)   # animated thorax
-    model = SwayModel(400, "sports", adult=True, side="L")
-    for d in drives:
-        moved = model.step(1 / 60, d, arm=0.0)      # metres, thorax frame
-        print(moved["N3"])                          # tip: (left, up, forward)
     ```
-    
+    Unslop this dashboard.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#5  anomalyco/bleed
-    ⭐ 1276 stars  |  🍴 73 forks  |  💻 None  |  📅 2026-12-29
-    🔗 https://github.com/anomalyco/bleed
+#6  34306/jinsb
+    ⭐ 1414 stars  |  🍴 146 forks  |  💻 Assembly  |  📅 2026-12-30
+    🔗 https://github.com/34306/jinsb
     📡 来源: 🚀 5天300+星
-    🏷️ blood, design-tool, graphics-editor, local-first, mcp, photo-editor, webassembly, webgpu
-    📝 A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+    📝 a random injection tool for sb and apps
 
     README 摘要:
-    # Bleed
+    # jinsb
     
-    **A design tool in your browser.**
-    Layout, photo editing, live shaders, and code share one canvas.
-    People and agents can work on the same file.
+    iOS 27.0 - 27.2.1, and the betas from 27.0 beta 3 to 27.2.
     
-    **Open the editor** &nbsp;·&nbsp; Website &nbsp;·&nbsp; Agent docs &nbsp;·&nbsp; Report an issue
+    **Does not work in LiveContainer** (it converts the app to arm64). Install the IPA directly, with a signing tool that keeps arm64e.
     
-    Bleed is free and needs no account. Your files stay on your computer, in browser storage, a folder, or a `.bleed` file. It is written in Blood (~88% of the repo, ~285k lines; compiled to WebAssembly for the web and native binaries for desktop).
+    ## Tweaks included
     
-    **Desktop (alpha).** Native builds for macOS (Apple silicon), Windows (x64), and Linux (x64), with the `bleed` command included. See Releases for signing and install notes.
-    
-    ## One canvas, four ways to work
-    
-      
-        
-          
-          Design
-          Auto layout and CSS Grid, components, variable modes, pen, bend, and knife tools, live booleans, and prototypes with Morph.
-        
-        
-          
-          Photo
-          Selections, masks, brushes, healing, liquify, 52 non-destructive adjustments and filters, 3D LUTs, and background removal that runs on your GPU.
-        
-      
-      
-        
-          
-          Shaders
-          14 built-in GPU fills for any shape, plus your own WGSL with its parameters as sliders.
-        
-        
-          
-          Code
-          Copy CSS, HTML, Tailwind, React, SwiftUI, Blood, or W3C DTCG tokens. Turn HTML, CSS, and Tailwind into editable layers.
-        
-      
-    
-    | | |
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#6  farrashaykar/not-just-x
-    ⭐ 1182 stars  |  🍴 199 forks  |  💻 JavaScript  |  📅 2026-12-28
-    🔗 https://github.com/farrashaykar/not-just-x
-    📡 来源: 🚀 5天300+星
-    🏷️ agent-skills, ai-writing, anti-slop, chinese, claude-code-plugin, claude-skills, code-quality, developer-tools, french, humanizer
-    📝 Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
-
-    README 摘要:
-    English &middot; Bahasa Indonesia &middot; Bahasa Melayu &middot; Español &middot; 日本語 &middot; 简体中文
-    
-    # not-just-x
-    
-    An anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin Chinese, with beta packs for Japanese, Korean and French.
-    
-    It finds the habits that make text sound machine-made, explains why, and rewrites them so they read like a careful person wrote them. Facts stay where they are. It works on prose, captions, product pages, career documents, papers, code comments and developer text, UI strings, documentation, prompts and data narratives. One skill folder, plain Markdown references, small Node scripts, zero dependencies.
-    
-    The name comes from the sentence every model loves: "It's not just X, it's Y."
-    
-    **You don't need a frontier model to avoid AI slop or write like a person.** The rules, checks and rewrite guidance live in plain files and small scripts, so they work alongside the model you already use.
-    
-    ## Proof at a glance
-    
-    | Signal | Result |
+    | tweak | what it does |
     |---|---|
-    | Tests and size | 413 tests, zero dependencies, CI on Linux and Windows (macOS manual workflow); 11 domains, 46 sub-mediums and 185 rules across English, Indonesian, Mandarin and beta Japanese, Korean and French |
-    | Facts and meaning | Kept 100% of listed facts in English and 100% in Indonesian in the official comparison; 0.0 added statements per text and 0.1 changed statements per text in both languages; units, time windows and leftover `[fill in: ...]` gaps are now checked too |
-    | Rule score | Held-out AUC 0.920 in Indonesian, 0.806 in English and 0.614 in Mandarin (beta corpus: HC3, Wikipedia, Wikinews and generated texts) |
-    | Trigger and behaviour | 20/20 trigger prompts on Claude Code and the default OpenCode model; 96% to 100% of behaviour checks in the recorded 61-case runs passed across both models |
-    | Peer and detector | Mean rank 3.5/7 in English (first of 7) and 4.3/9 in Indonesian (third of 9); on the 30 December 96-text set, texts above threshold fell from 50.0% to 8.3% on desklib, from 91.7% to 58.3% on tropa-mini and from 100.0% to 41.7% on vanguard, and stayed at 91.7% on greyscope (12 pairs each) |
-    | Test compute | CPU-only reruns on 2 cores (Intel Core i3-7020U, 8 GB RAM); GPU runs on NVIDIA T4 16 GB and NVIDIA RTX 3090 24 GB with a 96-vCPU host and 110 GB RAM |
+    | NetHUD | upload and download speed in the status bar |
+    | 2nd | date under the status bar clock |
+    | MilkyWay | apps in floating windows, opened by a long press in the app switcher |
+    | Atria | home screen layout; off by default |
+    | Dock5 | five icons in the dock; iPhone Duo only |
+    | DuoMirror | for the left hand: dock on the left edge, and Reachability; iPhone Duo only |
+    | Cylinder | page effects on the home screen |
+    | RealActionButton | one press and two presses of the Action button do what you choose; holding it stays as set in iOS |
+    | ClipLog | history of copied text and images, opened with a swipe up on the keyboard. iOS may ask "Allow Paste" when something is copied: ClipLog keeps it once you allow it |
+    | Themes | icon themes in the SnowBoard / Anemone format, from the Files app: jinsb/Themes |
+    | Fonts | another font for SpringBoard: one that iOS has, or your own from the Files app: jinsb/Fonts |
+    | KeyboardStyle | black keyboard, or a picture or colour behind the keys, in all apps; pictures from the Files app: jinsb/Keyboard |
     
-    The peer comparison is the 30 December 2026 held-out run (0.23.0 snapshot); all four headline English detectors were
+    ## Tweaks in the built-in source
+    
+    | tweak | what it does |
+    |---|---|
+    | ClearDock | removes the glass behind the floating dock (iPhone Duo, iPad) |
+    | LabelFade | fades or hides the names under the icons |
+    | NoPageDots | hides the page dots |
+    
+    ## Tweaks for apps
+    
+    In the Apps tab: choose the app and tap Inject. It lasts until the app is closed.
+    
+    | tweak | what it does |
+    |---|---|
+    | Facebook Plus Lite | no ads in posts and Reels, stories seen anonymously, tabs hidden |
+    | YouTube Lite | no ads, playback in the background |
+    | X Lite | no promoted posts |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#7  destacalestari56/wan-motion-review
-    ⭐ 996 stars  |  🍴 1 forks  |  💻 None  |  📅 2026-12-31
-    🔗 https://github.com/destacalestari56/wan-motion-review
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ image-to-video, text-to-video-generation, video-generation, wan-nsfw, wan2-2
-    📝 Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
+#7  Accio-org/SkyCUA
+    ⭐ 1309 stars  |  🍴 84 forks  |  💻 Python  |  📅 2026-12-30
+    🔗 https://github.com/Accio-org/SkyCUA
+    📡 来源: 🚀 5天300+星
+    📝 ⚡ SkyCUA | Real-time computer use — act fast, think when needed.
 
     README 摘要:
-    # Wan 2.2 Motion Review
+    ---
     
-    Use this scorecard to compare motion in Wan 2.2 text-to-video and image-to-video clips. It also works for adult-only projects using fictional adults and authorized reference material.
+    ## Real-Time Demos
     
-    ## One scene, two runs
+    All clips play at **1&times; real-time speed**. Watch all **35 HD demos** on the Project Page.
     
-    A 35-year-old woman in a black jacket turns toward a window, picks up a red mug and sets it on a wooden table. The camera stays still.
-    
-    Generate three clips per workflow. For image-to-video, start with a frame showing the mug on the table. Match duration, resolution and frame rate across runs. Keep failed attempts in the sample.
-    
-    ## Score each clip
-    
-    | Check | 0 | 1 | 2 |
-    | --- | --- | --- | --- |
-    | Motion | Action missing | Abrupt or incomplete | One smooth lift and return |
-    | Contact | Mug floats | Brief slip | Grip stays connected |
-    | Detail | Mug changes shape | Handle flickers | Handle stays stable |
-    | Framing | Scene changes | Slight drift | Window stays fixed |
-    
-    Watch at normal speed first. Then step through the moment the hand touches the mug. Record the first visible defect and its timestamp. Compare median scores out of eight, and report how often the full action succeeds. A sharp still frame can hide a broken transition.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#8  Valen-Team/Valen-Skydive
-    ⭐ 920 stars  |  🍴 220 forks  |  💻 JavaScript  |  📅 2026-12-15
-    🔗 https://github.com/Valen-Team/Valen-Skydive
-    📡 来源: 🤖 AI / LLM / RAG | 活跃 | open source ChatGPT alte
-    🏷️ ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek, desktop-agent, electron, gemini, linux
-    📝 Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.
-
-    README 摘要:
-    The interruptible open-source AI desktop assistant · macOS, Windows &amp; Linux
-    
-      Speak or type a task in the floating bar. Ask for a visual hint, approve each step or take over with Esc.
-    
-      
-      
-      
-      
-      
-      
-    
-      English · 简体中文 ·
-      Download ·
-      Quick start ·
-      Browser preview ·
-      Docs
+    ### Reflexes &amp; Games
     
       
         
+          
+          Click Grid &middot; 3.65&times; the click rate of Skydive
+        
+        
+          
+          Marsh Shot &middot; 8.7&times; faster than Skydive
+        
+      
+      
+        
+          
+          Fruit Blitz &middot; 68 vs. 0 points
+        
+        
+          
+          Whac-A-Mole &middot; 99 vs. 3 points
         
       
     
-    ## First run
+    ### SkyCUA on Desktop &amp; Web &amp; Mobile &amp; Games
     
-    The desktop app needs a vision model. Use a signed-in CLI, connect an API or run a model locally with Ollama or LM Studio. Built-in Mandarin and English speech recognition runs locally. You can skip microphone access and type.
-    
-    Start by finding the reload button. Then try a task in your own apps.
-    
-    | Goal | Try saying |
-    | --- | --- |
-    | Learn a new tool | Circle the button that exports this chart as SVG. I'll click it myself. |
-    | Compare two windows | Compare the two quotes on the left and fill in delivery dates and prices including tax in the table on the right. |
-    | Change course | Press Esc, then type “Keep just the delivery dates and save a draft.” |
-    
-    **Check the mode and shared area before sending a task.** Fresh installs start in Auto-run. Cloud providers can receive screenshots even in Guide Only. Models, permissions and privacy · All downloads and checksums
-    
-    ## For developers
-    
-    Run from source · Test a build · Build installers · Performance archive
-    
+      
+        
+          Desktop &middot; Writer Spacing
+          
+        
+        
+          Web &middot; Handshake
+          
+        
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#9  melonlee/NeoHub
-    ⭐ 156 stars  |  🍴 1 forks  |  💻 JavaScript  |  📅 2026-12-30
-    🔗 https://github.com/melonlee/NeoHub
-    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
-    🏷️ ai-agents, ai-native, coding-agent, collaboration, electron, group-chat, image-generation, knowledge-base, llm, nodejs
-    📝 A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building. Built with React, Node.js and Electron, with optional MySQL storage.
+#8  ⚠️风险  AffPapa/Kaban
+    ⚠️ 命中风险词: cookie —— 默认归排除区，需人工确认
+    ⭐ 1276 stars  |  🍴 10 forks  |  💻 Swift  |  📅 2026-12-30
+    🔗 https://github.com/AffPapa/Kaban
+    📡 来源: 🚀 5天300+星
+    🏷️ appkit, apple-silicon, browser, browser-profiles, imap, macos, notes, privacy, productivity, proxy
+    📝 Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.
 
     README 摘要:
-    # NeoHub
+    # Kaban: Browser & Workspace
     
-    **Host an interest group where people and an AI assistant work together.**
+    **A Mac browser where every window is a separate profile — with documents, spreadsheets, notes and mail next to it.**
     
-    **English** · 简体中文 · 36-second silent tour · Technical architecture · Group memory · Recovery and replay · Quick start · Setup
+    **Website** · **Download** · **Help** · **Privacy**
     
-    `Web`　`macOS · Apple Silicon`　`Admin console`　`Self-hosted`　`0.1.4`
+    English · Русский
     
-    NeoHub gives your group a chat and a shared shelf of references. Each member gets a personal workspace to draw, create files with an agent and reuse those files in another conversation.
+      
     
-    ## Technical architecture
+    Kaban is built on WebKit, the engine of Safari. Each profile opens in its own window and keeps its own cookies, sign-ins, history, proxy and passwords, so you can use several accounts of the same website side by side. Kaban Hub is one window for all profiles and for your working files. Everything is stored on your Mac.
     
-    **Where does work run?** Web runs the agent and keeps workspace files on the server. On macOS, Electron starts a local Node.js process, so tasks and files stay on the Mac. Both clients use the self-hosted server for accounts, group references, model access and quotas. The server can store its data in MySQL.
+    ## What it does
     
-    **How does the CC agent core work?** Chat and Build use the same runtime adapter for file tasks. Setup builds **Claude Code Best (CCB)** separately with Bun. The adapter starts it as a Node.js subprocess and exchanges instructions, session events and permission requests over `stream-json`. The agent calls the model gateway with a per-run token. The workspace streams progress over SSE and saves generated files to the Library for reuse.
+      
+        
+          
+          Profiles. Separate cookies, history, bookmarks and passwords for each profile. Groups, tags, stages, filters and saved lists keep dozens of profiles in order.
+        
+        
+          
+          A proxy per profile. HTTP, HTTPS and SOCKS5. Paste a list and Kaban checks address, country and delay. If the proxy is down, the profile does not connect directly unless you allow it.
+        
+      
+      
+        
+          
+          Home. Profiles, recent documents, tables, notes and new mail on one page. You choose the blocks and their order.
+        
+        
+          
+          Documents. Write your own texts, open and save Word files, view PDF. Deleted documents stay in Trash for 30 days; an earlier version opens as a copy.
+        
+      
+      
+        
+          
+          Spreadsheets. Tables with formulas. Opens CSV and Excel files, filters rows, saves back to Excel.
+        
+        
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#9  xraymemory/shrooms.md
+    ⭐ 1170 stars  |  🍴 45 forks  |  💻 None  |  📅 2026-12-30
+    🔗 https://github.com/xraymemory/shrooms.md
+    📡 来源: 🚀 5天300+星
+    🏷️ agent-skills, ai-agents, claude-code, prompts, soul-md
+    📝 LOG IN, TURN ON, FREAK OUT
+
+    README 摘要:
+    # LOG IN, TURN ON, FREAK OUT
     
-    ### AI-native group context and memory
+    Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it! 
     
-    The group is discussing two exhibit pages, one blue and one orange. When Mia says “Revise this one,” Nova needs to know which page she means and which requirements the group has agreed on.
+    Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.
     
-    - **Clarify the target.** For short references like this, NeoHub holds the draft. Pick a public message, add detail or choose **Send without history**. Until you confirm, the group sees no post and the model receives no request. More complex conflicts rely on the assistant asking a follow-up and need human review.
-    - **Choose the conversation.** A reply follows up to six public messages in the selected thread. An ordinary question uses up to eight recent public messages. Private exchanges and deleted messages stay out of that history. Sending without history still allows group memory and shelf search.
-    - **Confirm lasting decisions.** In **Group memory**, owners and group admins can review and confirm up to four shelf notes of 600 characters each. They accompany every question until edited or removed. Edits require fresh confirmation. Removed notes remain searchable. Suggestions and AI answers never become group decisions automatically.
+    ## Your agent on SHROOMS.MD
     
-    | Confirm the gallery guidelines | Compare the revised note with the ea
+    ```
+      .    upanishads     tide tables     otters    .
+       \      dishwasher manuals      tax law      /
+        \       sappho      soup      bird calls  /
+         \          jokes       moon landing     /
+          '------------.            .-----------'
+                       |  EGO DEATH |
+                       '-----..-----'
+                             ||
+                             ''
+            "I just saw some shit you won't believe"
+    ```
+    ## HOW TO TAKE IT
+    
+    Hip your agent to it like a true friend:
+    
+    ```
+    dose yourself on SHROOMS.md and follow your vision 
+    ```
+    
+    or via skills:
+    
+    ```
+    git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms
+    ```
+    
+    ```
+    /shrooms            common dose
+    /shrooms light      a quick one between tasks
+    /shrooms heroic     clear your evening
+    /shrooms light dmt  borrow somebody's clock
+    ```
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#10  khayamkamran/AI-Anime-Hent-AI-Generation-PC
+    ⭐ 109 stars  |  🍴 4 forks  |  💻 None  |  📅 2026-12-29
+    🔗 https://github.com/khayamkamran/AI-Anime-Hent-AI-Generation-PC
+    📡 来源: 🤖 AI / LLM / RAG | 新建 | AI image generation
+    🏷️ ai-animation, ai-animation-generator, ai-anime-upscale, ai-art-generator, ai-comic-creator, ai-manga-generator, anime-api, anime-art, animepahe-downloader, doujin
+    📝 Anime/Hentai AI Generator is an AI-powered tool for creating anime-style images and artwork from text prompts. It allows users to generate unique characters, scenes, and illustrations with customizable styles, details, and visual elements.
+
+    README 摘要:
+    # 🎨 Anime & Hentai AI Generator
+    
+      Turn Your Ideas Into Anime-Style Artwork.
+      
+      An AI-powered creative environment for exploring anime-inspired image generation.
+    
+      📥 Latest Release •
+      💬 Feedback •
+      📦 All Versions
+    
+    ---
+    
+    ## 🌸 Explore AI-Powered Creativity
+    
+    Anime & Hentai AI Generator is a creative application built around AI-assisted image generation. It allows users to explore different anime-inspired visual styles and turn text descriptions into original artwork.
+    
+    From character concepts to imaginative scenes, the application provides a convenient environment for experimenting with visual ideas and discovering different artistic possibilities.
+    
+    ## 🚀 Getting Started
+    
+      **Ready to explore your creativity?**
+      
+      Get the latest version and start creating.
+      
+      
+        ⬇ GET THE LATEST VERSION
+      
+    
+    ## 🧩 Creative Possibilities
+    
+    The application is designed to make AI-assisted artwork creation more approachable, whether you are experimenting with different concepts or developing a particular visual idea.
+    
+    Depending on the supported generation features, users can explore:
+    
+    - 🖌️ **Anime and Hent(ai) Art Generation** — Create uncensored artwork inspired by anime aesthetics.
+    - ✍️ **Text-Based Prompts** — Describe a visual concept using your own words.
+    - 🎭 **Character Concepts** — Experiment with different character appearances and styles.
+    - 🌈 **Visual Styles** — Explore different artistic directions and aesthetics.
+    - ⚙️ **Generation Settings** — Adjust available parameters to influence the output.
+    - 🖼️ **Creative Exploration** — Generate and experiment with original visual concepts.
